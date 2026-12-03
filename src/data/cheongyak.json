@@ -1,5 +1,5 @@
 {
- "basis": "2026-11-28",
+ "basis": "2026-12-03",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
   {
@@ -10244,6 +10244,130 @@
    ],
    "priceMin": 46625,
    "priceMax": 115188
+  },
+  {
+   "id": "2026000618",
+   "pblancNo": "2026000618",
+   "name": "의왕역 한신더휴(조합원 취소분)",
+   "sido": "경기",
+   "address": "경기도 의왕시 삼동 244-1번지 일원",
+   "saleType": "민영",
+   "supply": 16,
+   "developer": "우성4차아파트 및 주변가로주택정비사업조합",
+   "builder": "한신공영(주)",
+   "homepage": "https://의왕역한신더휴.kr",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+   "tel": "15660879",
+   "noticeDate": "2026-12-02",
+   "moveIn": "2029-06",
+   "flags": {
+    "speculation": true,
+    "adjust": true,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": false,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2026-12-14",
+     "2026-12-14"
+    ],
+    "rank1": [
+     "2026-12-15",
+     "2026-12-16"
+    ],
+    "rank2": [
+     "2026-12-17",
+     "2026-12-17"
+    ],
+    "receipt": [
+     "2026-12-14",
+     "2026-12-17"
+    ],
+    "announce": "2026-12-23",
+    "contract": [
+     "2027-01-04",
+     "2027-01-06"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "049.9881 ",
+     "supplyArea": 70.2764,
+     "households": 1,
+     "special": 2,
+     "price": 55700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.9942A",
+     "supplyArea": 84.0902,
+     "households": 2,
+     "special": 2,
+     "price": 73500,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "074.9930 ",
+     "supplyArea": 104.2502,
+     "households": 2,
+     "special": 1,
+     "price": 86200,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 1,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "084.9956A",
+     "supplyArea": 118.1551,
+     "households": 5,
+     "special": 1,
+     "price": 96200,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 55700,
+   "priceMax": 96200
   }
  ]
 }
