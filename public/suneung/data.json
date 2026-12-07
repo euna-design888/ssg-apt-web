@@ -100,20 +100,6 @@
    "detail": "https://womo.bluepalpal.com/2026/11/2027-25-20-131.html"
   },
   {
-   "cat": "외식·카페",
-   "name": "매드포갈릭",
-   "what": "전 메뉴 30% 할인 (할인 최대 3만원)",
-   "how": "매장 방문, 계산 때 실물 수험표 제시",
-   "start": "2026-11-19",
-   "end": "2026-12-06",
-   "src": "싱글리스트 11/19 (매드포갈릭 발표)",
-   "url": "https://www.slist.kr/news/articleView.html?idxno=783009",
-   "icon": "🧄",
-   "card": "매드포갈릭",
-   "badge": "전 메뉴 30%",
-   "detail": "https://womo.bluepalpal.com/2026/11/2026-30-3-1119126.html"
-  },
-  {
    "cat": "여행·항공",
    "name": "제주항공",
    "what": "국내선 정규운임(플렉스) 20% · 수험생 본인 + 동반 성인 1명 (성수기 제외)",
@@ -308,6 +294,20 @@
    "card": "크리스마스 캐럴",
    "badge": "뮤지컬 35%",
    "detail": "https://womo.bluepalpal.com/2026/12/2026-351-2-r-8-52-1227.html"
+  },
+  {
+   "cat": "공연·전시",
+   "name": "세화미술관 「게오르그 바젤리츠」 회고전 (광화문)",
+   "what": "수험생 본인 + 동반 1인 무료 (일반 15,000원·학생 10,000원 → 0원)",
+   "how": "매표소에서 수능 수험표 실물 + 신분증 제시 · 월요일 휴관",
+   "start": "2026-11-20",
+   "end": "2026-12-27",
+   "src": "세화미술관 공식 보도자료 (11/19 게시, 12/7 확인)",
+   "url": "https://sehwamuseum.org/visit/visit-information-2/",
+   "icon": "🎨",
+   "card": "세화미술관",
+   "badge": "2명 무료",
+   "detail": "https://womo.bluepalpal.com/2026/12/2026-1-25-1227.html"
   }
  ],
  "waiting": [
