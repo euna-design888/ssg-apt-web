@@ -1,5 +1,5 @@
 {
- "basis": "2026-12-05",
+ "basis": "2026-12-08",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
   {
@@ -8819,7 +8819,7 @@
       "newlywed": 3,
       "firstLife": 6,
       "elderly": 1,
-      "institution": 6,
+      "institution": 5,
       "newborn": 7,
       "youth": 0,
       "relocation": 0
@@ -8837,7 +8837,7 @@
       "newlywed": 5,
       "firstLife": 8,
       "elderly": 2,
-      "institution": 9,
+      "institution": 8,
       "newborn": 11,
       "youth": 0,
       "relocation": 0
@@ -8855,7 +8855,7 @@
       "newlywed": 8,
       "firstLife": 11,
       "elderly": 2,
-      "institution": 14,
+      "institution": 12,
       "newborn": 15,
       "youth": 0,
       "relocation": 0
@@ -8873,7 +8873,7 @@
       "newlywed": 4,
       "firstLife": 6,
       "elderly": 1,
-      "institution": 7,
+      "institution": 6,
       "newborn": 7,
       "youth": 0,
       "relocation": 0
@@ -8891,7 +8891,7 @@
       "newlywed": 12,
       "firstLife": 18,
       "elderly": 3,
-      "institution": 20,
+      "institution": 18,
       "newborn": 24,
       "youth": 0,
       "relocation": 0
@@ -8909,7 +8909,7 @@
       "newlywed": 12,
       "firstLife": 18,
       "elderly": 4,
-      "institution": 20,
+      "institution": 18,
       "newborn": 24,
       "youth": 0,
       "relocation": 0
@@ -8927,7 +8927,7 @@
       "newlywed": 12,
       "firstLife": 18,
       "elderly": 4,
-      "institution": 20,
+      "institution": 18,
       "newborn": 24,
       "youth": 0,
       "relocation": 0
@@ -8945,7 +8945,7 @@
       "newlywed": 12,
       "firstLife": 18,
       "elderly": 3,
-      "institution": 20,
+      "institution": 18,
       "newborn": 24,
       "youth": 0,
       "relocation": 0
@@ -8963,7 +8963,7 @@
       "newlywed": 4,
       "firstLife": 6,
       "elderly": 2,
-      "institution": 7,
+      "institution": 6,
       "newborn": 9,
       "youth": 0,
       "relocation": 0
