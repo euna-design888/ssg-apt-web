@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "deals": [
   {
    "cat": "놀이·체험",
@@ -140,20 +140,6 @@
    "card": "준오헤어",
    "badge": "수험생 50%",
    "detail": "https://womo.bluepalpal.com/2026/11/2026-50-30-11191231.html"
-  },
-  {
-   "cat": "외식·카페",
-   "name": "아웃백 '행운의 코코 세븐'",
-   "what": "7만원 이상 결제 시 골드 코스트 코코넛 슈림프 7조각 무료 (테이블당 하루 1회)",
-   "how": "2027학년도 수능 수험표를 지참하고 매장 방문",
-   "start": "2026-11-19",
-   "end": "2026-12-11",
-   "src": "싱글리스트 11/19 (다이닝브랜즈그룹 발표)",
-   "url": "https://www.slist.kr/news/articleView.html?idxno=783080",
-   "icon": "🥩",
-   "card": "아웃백",
-   "badge": "슈림프 7조각 무료",
-   "detail": "https://womo.bluepalpal.com/2026/11/2026-7-7-1211.html"
   },
   {
    "cat": "여행·항공",
