@@ -1,5 +1,5 @@
 {
- "basis": "2026-12-12",
+ "basis": "2026-12-17",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
   {
@@ -8287,6 +8287,148 @@
    ],
    "priceMin": 44794,
    "priceMax": 59374
+  },
+  {
+   "id": "2026000634",
+   "pblancNo": "2026000634",
+   "name": "영등 해모로 에클라임",
+   "sido": "전북",
+   "address": "전북특별자치도 익산시 영등동 530-1번지",
+   "saleType": "민영",
+   "supply": 393,
+   "developer": "영등주공1단지아파트재건축정비사업조합",
+   "builder": "(주)에이치제이중공업 건설부문",
+   "homepage": "https://영등해모로.com",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+   "tel": "0638316066",
+   "noticeDate": "2026-12-16",
+   "moveIn": "2030-03",
+   "flags": {
+    "speculation": false,
+    "adjust": false,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": true,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2026-12-21",
+     "2026-12-21"
+    ],
+    "rank1": [
+     "2026-12-22",
+     "2026-12-22"
+    ],
+    "rank2": [
+     "2026-12-23",
+     "2026-12-23"
+    ],
+    "receipt": [
+     "2026-12-21",
+     "2026-12-23"
+    ],
+    "announce": "2026-12-30",
+    "contract": [
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "045.9917 ",
+     "supplyArea": 62.477,
+     "households": 22,
+     "special": 17,
+     "price": 25400,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 6,
+      "firstLife": 3,
+      "elderly": 1,
+      "institution": 3,
+      "newborn": 4,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.9620 ",
+     "supplyArea": 80.9288,
+     "households": 36,
+     "special": 45,
+     "price": 34500,
+     "specialBreakdown": {
+      "multiChild": 8,
+      "newlywed": 12,
+      "firstLife": 7,
+      "elderly": 2,
+      "institution": 8,
+      "newborn": 8,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "075.9907 ",
+     "supplyArea": 102.1528,
+     "households": 29,
+     "special": 38,
+     "price": 44400,
+     "specialBreakdown": {
+      "multiChild": 8,
+      "newlywed": 10,
+      "firstLife": 5,
+      "elderly": 2,
+      "institution": 6,
+      "newborn": 7,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "084.9530A",
+     "supplyArea": 113.7808,
+     "households": 76,
+     "special": 87,
+     "price": 50700,
+     "specialBreakdown": {
+      "multiChild": 17,
+      "newlywed": 24,
+      "firstLife": 9,
+      "elderly": 5,
+      "institution": 16,
+      "newborn": 16,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "05",
+     "type": "084.9935B",
+     "supplyArea": 113.1912,
+     "households": 20,
+     "special": 23,
+     "price": 51000,
+     "specialBreakdown": {
+      "multiChild": 5,
+      "newlywed": 6,
+      "firstLife": 3,
+      "elderly": 1,
+      "institution": 4,
+      "newborn": 4,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 25400,
+   "priceMax": 51000
   },
   {
    "id": "2026000644",
