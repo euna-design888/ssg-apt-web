@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
         // trip.fundmoney8.com 전용: public/trip/ 정적 사이트(여행 모아보기)를 이 주소의 루트로 (gold와 같은 방식)
         { source: "/", has: [{ type: "host" as const, value: "trip.fundmoney8.com" }], destination: "/trip/index.html" },
         { source: "/:path((?!_next|trip|festival|camping|privacy).*)", has: [{ type: "host" as const, value: "trip.fundmoney8.com" }], destination: "/trip/:path" },
+        // ideuk.fundmoney8.com 전용: public/ideuk/ 이득편집부(글+계산기). 글 주소 /<slug>, 자산은 /ideuk/… 그대로 (12/19)
+        { source: "/", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/index.html" },
+        { source: "/:f(sitemap\\.xml|robots\\.txt)", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/:f" },
+        { source: "/:slug((?!_next|ideuk|privacy)[a-z-]+)", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/:slug.html" },
       ],
       afterFiles: [
         { source: "/family", destination: "/family/index.html" },
