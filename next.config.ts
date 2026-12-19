@@ -49,6 +49,10 @@ const nextConfig: NextConfig = {
       { source: "/apt/:path*", has: www, destination: `${APT}/apt/:path*`, permanent: true },
       { source: "/onnuri", has: www, destination: `${APT}/onnuri`, permanent: true },
       { source: "/family", has: www, destination: FAM, permanent: true },
+      // 이득편집부 글 주소는 ideuk.fundmoney8.com (12/19). 자산(/ideuk/*.css 등)은 그대로 둔다
+      { source: "/ideuk", has: www, destination: "https://ideuk.fundmoney8.com/", permanent: true },
+      { source: "/ideuk/:slug([a-z-]+)", has: www, destination: "https://ideuk.fundmoney8.com/:slug", permanent: true },
+      { source: "/ideuk/:slug([a-z-]+).html", has: www, destination: "https://ideuk.fundmoney8.com/:slug", permanent: true },
       { source: "/family/:path*", has: www, destination: `${FAM}:path*`, permanent: true },
       // 짧은 링크는 새 주소로 바로 보낸다(2단 이동·UTM 유실 방지)
       ...Array.from({ length: 80 }, (_, i) => ({
