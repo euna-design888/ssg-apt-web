@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
         { source: "/family", destination: "/family/index.html" },
         { source: "/airport", destination: "/airport/index.html" },
         { source: "/camping", destination: "/camping/index.html" },
+        { source: "/eyoung", destination: "/eyoung/index.html" },
         { source: "/naepda", destination: "/naepda/index.html" },
         { source: "/suneung", destination: "/suneung/index.html" },
         { source: "/trip", destination: "/trip/index.html" },
