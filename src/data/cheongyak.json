@@ -1,5 +1,5 @@
 {
- "basis": "2026-12-19",
+ "basis": "2026-12-23",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
   {
@@ -9484,6 +9484,202 @@
    ],
    "priceMin": 69440,
    "priceMax": 70060
+  },
+  {
+   "id": "2026000613",
+   "pblancNo": "2026000613",
+   "name": "장안 솔렌시아 아파트",
+   "sido": "서울",
+   "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+   "saleType": "민영",
+   "supply": 39,
+   "developer": "주식회사 아모로워터",
+   "builder": "솔렌시아종합건설 주식회사",
+   "homepage": "https://www.장안솔렌시아아파트.com",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+   "tel": "0222455600",
+   "noticeDate": "2026-12-21",
+   "moveIn": "2027-01",
+   "flags": {
+    "speculation": true,
+    "adjust": true,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": false,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2026-12-31",
+     "2026-12-31"
+    ],
+    "rank1": [
+     "2027-01-04",
+     "2027-01-05"
+    ],
+    "rank2": [
+     "2027-01-06",
+     "2027-01-06"
+    ],
+    "receipt": [
+     "2026-12-31",
+     "2027-01-06"
+    ],
+    "announce": "2027-01-12",
+    "contract": [
+     "2027-01-24",
+     "2027-01-26"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "054.0800 ",
+     "supplyArea": 73.6628,
+     "households": 1,
+     "special": 0,
+     "price": 80700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "055.1600 ",
+     "supplyArea": 76.3483,
+     "households": 1,
+     "special": 0,
+     "price": 78700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "058.9300A",
+     "supplyArea": 79.7317,
+     "households": 3,
+     "special": 9,
+     "price": 86700,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 2,
+      "firstLife": 1,
+      "elderly": 1,
+      "institution": 2,
+      "newborn": 2,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "058.8300B",
+     "supplyArea": 79.7282,
+     "households": 1,
+     "special": 0,
+     "price": 81700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "05",
+     "type": "058.5000C",
+     "supplyArea": 79.221,
+     "households": 1,
+     "special": 0,
+     "price": 81700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "06",
+     "type": "059.6300A",
+     "supplyArea": 82.5001,
+     "households": 1,
+     "special": 0,
+     "price": 79700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "07",
+     "type": "059.6200B",
+     "supplyArea": 82.4706,
+     "households": 4,
+     "special": 7,
+     "price": 87200,
+     "specialBreakdown": {
+      "multiChild": 2,
+      "newlywed": 2,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "08",
+     "type": "059.1600C",
+     "supplyArea": 80.1183,
+     "households": 6,
+     "special": 5,
+     "price": 87200,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 78700,
+   "priceMax": 87200
   }
  ]
 }
