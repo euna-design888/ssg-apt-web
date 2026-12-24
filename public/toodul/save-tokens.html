@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클로드 코드 토큰 아끼는 법 3가지 (복사용 문장)</title>
+<meta name="description" content="클로드 코드 토큰이 빨리 닳을 때 플러그인보다 먼저 해 볼 3가지예요. 시작 양 확인, 안 쓰는 연결 끄고 열기, 부탁 끝에 붙이는 두 줄을 복사해 가세요.">
+<link rel="canonical" href="https://toodul.bluepalpal.com/save-tokens.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://toodul.bluepalpal.com/save-tokens.html">
+<meta property="og:title" content="클로드 코드 토큰 아끼는 법 3가지">
+<meta property="og:description" content="클로드 코드 토큰이 빨리 닳을 때 플러그인보다 먼저 해 볼 3가지예요. 시작 양 확인, 안 쓰는 연결 끄고 열기, 부탁 끝에 붙이는 두 줄을 복사해 가세요.">
+<meta property="og:image" content="https://toodul.bluepalpal.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"클로드 코드 토큰 아끼는 법 3가지","url":"https://toodul.bluepalpal.com/save-tokens.html","inLanguage":"ko","dateModified":"2026-12-24"}
+</script>
+</head>
+<body>
+<div class="top"><a href="index.html">투덜이 연구소 자료실</a><a href="index.html#list">전체 자료</a></div>
+<main class="page">
+<p class="crumb"><a href="index.html">자료실</a> / 클로드 코드 · 토큰</p>
+<h1>클로드 코드 토큰 아끼는 법 3가지</h1>
+<p class="sub">플러그인을 깔기 전에 이것부터 해 보세요. 문장과 명령을 그대로 복사하면 돼요.</p>
+<p class="meta">AI 투덜이 연구소 · 2026.12.23 · 무료</p>
+<a class="video" href="https://youtu.be/aA7Y35pk8Nw" data-yt="aA7Y35pk8Nw" aria-label="영상 재생"><img src="ep02.webp" width="720" height="405" alt=""><i></i></a>
+<p class="flow">지금 양 재기 → 안 쓰는 연결 끄기 → 부탁 끝에 두 줄 → 스킬 정리 → 그래도 모자라면 플러그인</p>
+
+<h2>먼저, 얼마나 차 있는지 재기</h2>
+<p>새 대화를 열고 아무것도 시키기 전에 보내세요. 연결, 메모, 스킬이 각각 얼마나 차지하는지 나와요.</p>
+<div class="line"><div><small>대화창에</small><span id="l1">/context</span></div><button type="button" data-copy="l1">복사</button></div>
+
+<h2>1. 안 쓰는 연결 끄고 열기</h2>
+<p>메일이나 노션 같은 연결도 시작부터 자리를 차지할 수 있어요. 터미널에서 이렇게 열면 이번 대화에서만 연결이 빠져요. 다음에 평소처럼 열면 원래대로예요.</p>
+<div class="line"><div><small>터미널에</small><span id="l2">claude --strict-mcp-config</span></div><button type="button" data-copy="l2">복사</button></div>
+
+<h2>2. 부탁 끝에 두 줄 붙이기</h2>
+<p>긴 결과가 대화창에 통째로 쌓이지 않게 하는 문장이에요.</p>
+<div class="note">
+  <div class="bar"><button type="button" data-copy="prompt" data-done="복사했어요. 부탁 끝에 붙이세요">두 줄 복사</button></div>
+  <pre id="prompt">출력이 클 것 같으면 직접 읽지 말고 서브에이전트에게 읽히고 요약만 받아.
+명령 결과는 필요한 줄만 받아.</pre>
+</div>
+
+<h2>3. 스킬은 쓰는 것만 켜 두기</h2>
+<p>스킬 이름표도 늘 대화창에 들어 있어요. 안 쓰는 건 꺼 두세요.</p>
+
+<h2>그래도 모자라면, 플러그인</h2>
+<p>컨텍스트 모드를 켜고 끄면서 같은 부탁을 해 봤어요. 일하는 동안 늘어난 토큰은 이만큼 달라졌어요.</p>
+<table>
+  <tr><th>맡긴 일</th><th>늘어난 토큰</th></tr>
+  <tr><td>42만 자 보고서 읽고 정리</td><td><b>68% 줄음</b></td></tr>
+  <tr><td>유튜브 페이지 3개 읽고 표 만들기</td><td>11% 줄음</td></tr>
+  <tr><td>블로그 원고 1편 고치기</td><td>3% 늘어남</td></tr>
+</table>
+<p class="sub small">한 번씩만 해 본 결과라 우연일 수 있어요. 개발자가 말한 99%는 도구 결과 하나의 크기 기준이고, 전체 토큰이나 요금이 아니에요.</p>
+<p>보고서나 긴 기록을 통째로 읽는 일이 잦으면 써 볼 만해요. 원고 고치기가 대부분이면 위의 세 가지로 충분해요.</p>
+
+<h2>깔기 전에 보안 검사</h2>
+<p>엔비디아가 공개한 <a href="https://github.com/NVIDIA/SkillSpector">스킬스펙터</a>를 먼저 설치하고, 깔려는 도구의 주소를 넣어 검사하세요. 영상에서 쓴 컨텍스트 모드 검사 명령이에요.</p>
+<div class="line"><div><small>터미널에</small><span id="l3">skillspector scan https://github.com/mksglu/context-mode --no-llm</span></div><button type="button" data-copy="l3">복사</button></div>
+<div class="warn">이 검사에서 컨텍스트 모드는 위험 점수 100점, 설치 금지로 나왔어요. 걸린 곳 대부분이 시험용 자료라 잘못 잡았을 가능성이 커요. 그래도 저는 설치하지 않고, 시험하는 대화에만 잠깐 불러왔어요.</div>
+
+<h2>참고한 후기</h2>
+<ul>
+  <li><a href="https://aiparabellum.com/context-mode-claude-code-tested/">AI Parabellum</a></li>
+  <li><a href="https://www.makeuseof.com/claude-code-context-window-plugin/">MakeUseOf</a></li>
+  <li><a href="https://www.youtube.com/watch?v=aEh6KVzN2iQ">AI 시스메이커</a></li>
+</ul>
+
+<h2>다른 영상 자료</h2>
+<ul class="cards two">
+  <li><a href="ai-team.html">
+    <img src="ep03.webp" width="720" height="405" alt="" loading="lazy">
+    <b>클로드 코드에 코덱스와 안티그래비티 붙이기</b>
+    <span>프롬프트 · 클로드 코드</span>
+    <em>자료 보기</em>
+  </a></li>
+  <li><a href="modu-ai.html">
+    <img src="ep01.webp" width="720" height="405" alt="" loading="lazy">
+    <b>모두의 AI, 이렇게만 쓰세요</b>
+    <span>AI 처음 쓰기</span>
+    <em>자료 보기</em>
+  </a></li>
+</ul>
+</main>
+<footer>Anthropic, OpenAI, Google과 제휴나 후원 관계 없이 만들었어요. 회원가입, 광고, 방문 통계 도구가 없어요. 영상은 누를 때만 유튜브에서 불러와요.<br><a href="index.html">자료실 처음으로</a></footer>
+<script src="copy.js"></script>
+</body>
+</html>
