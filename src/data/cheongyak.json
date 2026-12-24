@@ -1,5 +1,5 @@
 {
- "basis": "2026-12-23",
+ "basis": "2026-12-24",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
   {
@@ -9680,6 +9680,127 @@
    ],
    "priceMin": 78700,
    "priceMax": 87200
+  },
+  {
+   "id": "2026000651",
+   "pblancNo": "2026000651",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "sido": "서울",
+   "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+   "saleType": "민영",
+   "supply": 4,
+   "developer": "양평제12구역도시환경정비사업조합",
+   "builder": "지에스건설 주식회사",
+   "homepage": "https://xi.co.kr/ydp",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+   "tel": "0220520180",
+   "noticeDate": "2026-12-23",
+   "moveIn": "2027-01",
+   "flags": {
+    "speculation": true,
+    "adjust": true,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": true,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": null,
+    "rank1": [
+     "2027-01-04",
+     "2027-01-05"
+    ],
+    "rank2": [
+     "2027-01-06",
+     "2027-01-06"
+    ],
+    "receipt": [
+     "2027-01-04",
+     "2027-01-06"
+    ],
+    "announce": "2027-01-12",
+    "contract": [
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "059.9921A",
+     "supplyArea": 80.5214,
+     "households": 1,
+     "special": 0,
+     "price": 183400,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.9318C",
+     "supplyArea": 80.6452,
+     "households": 1,
+     "special": 0,
+     "price": 183400,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "084.9087A",
+     "supplyArea": 112.9362,
+     "households": 1,
+     "special": 0,
+     "price": 239400,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "084.8353B",
+     "supplyArea": 113.2574,
+     "households": 1,
+     "special": 0,
+     "price": 234600,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 183400,
+   "priceMax": 239400
   }
  ]
 }
