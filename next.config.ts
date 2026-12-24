@@ -23,6 +23,9 @@ const nextConfig: NextConfig = {
         { source: "/", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/index.html" },
         { source: "/:f(sitemap\\.xml|robots\\.txt)", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/:f" },
         { source: "/:slug((?!_next|ideuk|privacy)[a-z-]+)", has: [{ type: "host" as const, value: "ideuk.fundmoney8.com" }], destination: "/ideuk/:slug.html" },
+        // toodul.bluepalpal.com 전용: public/toodul/ 투덜이 연구소 자료실 (12/24)
+        { source: "/", has: [{ type: "host" as const, value: "toodul.bluepalpal.com" }], destination: "/toodul/index.html" },
+        { source: "/:path((?!_next|toodul/).*)", has: [{ type: "host" as const, value: "toodul.bluepalpal.com" }], destination: "/toodul/:path" },
       ],
       afterFiles: [
         { source: "/family", destination: "/family/index.html" },
