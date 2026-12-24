@@ -6,7 +6,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Pretendard Va
 main,.top,footer{max-width:760px;margin:0 auto;padding:0 20px}
 .top{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
 .top a{display:inline-flex;align-items:center;min-height:52px;color:var(--ink);text-decoration:none;font-weight:700}
-.top a+a{font-weight:500;text-decoration:underline;text-underline-offset:4px}
+/* 채널 아이콘 */
+.sns{display:flex;margin-right:-11px}
+.sns a,.top .sns a{display:inline-flex;align-items:center;justify-content:center;width:46px;min-height:46px;margin:0;border-radius:10px;color:var(--ink)}
+.sns a:hover{background:var(--soft)}
+.sns svg{width:23px;height:23px;fill:currentColor}
+footer .sns{margin:6px 0 0 -11px}
+.top>a+a{font-weight:500;text-decoration:underline;text-underline-offset:4px}
 h1{font-size:clamp(30px,6.4vw,46px);line-height:1.25;letter-spacing:-.03em;margin:0 0 14px;font-weight:800;text-wrap:balance}
 h2{font-size:25px;line-height:1.35;letter-spacing:-.02em;margin:56px 0 12px}
 p{margin:0 0 14px}
@@ -71,7 +77,7 @@ button:active{transform:translateY(1px)}
 dl{margin:0}dt{font-weight:700;margin-top:18px}dd{margin:4px 0 0;color:var(--sub)}
 footer{margin-top:72px;padding-top:22px;padding-bottom:48px;background:linear-gradient(var(--line),var(--line)) 50% 0/calc(100% - 40px) 1px no-repeat;color:var(--sub);font-size:16px}
 footer a{display:inline-flex;align-items:center;min-height:52px;margin-right:18px}
-@media (max-width:560px){.line,.says p{grid-template-columns:1fr}.top{font-size:17px}}
+@media (max-width:560px){.line,.says p{grid-template-columns:1fr}.top{font-size:17px}.top.wide{flex-wrap:wrap;column-gap:12px;row-gap:0;padding-top:6px}.top .sns{margin-left:-11px}}
 /* 자료 페이지 맨 위: 보고 온 영상 > 한 줄 순서 > 자료 */
 .crumb,.meta{font-size:16px;color:var(--sub);margin:0 0 8px}.crumb a{display:inline-block;padding:10px 0}
 .meta{margin:0}
