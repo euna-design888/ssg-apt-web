@@ -1,1388 +1,7 @@
 {
- "basis": "2026-12-24",
+ "basis": "2026-12-25",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
-  {
-   "id": "2026000539",
-   "pblancNo": "2026000539",
-   "name": "남춘천 센트레빌",
-   "sido": "강원",
-   "address": "강원특별자치도 춘천시 효자동 681-12 일원",
-   "saleType": "민영",
-   "supply": 264,
-   "developer": "(주)케이티에스테이트",
-   "builder": "동부건설(주)",
-   "homepage": "https://www.남춘천센트레빌.com",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000539&pblancNo=2026000539",
-   "tel": "0332533000",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2030-10",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": false,
-    "publicHousing": false,
-    "largeSite": false,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-11-30",
-     "2026-12-02"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "059.9960A",
-     "supplyArea": 84.2416,
-     "households": 8,
-     "special": 24,
-     "price": 46513,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 5,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 5,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.9888A",
-     "supplyArea": 116.4647,
-     "households": 35,
-     "special": 31,
-     "price": 62486,
-     "specialBreakdown": {
-      "multiChild": 6,
-      "newlywed": 9,
-      "firstLife": 4,
-      "elderly": 2,
-      "institution": 5,
-      "newborn": 5,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.9917B",
-     "supplyArea": 118.5978,
-     "households": 13,
-     "special": 21,
-     "price": 62994,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 4,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "084.9852C",
-     "supplyArea": 117.14,
-     "households": 15,
-     "special": 18,
-     "price": 60982,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 2,
-      "newborn": 4,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "05",
-     "type": "084.9895D",
-     "supplyArea": 116.2402,
-     "households": 18,
-     "special": 14,
-     "price": 59902,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 3,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "06",
-     "type": "084.9928E",
-     "supplyArea": 117.5139,
-     "households": 15,
-     "special": 19,
-     "price": 63043,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 3,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "07",
-     "type": "084.9945F",
-     "supplyArea": 117.2546,
-     "households": 14,
-     "special": 19,
-     "price": 62904,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 3,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 46513,
-   "priceMax": 63043
-  },
-  {
-   "id": "2026000533",
-   "pblancNo": "2026000533",
-   "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
-   "sido": "경기",
-   "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
-   "saleType": "국민",
-   "supply": 387,
-   "developer": "한국토지주택공사 경기남부지역본부",
-   "builder": "동부건설(주),㈜발해,㈜만훈,㈜동서",
-   "homepage": "https://apply.lh.or.kr",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000533&pblancNo=2026000533",
-   "tel": "0312970311",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2029-08",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": true,
-    "publicHousing": true,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": true
-   },
-   "schedule": {
-    "special": null,
-    "rank1": [
-     "2026-11-09",
-     "2026-11-17"
-    ],
-    "rank2": [
-     "2026-11-18",
-     "2026-11-18"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-18"
-    ],
-    "announce": "2026-11-30",
-    "contract": [
-     "2027-03-15",
-     "2027-03-18"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "074.9400A",
-     "supplyArea": 97.1385,
-     "households": 6,
-     "special": 22,
-     "price": 51190,
-     "specialBreakdown": {
-      "multiChild": 2,
-      "newlywed": 3,
-      "firstLife": 5,
-      "elderly": 1,
-      "institution": 4,
-      "newborn": 6,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.7100A",
-     "supplyArea": 109.8026,
-     "households": 8,
-     "special": 26,
-     "price": 59653,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 3,
-      "firstLife": 5,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 7,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.9800B",
-     "supplyArea": 110.1526,
-     "households": 9,
-     "special": 25,
-     "price": 58646,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 3,
-      "firstLife": 5,
-      "elderly": 1,
-      "institution": 5,
-      "newborn": 7,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "084.8700D",
-     "supplyArea": 110.01,
-     "households": 4,
-     "special": 15,
-     "price": 59766,
-     "specialBreakdown": {
-      "multiChild": 2,
-      "newlywed": 2,
-      "firstLife": 3,
-      "elderly": 1,
-      "institution": 3,
-      "newborn": 4,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "05",
-     "type": "084.5300G",
-     "supplyArea": 109.5693,
-     "households": 1,
-     "special": 0,
-     "price": 60116,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "06",
-     "type": "084.4400H",
-     "supplyArea": 109.4526,
-     "households": 1,
-     "special": 0,
-     "price": 60052,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "07",
-     "type": "084.5400I",
-     "supplyArea": 109.5822,
-     "households": 1,
-     "special": 0,
-     "price": 60123,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "08",
-     "type": "084.9800J",
-     "supplyArea": 110.1526,
-     "households": 1,
-     "special": 5,
-     "price": 60969,
-     "specialBreakdown": {
-      "multiChild": 1,
-      "newlywed": 1,
-      "firstLife": 1,
-      "elderly": 0,
-      "institution": 1,
-      "newborn": 1,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 51190,
-   "priceMax": 60969
-  },
-  {
-   "id": "2026000528",
-   "pblancNo": "2026000528",
-   "name": "광교 자연앤 센트레빌(A17BL) 공공분양주택",
-   "sido": "경기",
-   "address": "경기도 수원시 영통구 원천동 633번지 일원",
-   "saleType": "국민",
-   "supply": 360,
-   "developer": "경기주택도시공사",
-   "builder": "동부건설(주), (주)에이치제이중공업, 대보건설(주), (주)우호건설, 씨앤씨종합건설(주)",
-   "homepage": "http://www.gwanggyo-centreville.com",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000528&pblancNo=2026000528",
-   "tel": "0312611770",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2029-10",
-   "flags": {
-    "speculation": true,
-    "adjust": true,
-    "priceCap": true,
-    "publicHousing": false,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": true
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-12-21",
-     "2026-12-23"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "084.7637A",
-     "supplyArea": 111.4847,
-     "households": 10,
-     "special": 30,
-     "price": 94930,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 4,
-      "firstLife": 6,
-      "elderly": 2,
-      "institution": 6,
-      "newborn": 8,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.8159B",
-     "supplyArea": 112.5694,
-     "households": 70,
-     "special": 208,
-     "price": 94890,
-     "specialBreakdown": {
-      "multiChild": 28,
-      "newlywed": 28,
-      "firstLife": 41,
-      "elderly": 14,
-      "institution": 42,
-      "newborn": 55,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.6192C",
-     "supplyArea": 111.3422,
-     "households": 10,
-     "special": 32,
-     "price": 93860,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 4,
-      "firstLife": 7,
-      "elderly": 2,
-      "institution": 6,
-      "newborn": 9,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 93860,
-   "priceMax": 94930
-  },
-  {
-   "id": "2026000527",
-   "pblancNo": "2026000527",
-   "name": "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택",
-   "sido": "경기",
-   "address": "경기도 수원시 영통구 원천동 633번지 일원",
-   "saleType": "국민",
-   "supply": 240,
-   "developer": "경기주택도시공사",
-   "builder": "동부건설(주), (주)에이치제이중공업, 대보건설(주), (주)우호건설, 씨앤씨종합건설(주)",
-   "homepage": "http://www.gwanggyo-centreville.com",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000527&pblancNo=2026000527",
-   "tel": "0312611770",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2029-10",
-   "flags": {
-    "speculation": true,
-    "adjust": true,
-    "priceCap": true,
-    "publicHousing": false,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": true
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-18",
-    "contract": [
-     "2027-01-25",
-     "2027-01-27"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "059.8958A",
-     "supplyArea": 80.372,
-     "households": 13,
-     "special": 30,
-     "price": 68440,
-     "specialBreakdown": {
-      "multiChild": 5,
-      "newlywed": 6,
-      "firstLife": 3,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 9,
-      "youth": 6,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "059.9657B",
-     "supplyArea": 80.5572,
-     "households": 43,
-     "special": 100,
-     "price": 68590,
-     "specialBreakdown": {
-      "multiChild": 14,
-      "newlywed": 22,
-      "firstLife": 10,
-      "elderly": 4,
-      "institution": 0,
-      "newborn": 28,
-      "youth": 22,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "059.7232C",
-     "supplyArea": 79.2357,
-     "households": 13,
-     "special": 29,
-     "price": 66790,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 6,
-      "firstLife": 3,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 9,
-      "youth": 6,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "059.9593D",
-     "supplyArea": 80.4996,
-     "households": 3,
-     "special": 9,
-     "price": 67850,
-     "specialBreakdown": {
-      "multiChild": 1,
-      "newlywed": 2,
-      "firstLife": 1,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 2,
-      "youth": 2,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 66790,
-   "priceMax": 68590
-  },
-  {
-   "id": "2026000523",
-   "pblancNo": "2026000523",
-   "name": "형곡 센트럴 아테라",
-   "sido": "경북",
-   "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-   "saleType": "민영",
-   "supply": 135,
-   "developer": "형곡3주공재건축정비사업조합",
-   "builder": "금호건설 주식회사",
-   "homepage": "https://www.arterahg.co.kr",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000523&pblancNo=2026000523",
-   "tel": "15513315",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2028-12",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": false,
-    "publicHousing": false,
-    "largeSite": false,
-    "redevelopment": true,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-11-30",
-     "2026-12-02"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "059.9883A",
-     "supplyArea": 80.679,
-     "households": 61,
-     "special": 74,
-     "price": 38700,
-     "specialBreakdown": {
-      "multiChild": 13,
-      "newlywed": 20,
-      "firstLife": 9,
-      "elderly": 4,
-      "institution": 14,
-      "newborn": 14,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 38700,
-   "priceMax": 38700
-  },
-  {
-   "id": "2026000515",
-   "pblancNo": "2026000515",
-   "name": "평택 고덕 우미 린 더 프리미어",
-   "sido": "경기",
-   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-   "saleType": "민영",
-   "supply": 623,
-   "developer": "우미건설(주),지에스건설(주),이에스아이주식회사",
-   "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
-   "homepage": "https://pg2.lynn.co.kr/",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000515&pblancNo=2026000515",
-   "tel": "0316661003",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2029-05",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": true,
-    "publicHousing": false,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-11-29",
-     "2026-12-01"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "084.9343A",
-     "supplyArea": 110.2002,
-     "households": 109,
-     "special": 200,
-     "price": 59130,
-     "specialBreakdown": {
-      "multiChild": 31,
-      "newlywed": 46,
-      "firstLife": 52,
-      "elderly": 9,
-      "institution": 31,
-      "newborn": 31,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.9075B",
-     "supplyArea": 110.5732,
-     "households": 21,
-     "special": 40,
-     "price": 59130,
-     "specialBreakdown": {
-      "multiChild": 6,
-      "newlywed": 9,
-      "firstLife": 11,
-      "elderly": 2,
-      "institution": 6,
-      "newborn": 6,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.8505D",
-     "supplyArea": 111.0782,
-     "households": 10,
-     "special": 20,
-     "price": 57890,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 5,
-      "elderly": 1,
-      "institution": 3,
-      "newborn": 3,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "094.3143A",
-     "supplyArea": 121.5382,
-     "households": 42,
-     "special": 7,
-     "price": 62010,
-     "specialBreakdown": {
-      "multiChild": 5,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 2,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "05",
-     "type": "094.2875B",
-     "supplyArea": 121.9112,
-     "households": 20,
-     "special": 4,
-     "price": 62010,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "06",
-     "type": "094.3805D",
-     "supplyArea": 122.5975,
-     "households": 5,
-     "special": 1,
-     "price": 56790,
-     "specialBreakdown": {
-      "multiChild": 1,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "07",
-     "type": "101.8311A",
-     "supplyArea": 131.0502,
-     "households": 65,
-     "special": 10,
-     "price": 68190,
-     "specialBreakdown": {
-      "multiChild": 8,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 2,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "08",
-     "type": "101.8531B",
-     "supplyArea": 131.6827,
-     "households": 48,
-     "special": 6,
-     "price": 68100,
-     "specialBreakdown": {
-      "multiChild": 5,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 1,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "09",
-     "type": "111.5911A",
-     "supplyArea": 142.8475,
-     "households": 6,
-     "special": 0,
-     "price": 66760,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "10",
-     "type": "111.4331B",
-     "supplyArea": 143.2625,
-     "households": 9,
-     "special": 0,
-     "price": 68100,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 56790,
-   "priceMax": 68190
-  },
-  {
-   "id": "2026000472",
-   "pblancNo": "2026000472",
-   "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
-   "sido": "경기",
-   "address": "경기도 구리시 구리갈매역세권 B-1블록",
-   "saleType": "민영",
-   "supply": 213,
-   "developer": "(주)신안",
-   "builder": "(주)신안",
-   "homepage": "https://guri.ensvil.com/",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000472&pblancNo=2026000472",
-   "tel": "0315669450",
-   "noticeDate": "2026-10-30",
-   "moveIn": "2028-08",
-   "flags": {
-    "speculation": true,
-    "adjust": true,
-    "priceCap": true,
-    "publicHousing": true,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-11-30",
-     "2026-12-02"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "075.7770 ",
-     "supplyArea": 98.2284,
-     "households": 38,
-     "special": 70,
-     "price": 69580,
-     "specialBreakdown": {
-      "multiChild": 11,
-      "newlywed": 16,
-      "firstLife": 18,
-      "elderly": 3,
-      "institution": 11,
-      "newborn": 11,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.6686 ",
-     "supplyArea": 109.6218,
-     "households": 35,
-     "special": 70,
-     "price": 78500,
-     "specialBreakdown": {
-      "multiChild": 11,
-      "newlywed": 16,
-      "firstLife": 18,
-      "elderly": 3,
-      "institution": 11,
-      "newborn": 11,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 69580,
-   "priceMax": 78500
-  },
-  {
-   "id": "2026000535",
-   "pblancNo": "2026000535",
-   "name": "중앙하이츠 구성 플랫폼시티",
-   "sido": "경기",
-   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-   "saleType": "민영",
-   "supply": 76,
-   "developer": "마북동298의1번지일원가로주택정비사업조합",
-   "builder": "씨에이이앤씨 주식회사",
-   "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000535&pblancNo=2026000535",
-   "tel": "18991008",
-   "noticeDate": "2026-10-29",
-   "moveIn": "2028-06",
-   "flags": {
-    "speculation": true,
-    "adjust": true,
-    "priceCap": false,
-    "publicHousing": false,
-    "largeSite": false,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-11"
-    ],
-    "rank2": [
-     "2026-11-12",
-     "2026-11-12"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-12"
-    ],
-    "announce": "2026-11-18",
-    "contract": [
-     "2026-11-30",
-     "2026-12-02"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "059.9670A",
-     "supplyArea": 77.9443,
-     "households": 7,
-     "special": 11,
-     "price": 62500,
-     "specialBreakdown": {
-      "multiChild": 2,
-      "newlywed": 3,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 1,
-      "newborn": 2,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "059.9898B",
-     "supplyArea": 77.9093,
-     "households": 7,
-     "special": 6,
-     "price": 62530,
-     "specialBreakdown": {
-      "multiChild": 1,
-      "newlywed": 2,
-      "firstLife": 1,
-      "elderly": 0,
-      "institution": 1,
-      "newborn": 1,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "068.9683 ",
-     "supplyArea": 90.223,
-     "households": 4,
-     "special": 1,
-     "price": 71680,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 1,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "074.9857 ",
-     "supplyArea": 98.0971,
-     "households": 12,
-     "special": 11,
-     "price": 77110,
-     "specialBreakdown": {
-      "multiChild": 2,
-      "newlywed": 3,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 2,
-      "newborn": 1,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "05",
-     "type": "079.9780 ",
-     "supplyArea": 105.6823,
-     "households": 7,
-     "special": 5,
-     "price": 82270,
-     "specialBreakdown": {
-      "multiChild": 1,
-      "newlywed": 1,
-      "firstLife": 1,
-      "elderly": 0,
-      "institution": 1,
-      "newborn": 1,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "06",
-     "type": "084.9932 ",
-     "supplyArea": 110.44,
-     "households": 4,
-     "special": 1,
-     "price": 85210,
-     "specialBreakdown": {
-      "multiChild": 0,
-      "newlywed": 1,
-      "firstLife": 0,
-      "elderly": 0,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 62500,
-   "priceMax": 85210
-  },
-  {
-   "id": "2026000525",
-   "pblancNo": "2026000525",
-   "name": "엘리프 시흥 더프라임",
-   "sido": "경기",
-   "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
-   "saleType": "민영",
-   "supply": 304,
-   "developer": "시흥거모피에프브이(주)",
-   "builder": "계룡건설산업(주)",
-   "homepage": "https://www.엘리프시흥더프라임.com",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000525&pblancNo=2026000525",
-   "tel": "16441966",
-   "noticeDate": "2026-10-29",
-   "moveIn": "2029-08",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": true,
-    "publicHousing": true,
-    "largeSite": true,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-17",
-    "contract": [
-     "2026-11-28",
-     "2026-11-30"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "084.9607A",
-     "supplyArea": 109.1983,
-     "households": 95,
-     "special": 164,
-     "price": 59930,
-     "specialBreakdown": {
-      "multiChild": 25,
-      "newlywed": 38,
-      "firstLife": 44,
-      "elderly": 7,
-      "institution": 25,
-      "newborn": 25,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.9236B",
-     "supplyArea": 109.154,
-     "households": 19,
-     "special": 26,
-     "price": 59910,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 6,
-      "firstLife": 7,
-      "elderly": 1,
-      "institution": 4,
-      "newborn": 4,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 59910,
-   "priceMax": 59930
-  },
-  {
-   "id": "2026000499",
-   "pblancNo": "2026000499",
-   "name": "한화포레나 지제역",
-   "sido": "경기",
-   "address": "경기도 평택시 세교동 725번지 일원",
-   "saleType": "민영",
-   "supply": 1098,
-   "developer": "한국투자부동산신탁(주)",
-   "builder": "(주)한화",
-   "homepage": "https://jije.forena.co.kr/",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000499&pblancNo=2026000499",
-   "tel": "16611098",
-   "noticeDate": "2026-10-29",
-   "moveIn": "2029-11",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": false,
-    "publicHousing": false,
-    "largeSite": false,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-09",
-     "2026-11-09"
-    ],
-    "rank1": [
-     "2026-11-10",
-     "2026-11-10"
-    ],
-    "rank2": [
-     "2026-11-11",
-     "2026-11-11"
-    ],
-    "receipt": [
-     "2026-11-09",
-     "2026-11-11"
-    ],
-    "announce": "2026-11-18",
-    "contract": [
-     "2026-11-29",
-     "2026-12-01"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "084.9424A",
-     "supplyArea": 109.3948,
-     "households": 207,
-     "special": 245,
-     "price": 70875,
-     "specialBreakdown": {
-      "multiChild": 44,
-      "newlywed": 67,
-      "firstLife": 31,
-      "elderly": 13,
-      "institution": 45,
-      "newborn": 45,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.9927B",
-     "supplyArea": 109.8412,
-     "households": 97,
-     "special": 111,
-     "price": 70095,
-     "specialBreakdown": {
-      "multiChild": 20,
-      "newlywed": 31,
-      "firstLife": 14,
-      "elderly": 6,
-      "institution": 20,
-      "newborn": 20,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.9839C",
-     "supplyArea": 110.6976,
-     "households": 79,
-     "special": 89,
-     "price": 72450,
-     "specialBreakdown": {
-      "multiChild": 16,
-      "newlywed": 25,
-      "firstLife": 11,
-      "elderly": 5,
-      "institution": 16,
-      "newborn": 16,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "084.9199D",
-     "supplyArea": 109.5072,
-     "households": 57,
-     "special": 65,
-     "price": 72350,
-     "specialBreakdown": {
-      "multiChild": 12,
-      "newlywed": 18,
-      "firstLife": 8,
-      "elderly": 3,
-      "institution": 12,
-      "newborn": 12,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "05",
-     "type": "116.9134 ",
-     "supplyArea": 148.8094,
-     "households": 130,
-     "special": 18,
-     "price": 96845,
-     "specialBreakdown": {
-      "multiChild": 14,
-      "newlywed": 0,
-      "firstLife": 0,
-      "elderly": 4,
-      "institution": 0,
-      "newborn": 0,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 70095,
-   "priceMax": 96845
-  },
   {
    "id": "2026820014",
    "pblancNo": "2026820014",
@@ -9682,6 +8301,542 @@
    "priceMax": 87200
   },
   {
+   "id": "2026000652",
+   "pblancNo": "2026000652",
+   "name": "서대문포레스트힐 중앙하이츠",
+   "sido": "서울",
+   "address": "서울특별시 서대문구 홍은동 322-1 일원",
+   "saleType": "민영",
+   "supply": 77,
+   "developer": "홍은동322의1일원 가로주택정비사업조합",
+   "builder": "씨에이이앤씨 주식회사",
+   "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "tel": "18996730",
+   "noticeDate": "2026-12-24",
+   "moveIn": "2029-05",
+   "flags": {
+    "speculation": true,
+    "adjust": true,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": false,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2027-01-04",
+     "2027-01-04"
+    ],
+    "rank1": [
+     "2027-01-05",
+     "2027-01-06"
+    ],
+    "rank2": [
+     "2027-01-07",
+     "2027-01-07"
+    ],
+    "receipt": [
+     "2027-01-04",
+     "2027-01-07"
+    ],
+    "announce": "2027-01-13",
+    "contract": [
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "036.8514G",
+     "supplyArea": 46.7026,
+     "households": 2,
+     "special": 0,
+     "price": 53900,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.9569A",
+     "supplyArea": 75.2933,
+     "households": 12,
+     "special": 16,
+     "price": 99600,
+     "specialBreakdown": {
+      "multiChild": 3,
+      "newlywed": 4,
+      "firstLife": 2,
+      "elderly": 1,
+      "institution": 3,
+      "newborn": 3,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "061.3222B",
+     "supplyArea": 76.6617,
+     "households": 3,
+     "special": 5,
+     "price": 94500,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "073.0879C",
+     "supplyArea": 91.2233,
+     "households": 2,
+     "special": 1,
+     "price": 115600,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 1,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "05",
+     "type": "073.0211D",
+     "supplyArea": 90.9406,
+     "households": 2,
+     "special": 3,
+     "price": 112200,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "06",
+     "type": "073.1482H",
+     "supplyArea": 91.0863,
+     "households": 2,
+     "special": 1,
+     "price": 117100,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 1,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "07",
+     "type": "073.0879P",
+     "supplyArea": 91.2233,
+     "households": 2,
+     "special": 0,
+     "price": 135400,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "08",
+     "type": "079.0764F",
+     "supplyArea": 98.2581,
+     "households": 3,
+     "special": 4,
+     "price": 115100,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "09",
+     "type": "079.0764P",
+     "supplyArea": 98.2581,
+     "households": 1,
+     "special": 0,
+     "price": 138700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "10",
+     "type": "084.9768E",
+     "supplyArea": 105.2847,
+     "households": 4,
+     "special": 12,
+     "price": 129700,
+     "specialBreakdown": {
+      "multiChild": 2,
+      "newlywed": 3,
+      "firstLife": 2,
+      "elderly": 1,
+      "institution": 2,
+      "newborn": 2,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "11",
+     "type": "084.9768P",
+     "supplyArea": 105.2847,
+     "households": 2,
+     "special": 0,
+     "price": 156200,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 53900,
+   "priceMax": 156200
+  },
+  {
+   "id": "2026000608",
+   "pblancNo": "2026000608",
+   "name": "디에이치 반포124",
+   "sido": "서울",
+   "address": "서울특별시 서초구 반포동 810번지 일대",
+   "saleType": "민영",
+   "supply": 1801,
+   "developer": "반포주공1단지주택재건축정비사업조합",
+   "builder": "현대건설(주)",
+   "homepage": "https://the-h-banpo124.com",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "tel": "0266776080",
+   "noticeDate": "2026-12-24",
+   "moveIn": "2027-12",
+   "flags": {
+    "speculation": true,
+    "adjust": true,
+    "priceCap": true,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": true,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2027-01-04",
+     "2027-01-04"
+    ],
+    "rank1": [
+     "2027-01-05",
+     "2027-01-06"
+    ],
+    "rank2": [
+     "2027-01-07",
+     "2027-01-07"
+    ],
+    "receipt": [
+     "2027-01-04",
+     "2027-01-07"
+    ],
+    "announce": "2027-01-13",
+    "contract": [
+     "2027-01-30",
+     "2027-02-13"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "059.9800A",
+     "supplyArea": 81.41,
+     "households": 55,
+     "special": 70,
+     "price": 244760,
+     "specialBreakdown": {
+      "multiChild": 12,
+      "newlywed": 19,
+      "firstLife": 9,
+      "elderly": 4,
+      "institution": 13,
+      "newborn": 13,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.9900B",
+     "supplyArea": 81.34,
+     "households": 68,
+     "special": 86,
+     "price": 245780,
+     "specialBreakdown": {
+      "multiChild": 16,
+      "newlywed": 23,
+      "firstLife": 11,
+      "elderly": 5,
+      "institution": 16,
+      "newborn": 15,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "080.7200A",
+     "supplyArea": 107.97,
+     "households": 3,
+     "special": 2,
+     "price": 321360,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 1,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "080.6200B",
+     "supplyArea": 108.39,
+     "households": 9,
+     "special": 9,
+     "price": 319330,
+     "specialBreakdown": {
+      "multiChild": 2,
+      "newlywed": 3,
+      "firstLife": 1,
+      "elderly": 1,
+      "institution": 0,
+      "newborn": 2,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "05",
+     "type": "084.9800A",
+     "supplyArea": 113.07,
+     "households": 231,
+     "special": 281,
+     "price": 346790,
+     "specialBreakdown": {
+      "multiChild": 52,
+      "newlywed": 77,
+      "firstLife": 36,
+      "elderly": 15,
+      "institution": 50,
+      "newborn": 51,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "06",
+     "type": "084.9900B",
+     "supplyArea": 114.5,
+     "households": 368,
+     "special": 453,
+     "price": 347710,
+     "specialBreakdown": {
+      "multiChild": 82,
+      "newlywed": 122,
+      "firstLife": 57,
+      "elderly": 25,
+      "institution": 86,
+      "newborn": 81,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "07",
+     "type": "084.9600C",
+     "supplyArea": 114.18,
+     "households": 13,
+     "special": 12,
+     "price": 345020,
+     "specialBreakdown": {
+      "multiChild": 2,
+      "newlywed": 4,
+      "firstLife": 2,
+      "elderly": 1,
+      "institution": 0,
+      "newborn": 3,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "08",
+     "type": "099.9800A",
+     "supplyArea": 133.33,
+     "households": 71,
+     "special": 10,
+     "price": 400900,
+     "specialBreakdown": {
+      "multiChild": 8,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 2,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "09",
+     "type": "114.9200A",
+     "supplyArea": 152.14,
+     "households": 8,
+     "special": 0,
+     "price": 429870,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "10",
+     "type": "114.9700B",
+     "supplyArea": 154.7,
+     "households": 26,
+     "special": 5,
+     "price": 453460,
+     "specialBreakdown": {
+      "multiChild": 4,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 1,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "11",
+     "type": "114.9800C",
+     "supplyArea": 153.86,
+     "households": 4,
+     "special": 0,
+     "price": 423110,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "12",
+     "type": "130.9600A",
+     "supplyArea": 173.86,
+     "households": 10,
+     "special": 2,
+     "price": 480780,
+     "specialBreakdown": {
+      "multiChild": 2,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "13",
+     "type": "130.8900C",
+     "supplyArea": 173.83,
+     "households": 5,
+     "special": 0,
+     "price": 472820,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 244760,
+   "priceMax": 480780
+  },
+  {
    "id": "2026000651",
    "pblancNo": "2026000651",
    "name": "영등포자이 디그니티(조합원 취소분)",
@@ -9801,6 +8956,112 @@
    ],
    "priceMin": 183400,
    "priceMax": 239400
+  },
+  {
+   "id": "2026000534",
+   "pblancNo": "2026000534",
+   "name": "천안역 파크드림 리센트",
+   "sido": "충남",
+   "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+   "saleType": "민영",
+   "supply": 267,
+   "developer": "주식회사 성산개발",
+   "builder": "에이치에스화성(주)",
+   "homepage": "https://www.licent-parkdream.com/",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+   "tel": "15333015",
+   "noticeDate": "2026-12-24",
+   "moveIn": "2028-11",
+   "flags": {
+    "speculation": false,
+    "adjust": false,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": false,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2027-01-18",
+     "2027-01-18"
+    ],
+    "rank1": [
+     "2027-01-19",
+     "2027-01-19"
+    ],
+    "rank2": [
+     "2027-01-20",
+     "2027-01-20"
+    ],
+    "receipt": [
+     "2027-01-18",
+     "2027-01-20"
+    ],
+    "announce": "2027-01-26",
+    "contract": [
+     "2027-02-11",
+     "2027-02-13"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "084.9840A",
+     "supplyArea": 120.257,
+     "households": 75,
+     "special": 79,
+     "price": 59000,
+     "specialBreakdown": {
+      "multiChild": 15,
+      "newlywed": 23,
+      "firstLife": 11,
+      "elderly": 5,
+      "institution": 10,
+      "newborn": 15,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "084.9950B",
+     "supplyArea": 120.273,
+     "households": 28,
+     "special": 42,
+     "price": 59000,
+     "specialBreakdown": {
+      "multiChild": 7,
+      "newlywed": 11,
+      "firstLife": 5,
+      "elderly": 2,
+      "institution": 10,
+      "newborn": 7,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "084.7610C",
+     "supplyArea": 119.942,
+     "households": 19,
+     "special": 24,
+     "price": 60000,
+     "specialBreakdown": {
+      "multiChild": 4,
+      "newlywed": 6,
+      "firstLife": 3,
+      "elderly": 1,
+      "institution": 6,
+      "newborn": 4,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 59000,
+   "priceMax": 60000
   }
  ]
 }
