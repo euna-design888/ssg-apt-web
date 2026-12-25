@@ -120,6 +120,25 @@
     return { min, ded, limit, rate, saved: ded * rate };
   }
 
-  const api = { M, incomeTax, marginalRate, salary, giftTax, dependent, rental, annualLeave, overseas, card };
+  // ⑧ 주휴수당 (근로기준법 제55조·제18조 제3항, 시행령 별표2 비례) — 주 15시간 이상·개근, 통상근로자 주 40시간 가정
+  function weekly({ hourly, hours }) {
+    const holiday = hours >= 15 ? Math.min(hours, 40) / 40 * 8 : 0;
+    return { holiday, base: hours * hourly, extra: holiday * hourly, pay: (hours + holiday) * hourly };
+  }
+
+  // ⑨ 상속 주택 취득세 (지방세법 제11·15·151조) — 전용 85㎡ 이하, 고급주택 아님, 과세표준 = 공시가격
+  function inherit({ price, noHome }) {
+    const rate = noHome ? 0.008 : 0.028, edu = 0.0016;
+    return { rate, acq: price * rate, edu: price * edu, tax: price * (rate + edu) };
+  }
+
+  // ⑩ 자동차세 1월 연납 공제 (지방세법 시행령 제125조, 이자율 5%, 2월 1일~12월 31일 334일)
+  // 예금 이자 비교 = 6월·12월에 낼 돈을 절반씩 5개월·11개월 넣어 둔 이자(세전)
+  function carTax({ yearly, rate = 0 }) {
+    const saved = yearly * 0.05 * 334 / 365;
+    return { saved, pay: yearly - saved, interest: yearly / 2 * rate * (5 + 11) / 12 };
+  }
+
+  const api = { M, incomeTax, marginalRate, salary, giftTax, dependent, rental, annualLeave, overseas, card, weekly, inherit, carTax };
   if (typeof module !== 'undefined') module.exports = api; else root.IDEUK = api;
 })(this);

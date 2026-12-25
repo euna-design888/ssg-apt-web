@@ -119,6 +119,6 @@ h2.s{font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--sub);margin
   .side .ad{margin:0}
   .ad-m{display:none}
   .hi{grid-column:1/-1}.hi h1{font-size:34px}
-  .sit{grid-template-columns:repeat(5,1fr)}.sit li:last-child:nth-child(odd){grid-column:auto}
+  .sit{grid-template-columns:repeat(6,1fr)}.sit li:last-child:nth-child(odd){grid-column:auto}
   .sit a{min-height:124px}
 }

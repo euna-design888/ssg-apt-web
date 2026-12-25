@@ -11,6 +11,7 @@
   const md = (s) => { const [, m, d] = s.split('-'); return `${+m}/${+d}`; };
 
   // in: [키, 라벨, 단위, 기본값, 종류] · slider: [라벨, 최소, 최대, 간격, 기본, 표시함수]
+  const won1 = (v) => `${Math.round(v).toLocaleString()}원`; // 원 단위까지
   const VIEWS = {
     salary: {
       in: [['annual', '연봉', '만 원', 4000], ['meal', '비과세 식대(월)', '만 원', 20], ['family', '공제 가족 수(본인 포함)', '명', 1]],
@@ -116,6 +117,50 @@
     },
   };
 
+  // 4주차
+  Object.assign(VIEWS, {
+    weekly: {
+      in: [['hourly', '시급', '원', 10700], ['hours', '계약서에 정한 일주일 시간', '시간', 15]],
+      slider: ['주 몇 시간과 비교할까요?', 1, 40, 1, 14, (v) => `주 ${v}시간`],
+      run(x, s) {
+        const A = C.weekly({ hourly: x.hourly, hours: x.hours }), B = C.weekly({ hourly: x.hourly, hours: s });
+        return {
+          f: won1, big: won1(A.pay), bigLabel: '일주일 급여(세금·보험료 떼기 전)', bad: !A.holiday,
+          rows: [['일한 시간만', won1(A.base)], ['주휴수당', A.holiday ? `${won1(A.extra)} (${+A.holiday.toFixed(1)}시간분)` : '0원 (주 15시간 미만)'], ['한 달로 치면(4.345주)', won(A.pay * 4.345)]],
+          a: [`주 ${x.hours}시간`, A.pay], b: [`주 ${s}시간`, B.pay],
+          note: `일주일 차이 ${won1(Math.abs(A.pay - B.pay))} · 정한 날에 다 나온 주 기준`,
+        };
+      },
+    },
+    inherit: {
+      in: [['price', '주택 공시가격', '만 원', 50000], ['home', '물려받는 사람 가구에 집이 있나요?', '', 'yes', ['yes', '네, 있어요', 'no', '아니요, 무주택 가구예요']]],
+      slider: ['공시가격이 이만큼이면?', 5000, 200000, 1000, 30000, (v) => won(v * M)],
+      run(x, s) {
+        const n = x.home === 'no', f = (p, noHome) => C.inherit({ price: p * M, noHome });
+        const A = f(x.price, n), B = f(s, n), Y = f(x.price, false), N = f(x.price, true);
+        return {
+          big: won(A.tax), bigLabel: '상속 취득세 + 지방교육세(약)',
+          rows: [['집 있는 가구', won(Y.tax)], ['무주택 가구(조건 충족)', won(N.tax)], ['차이', won(Y.tax - N.tax)]],
+          a: [won(x.price * M), A.tax], b: [won(s * M), B.tax],
+          note: '집 한 채를 한 사람이 단독 상속·전용 85㎡ 이하 기준 · 고급주택은 특례 없음',
+        };
+      },
+    },
+    cartax: {
+      in: [['yearly', '1년 자동차세(지방교육세 빼고)', '원', 300000]],
+      slider: ['그 돈을 예금에 넣는다면 금리는?', 0, 10, 0.5, 3, (v) => `연 ${v}%`],
+      run(x, s) {
+        const A = C.carTax({ yearly: x.yearly, rate: s / 100 });
+        return {
+          f: won1, big: '약 ' + won1(A.saved), bigLabel: '1월에 한 번에 내면 줄어드는 자동차세',
+          rows: [['1월에 낼 돈(약)', won1(A.pay)], ['계산식', '세액 × 5% × 334일 ÷ 365일'], ['지방교육세', '따로 더 줄어요']],
+          a: ['1월에 한 번에 내기', A.saved], b: [`예금 연 ${s}%`, A.interest],
+          note: `예금 이자는 세금 떼기 전 · 차이 약 ${won1(Math.abs(A.saved - A.interest))}`,
+        };
+      },
+    },
+  });
+
   const P = JSON.parse(document.getElementById('page-data').textContent);
   const V = VIEWS[P.view];
   const $ = (id) => document.getElementById(id);
@@ -146,7 +191,7 @@
     $('big_label').textContent = r.bigLabel;
     $('rows').innerHTML = r.rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
     const max = Math.max(r.a[1], r.b[1], r.line || 0, 1);
-    const bar = (cls, [name, v]) => `<div class="bar ${cls}"><span class="nm">${name}</span><span class="track"><i style="width:${Math.max(2, v / max * 100)}%"></i>${r.line ? `<em style="left:${r.line / max * 100}%"></em>` : ''}</span><b>${won(v)}</b></div>`;
+    const bar = (cls, [name, v]) => `<div class="bar ${cls}"><span class="nm">${name}</span><span class="track"><i style="width:${Math.max(2, v / max * 100)}%"></i>${r.line ? `<em style="left:${r.line / max * 100}%"></em>` : ''}</span><b>${(r.f || won)(v)}</b></div>`;
     $('ab').innerHTML = bar('a', r.a) + bar('b', r.b);
     $('ab_note').textContent = r.note;
     if (!used) { used = true; } else if (window.ev) ev('calc_use', { tool: P.slug });
@@ -173,7 +218,7 @@
       g.fillStyle = '#14211a'; g.font = `700 38px ${F}`; g.fillText(n, 70, y);
       g.fillStyle = '#e3e7e4'; g.fillRect(70, y + 22, 940, 44);
       g.fillStyle = col; g.fillRect(70, y + 22, Math.max(8, v / max * 940), 44);
-      g.fillStyle = '#14211a'; g.font = `800 38px ${F}`; g.textAlign = 'right'; g.fillText(won(v), 1010, y); g.textAlign = 'left';
+      g.fillStyle = '#14211a'; g.font = `800 38px ${F}`; g.textAlign = 'right'; g.fillText((last.f || won)(v), 1010, y); g.textAlign = 'left';
     });
     g.fillStyle = '#4b5563'; g.font = `500 32px ${F}`;
     g.fillText('가정을 넣은 대략 계산 · 실제와 다를 수 있어요', 70, 1200);
