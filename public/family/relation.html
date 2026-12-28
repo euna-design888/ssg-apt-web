@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>우리 가족 사주 관계도 | 인연 궁합 · 오행 분석 · 반려동물까지</title>
 <meta name="description" content="가족 생일만 넣으면 누가 누구의 귀인인지, 우리집 서열 1위는 누구인지, 한 장의 가계도로 보여드려요. 각자의 세부 사주도 쉬운 말로 풀이해 드려요.">
-<meta name="theme-color" content="#141312">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="우리 가족 사주 관계도 | 인연 궁합 · 오행 분석">
 <meta property="og:description" content="엄마랑 나 상극? 우리집 서열 1위는 강아지? 생일만 넣으면 인연 가계도가 나와요.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://family.fundmoney8.com/">
+<meta property="og:url" content="https://family.fundmoney8.com/relation.html">
 <meta property="og:image" content="https://family.fundmoney8.com/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://family.fundmoney8.com/">
+<link rel="canonical" href="https://family.fundmoney8.com/relation.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6925161017862158" crossorigin="anonymous"></script>
 <script>/* 공유 링크의 생일 데이터가 GA·Clarity 기록에 남지 않게, 추적 스크립트보다 먼저 주소에서 떼어 냄 */
-try{if(location.hash.startsWith('#d=')){sessionStorage.setItem('fam8_in',location.hash.slice(3));history.replaceState(null,'',location.pathname+location.search)}}catch(_){}
+if(location.hash.startsWith('#d=')){window.fam8In=location.hash.slice(3);history.replaceState(null,'',location.pathname+location.search)}
 /* 옛 모드 주소(/fc → ?m=c, /fk → ?m=k)는 10/1에 분리된 페이지로 보냄. UTM은 그대로 */
-(()=>{const q=new URLSearchParams(location.search),p={c:'couple',k:'kids'}[q.get('m')];if(p){q.delete('m');location.replace('/family/'+p+'.html'+(q+''?'?'+q:''))}})();</script>
+(()=>{const q=new URLSearchParams(location.search),m=q.get('m'),p=m==='c'?'couple':m==='k'?'kids':0;if(p){q.delete('m');location.replace(p+'.html'+(q+''?'?'+q:''))}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-78JGV6PB8S"></script>
 <!-- Microsoft Clarity (히트맵·세션 녹화, 입력칸은 기본 마스킹) 프로젝트 fundmoney8_수익사이트 -->
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yrtpe4hb0z");</script>
@@ -29,17 +29,11 @@ try{if(location.hash.startsWith('#d=')){sessionStorage.setItem('fam8_in',locatio
 <style>
 /* 모서리 규칙: 카드 16px / 입력 12px / 버튼·칩 pill */
 :root{
-  --bg:#141312;--surface:#211f1e;--surface-2:#2b2a28;--line:#59413b;
-  --text:#e6e1df;--mute:#e0bfb7;--accent:#ef6540;--on-accent:#3c0800;--accent-ink:#ffb4a1;
-  --good:#12804F;--good-bg:#DDF3E8;--bad:#C23B3B;--bad-bg:#F9E1E1;--mid:#5C6485;--mid-bg:#2b2a28;
+  --bg:#ffffff;--surface:#ffffff;--surface-2:#f4f4f2;--line:#cfcfca;
+  --text:#1a1a1a;--mute:#555555;--accent:#c62a1c;--on-accent:#ffffff;--accent-ink:#9f1f13;
+  --good:#12804F;--good-bg:#DDF3E8;--bad:#C23B3B;--bad-bg:#F9E1E1;--mid:#5C6485;--mid-bg:#f4f4f2;
   --row-a:#F3F5FA;--row-b:#E9ECF5;--shadow:0 10px 30px rgb(21 26 48 / .08);
 }
-@media (prefers-color-scheme:dark){:root{
-  --bg:#141312;--surface:#211f1e;--surface-2:#2b2a28;--line:#59413b;
-  --text:#e6e1df;--mute:#e0bfb7;--accent:#ef6540;--on-accent:#3c0800;--accent-ink:#ef6540;
-  --good:#5EDBA0;--good-bg:#143A2C;--bad:#FF8484;--bad-bg:#45202A;--mid:#a88a83;--mid-bg:#252C4F;
-  --row-a:#252D58;--row-b:#1D2449;--shadow:0 10px 30px rgb(0 0 0 / .35);
-}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* 어르신 기준: 본문 18px, 가장 작은 글씨 15px, 누르는 곳 최소 52~58px */
@@ -52,62 +46,61 @@ h2{font-size:23px;line-height:1.35;letter-spacing:-.3px;margin:0 0 6px}
 .lead{color:var(--mute);font-size:16px;margin:0 0 16px}
 
 /* hero: 브랜드 영역이라 모드와 무관하게 밤 */
-.hero{position:relative;overflow:hidden;background:#141312;color:#e6e1df;padding:40px 0 34px}
+.hero{position:relative;overflow:hidden;background:#ffffff;color:#1a1a1a;padding:40px 0 34px}
 .hero .wrap{position:relative;z-index:1}
 .hero h1{font-size:38px;line-height:1.2;letter-spacing:-1px;margin:0 0 14px;font-weight:800}
-.hero p{margin:0 0 24px;color:#DADDEE;font-size:18px;max-width:22em}
+.hero p{margin:0 0 24px;color:#555555;font-size:18px;max-width:22em}
 .hero .row{display:flex;flex-wrap:wrap;gap:10px}
 .hero .row .btn{flex:1 1 140px}
 
 /* 결과 화면에선 히어로 대신 얇은 제목줄 */
 .mini{display:none;align-items:center;gap:10px;padding:16px;max-width:560px;margin:0 auto;font-weight:800;font-size:19px}
-.mini i{flex:none;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#FFE6A3,#ef6540 60%,#D9A332)}
-body[data-view=result] .hero{display:none}
+body:is([data-view=result],[data-view=personal]) .hero{display:none}
 body[data-view=result] .mini{display:flex}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:6px 20px;border-radius:999px;border:2px solid transparent;font-weight:800;font-size:19px;line-height:1.25;text-align:center;text-decoration:none;transition:transform .15s cubic-bezier(.16,1,.3,1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:6px 20px;border-radius:3px;border:2px solid transparent;font-weight:800;font-size:19px;line-height:1.25;text-align:center;text-decoration:none;transition:transform .15s cubic-bezier(.16,1,.3,1)}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--accent);color:var(--on-accent)}
 .btn.ghost{background:var(--surface);border-color:var(--line);color:var(--text)}
-.hero .btn.ghost{background:transparent;border-color:#5A6396;color:#e6e1df}
+.hero .btn.ghost{background:transparent;border-color:#767676;color:#1a1a1a}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .btn.wide{width:100%}
 .btn i{font-size:24px;flex:none}
 
 /* build */
 section{padding:28px 0 8px}
-.seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:4px;margin-bottom:16px}
-.seg button{border:0;background:none;border-radius:999px;min-height:50px;padding:0 22px;color:var(--mute);font-weight:700;font-size:18px}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:3px;padding:4px;margin-bottom:16px}
+.seg button{border:0;background:none;border-radius:3px;min-height:50px;padding:0 22px;color:var(--mute);font-weight:700;font-size:18px}
 .seg button.on{background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
 .relgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.rel{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:96px;padding:10px 4px;border-radius:16px;background:var(--surface);border:2px solid var(--line);font-size:17px;font-weight:700;line-height:1.25;transition:transform .15s cubic-bezier(.16,1,.3,1)}
+.rel{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:96px;padding:10px 4px;border-radius:3px;background:var(--surface);border:2px solid var(--line);font-size:17px;font-weight:700;line-height:1.25;transition:transform .15s cubic-bezier(.16,1,.3,1)}
 .rel span{font-size:36px;line-height:1}
 .rel:active{transform:scale(.96)}
 .rel.done{border-color:var(--accent);background:var(--surface-2)}
 details.more{margin-top:10px}
-details.more summary{cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;border:2px dashed var(--line);color:var(--text);font-size:17px;font-weight:700;list-style:none}
+details.more summary{cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:3px;border:2px dashed var(--line);color:var(--text);font-size:17px;font-weight:700;list-style:none}
 details.more summary::-webkit-details-marker{display:none}
 details.more .relgrid{margin-top:10px}
 .members{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
-.member{display:flex;align-items:center;gap:10px;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:10px 12px}
+.member{display:flex;align-items:center;gap:10px;background:var(--surface);border:2px solid var(--line);border-radius:3px;padding:10px 12px}
 .member .av{font-size:36px;flex:none}
 .member .info{flex:1;min-width:0;text-align:left;background:none;border:0;padding:4px 0}
 .member b{display:block;font-size:19px}
 .member small{color:var(--mute);font-size:16px}
-.iconbtn{border:0;background:var(--surface-2);width:52px;height:52px;border-radius:999px;display:grid;place-items:center;color:var(--text);font-size:24px;flex:none}
-.empty{background:var(--surface);border:2px dashed var(--line);border-radius:16px;padding:20px;color:var(--mute);font-size:17px;text-align:center}
+.iconbtn{border:0;background:var(--surface-2);width:52px;height:52px;border-radius:3px;display:grid;place-items:center;color:var(--text);font-size:16px;font-weight:700;flex:none}
+.empty{background:var(--surface);border:2px dashed var(--line);border-radius:3px;padding:20px;color:var(--mute);font-size:17px;text-align:center}
 
 /* sheet */
 dialog{border:0;padding:0;background:transparent;max-width:none;width:100%;max-height:100dvh;margin:auto auto 0}
 dialog::backdrop{background:rgb(8 10 22 / .6)}
-.sheet{background:var(--surface);color:var(--text);border-radius:16px 16px 0 0;padding:22px 16px calc(22px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;max-height:100dvh;overflow-y:auto}
-@media (min-width:600px){dialog{margin:auto}.sheet{border-radius:16px}}
+.sheet{background:var(--surface);color:var(--text);border-radius:3px;padding:22px 16px calc(22px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;max-height:100dvh;overflow-y:auto}
+@media (min-width:600px){dialog{margin:auto}.sheet{border-radius:3px}}
 .sheet h3{margin:0 0 4px;font-size:24px;display:flex;align-items:center;gap:10px}
 .field{display:grid;gap:8px;margin-top:18px}
 .field label,.flabel{font-size:18px;font-weight:700;color:var(--text)}
 .help{font-size:16px;color:var(--mute);font-weight:400}
-input,select{width:100%;min-height:58px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:20px}
+input,select{width:100%;min-height:58px;padding:0 14px;border-radius:3px;border:2px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:20px}
 input:focus,select:focus{outline:3px solid var(--accent);outline-offset:1px}
 input::placeholder{color:var(--mute);font-size:17px}
 .date{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px}
@@ -118,28 +111,27 @@ input::placeholder{color:var(--mute);font-size:17px}
 .sheet .actions{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin-top:8px}
 
 /* result */
-.verdict{background:#141312;color:#e6e1df;border-radius:16px;padding:24px 18px;position:relative;overflow:hidden}
+.verdict{background:#ffffff;color:#1a1a1a;border-radius:3px;padding:24px 18px;position:relative;overflow:hidden}
 .verdict .top{display:flex;align-items:center;gap:12px}
-.verdict .moonbox{width:72px}
-.verdict .k{position:relative;font-size:16px;color:#DADDEE}
+.verdict .k{position:relative;font-size:16px;color:#555555}
 .verdict .v{position:relative;font-size:32px;font-weight:800;line-height:1.3;letter-spacing:-.6px;margin:6px 0 12px;white-space:pre-line}
-.verdict .s{position:relative;color:#ef6540;font-weight:700;font-size:19px}
-.banner{background:var(--accent);color:var(--on-accent);border-radius:16px;padding:16px;font-weight:800;font-size:19px}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 16px;box-shadow:var(--shadow);margin-top:14px}
-.bar{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:14px 0 10px;gap:2px}
+.verdict .s{position:relative;color:#c62a1c;font-weight:700;font-size:19px}
+.banner{background:var(--accent);color:var(--on-accent);border-radius:3px;padding:16px;font-weight:800;font-size:19px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:20px 16px;box-shadow:var(--shadow);margin-top:14px}
+.bar{display:flex;height:16px;border-radius:3px;overflow:hidden;margin:14px 0 10px;gap:2px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:16px;color:var(--mute)}
 .pchips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 8px}
-.pchip{border:2px solid var(--line);background:var(--surface);border-radius:999px;min-height:52px;padding:0 16px;font-weight:700;font-size:18px}
+.pchip{border:2px solid var(--line);background:var(--surface);border-radius:3px;min-height:52px;padding:0 16px;font-weight:700;font-size:18px}
 .pchip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
-.duo>div{border-radius:12px;padding:14px}
+.duo>div{border-radius:3px;padding:14px}
 .duo .g{background:var(--good-bg)}.duo .b{background:var(--bad-bg)}
 .duo small{display:block;font-size:15px;color:var(--text);opacity:.8}
 .duo b{font-size:20px}
-.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:15px;font-weight:800;white-space:nowrap}
+.tag{display:inline-block;padding:3px 10px;border-radius:3px;font-size:15px;font-weight:800;white-space:nowrap}
 .good{background:var(--good-bg);color:var(--good)}.bad{background:var(--bad-bg);color:var(--bad)}.mid{background:var(--mid-bg);color:var(--mid)}
 .rel-list{display:flex;flex-wrap:wrap;gap:8px}
-.rel-list span{background:var(--surface-2);border-radius:999px;padding:6px 12px;font-size:16px}
+.rel-list span{background:var(--surface-2);border-radius:3px;padding:6px 12px;font-size:16px}
 #ego{display:block;width:calc(100% + 20px);max-width:480px;margin:6px -10px 0;touch-action:manipulation}
 #ego .node{fill:var(--surface)}
 #ego .e-good{stroke:var(--good)}#ego .e-bad{stroke:var(--bad)}#ego .e-mid{stroke:var(--mid)}
@@ -158,42 +150,34 @@ details.tree[open] summary i{transform:rotate(180deg)}
 #map .nm{fill:var(--text);font-size:21px;font-weight:800;stroke:var(--row-a);stroke-width:4;paint-order:stroke}
 #map .e-good{stroke:var(--good)}#map .e-bad{stroke:var(--bad)}#map .e-mid{stroke:var(--mid)}
 /* 오행 인연 엠블럼: 목화토금수 5원소 노드 네트워크 */
-.moonbox{position:relative;aspect-ratio:1;border-radius:50%;flex:none;background:radial-gradient(circle at 45% 45%,rgba(37,45,88,.92) 0,rgba(14,18,38,.98) 72%);border:1.5px solid rgba(242,193,78,.35);box-shadow:0 0 35px rgba(242,193,78,.18)}
-.moonbox svg{position:absolute;left:5%;top:5%;width:90%;height:90%;overflow:visible}
-.hero-moon{width:min(44vw,190px);margin:0 -4px -30px auto}
 .hero-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
-.hero-tag{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.08);color:#DADDEE;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:700}
-.hero-tag.hi{background:rgba(242,193,78,.16);color:#ef6540;border-color:rgba(242,193,78,.36)}
-.orbit-rotate{animation:orbit-spin 26s linear infinite}
-.orbit-pulse{animation:orbit-pulse 3.2s ease-in-out infinite}
-@keyframes orbit-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@keyframes orbit-pulse{0%,100%{filter:drop-shadow(0 0 4px rgba(242,193,78,.4))}50%{filter:drop-shadow(0 0 14px rgba(242,193,78,.85))}}
+.hero-tag{display:inline-flex;align-items:center;gap:4px;background:var(--surface-2);color:#555555;border:1px solid var(--line);border-radius:3px;padding:3px 10px;font-size:15px;font-weight:700}
+.hero-tag.hi{background:#fbe9e6;color:#c62a1c;border-color:#c62a1c}
 .qa-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
 .qa-head .phase{font-size:44px;line-height:1}
 .qa-head b{display:block;font-size:19px}
 .qa-list{display:grid;gap:10px;margin-top:14px}
-.qa{display:flex;align-items:center;gap:12px;width:100%;min-height:68px;padding:12px 16px;border-radius:16px;border:2px solid var(--line);background:var(--surface);text-align:left;font-size:19px;font-weight:700;line-height:1.35;transition:transform .15s cubic-bezier(.16,1,.3,1)}
+.qa{display:flex;align-items:center;gap:12px;width:100%;min-height:68px;padding:12px 16px;border-radius:3px;border:2px solid var(--line);background:var(--surface);text-align:left;font-size:19px;font-weight:700;line-height:1.35;transition:transform .15s cubic-bezier(.16,1,.3,1)}
 .qa:active{transform:scale(.98)}
 .qa .qe{font-size:32px;flex:none}
-.qa .go{margin-left:auto;flex:none;font-size:15px;font-weight:800;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:6px 12px}
+.qa .go{margin-left:auto;flex:none;font-size:15px;font-weight:800;color:var(--on-accent);background:var(--accent);border-radius:3px;padding:6px 12px}
 .qa.spin,.qa.done{border-color:var(--accent);background:var(--surface-2)}
 .qa.done{align-items:flex-start;cursor:default}
 .qa .mm{width:64px}
 .qa .q{display:block;font-size:16px;color:var(--mute);font-weight:700}
 .qa .ans{display:block;font-size:24px;font-weight:800;margin-top:2px}
 .qa small{display:block;font-size:16px;font-weight:500;color:var(--mute);margin-top:4px}
-.full{margin-top:14px;border-radius:16px;background:#141312;color:#e6e1df;padding:22px 18px;text-align:center}
-.full .moonbox{width:170px;margin:0 auto 14px}
+.full{margin-top:14px;border-radius:3px;background:#ffffff;color:#1a1a1a;padding:22px 18px;text-align:center}
 .full b{display:block;font-size:24px;margin-bottom:8px}
-.full p{margin:0 0 14px;font-size:18px;color:#DADDEE}
+.full p{margin:0 0 14px;font-size:18px;color:#555555}
 .warn{margin:12px 0 0;font-size:17px;color:var(--mute)}
 .roles{display:grid;gap:10px;margin-top:14px}
-.role{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:var(--surface-2);position:relative}
+.role{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:3px;background:var(--surface-2);position:relative}
 .role .av{font-size:40px;line-height:1;flex:none}
 .role b{font-size:20px}
 .role .t{display:block;color:var(--accent-ink);font-weight:800;font-size:19px}
 .role small{color:var(--mute);display:block;font-size:16px;margin-top:4px}
-.role .saju-btn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:8px 16px;border-radius:999px;border:2px solid var(--accent);background:rgba(242,182,50,.08);color:var(--accent-ink);font-size:16px;font-weight:800;cursor:pointer;transition:all .2s ease}
+.role .saju-btn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:8px 16px;border-radius:3px;border:2px solid var(--accent);background:transparent;color:var(--accent-ink);font-size:16px;font-weight:800;cursor:pointer;transition:all .2s ease}
 .role .saju-btn:hover{background:var(--accent);color:var(--on-accent);transform:scale(1.02)}
 .role .saju-btn:active{transform:scale(.97)}
 .role .saju-btn i{font-size:18px}
@@ -209,7 +193,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
 /* 광고: 버튼과 붙지 않게 위아래 여백, "광고" 표시 */
 .ad{margin:22px 0;min-height:110px}
 .adlab{display:block;font-size:15px;color:var(--mute);margin-bottom:4px}
-.kcard{margin-top:12px;padding:16px;border-radius:16px;background:var(--surface-2);border-left:6px solid var(--line)}
+.kcard{margin-top:12px;padding:16px;border-radius:3px;background:var(--surface-2);border-left:6px solid var(--line)}
 .kcard .kt{display:block;font-size:22px;font-weight:800;line-height:1.35}
 .kcard .kd{display:block;color:var(--mute);font-size:16px;margin-top:2px}
 .say{display:grid;gap:8px;margin-top:10px;font-size:17px}
@@ -225,38 +209,38 @@ details.tree[open] summary i{transform:rotate(180deg)}
 /* 개인 사주 상세 화면 */
 .personal-saju{animation:fadeSlideIn .4s cubic-bezier(.16,1,.3,1) both}
 @keyframes fadeSlideIn{from{opacity:0;transform:translateY(20px)}}
-.saju-header{background:#141312;color:#e6e1df;border-radius:16px;padding:24px 18px;margin-bottom:14px}
+.saju-header{background:#ffffff;color:#1a1a1a;border-radius:3px;padding:24px 18px;margin-bottom:14px}
 .saju-header .name-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .saju-header .name-row .av{font-size:48px}
-.saju-header .name-row h2{color:#e6e1df;font-size:28px;margin:0}
-.saju-header .name-row small{color:#DADDEE;font-size:16px;display:block}
+.saju-header .name-row h2{color:#1a1a1a;font-size:28px;margin:0}
+.saju-header .name-row small{color:#555555;font-size:16px;display:block}
 /* 사주 원국표 */
 .pillar-table{width:100%;border-collapse:separate;border-spacing:4px;margin:14px 0}
-.pillar-table th{font-size:14px;color:#a88a83;font-weight:600;padding:4px 0}
-.pillar-table td{text-align:center;padding:12px 6px;border-radius:12px;font-size:20px;font-weight:800;line-height:1.3}
-.pillar-table .stem{background:#2b2a28;color:#ef6540}
-.pillar-table .branch{background:#1D2449;color:#DADDEE}
-.pillar-table .stem-day{background:linear-gradient(135deg,#3D3000,#5A4500);color:#ef6540;box-shadow:0 0 12px rgba(242,193,78,.25)}
-.pillar-table .branch-day{background:linear-gradient(135deg,#2A2040,#352A58);color:#e6e1df}
+.pillar-table th{font-size:15px;color:#5f5f5f;font-weight:600;padding:4px 0}
+.pillar-table td{text-align:center;padding:12px 6px;border-radius:3px;font-size:20px;font-weight:800;line-height:1.3}
+.pillar-table .stem{background:#f4f4f2;color:#c62a1c}
+.pillar-table .branch{background:#f4f4f2;color:#555555}
+.pillar-table .stem-day{background:#fbe9e6;color:#9f1f13}
+.pillar-table .branch-day{background:#fbe9e6;color:#1a1a1a}
 .pillar-table .elem-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:middle}
-.pillar-label{font-size:13px;color:#a88a83;display:block;margin-top:2px;font-weight:400}
+.pillar-label{font-size:15px;color:#5f5f5f;display:block;margin-top:2px;font-weight:400}
 /* 오행 분포 차트 */
 .oh-chart{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0}
-.oh-item{text-align:center;padding:12px 4px;border-radius:12px;background:var(--surface-2);transition:transform .2s}
+.oh-item{text-align:center;padding:12px 4px;border-radius:3px;background:var(--surface-2);transition:transform .2s}
 .oh-item:hover{transform:translateY(-2px)}
 .oh-item .oh-emoji{font-size:28px;display:block}
 .oh-item .oh-name{font-size:15px;font-weight:700;display:block;margin:4px 0}
 .oh-item .oh-bar-wrap{height:60px;display:flex;align-items:flex-end;justify-content:center}
 .oh-item .oh-bar{width:24px;border-radius:6px 6px 0 0;min-height:4px;transition:height .6s cubic-bezier(.16,1,.3,1)}
 .oh-item .oh-count{font-size:20px;font-weight:800;margin-top:6px;display:block}
-.oh-item.dominant{border:2px solid var(--accent);background:rgba(242,182,50,.08)}
+.oh-item.dominant{border:2px solid var(--accent);background:transparent}
 .oh-item.lacking{border:2px dashed var(--bad);background:var(--bad-bg);opacity:.8}
 /* 해석 카드 */
-.interp-card{padding:16px;border-radius:16px;background:var(--surface-2);margin-top:10px}
+.interp-card{padding:16px;border-radius:3px;background:var(--surface-2);margin-top:10px}
 .interp-card h3{margin:0 0 8px;font-size:20px;display:flex;align-items:center;gap:8px}
 .interp-card p{margin:0;font-size:17px;line-height:1.6;color:var(--text)}
 .interp-card .sub{color:var(--mute);font-size:16px;margin-top:6px}
-.year-card{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--line);margin-top:10px}
+.year-card{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:3px;background:var(--surface-2);border:1px solid var(--line);margin-top:10px}
 .year-card .yr-emoji{font-size:36px;flex:none}
 .year-card b{font-size:19px;display:block}
 .year-card .yr-desc{font-size:16px;color:var(--mute);margin-top:4px}
@@ -274,41 +258,42 @@ details.tree[open] summary i{transform:rotate(180deg)}
   @keyframes sheet{from{transform:translateY(40px);opacity:.4}}
 }
 /* 글로벌 상단 서비스 탭 */
-.global-nav{background:rgba(14,18,38,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:100;padding:6px 0}
+.global-nav{background:var(--bg);border-bottom:2px solid var(--text);position:sticky;top:0;z-index:100;padding:4px 0}
 .global-nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .global-nav .wrap::-webkit-scrollbar{display:none}
-.g-tab{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font-size:15px;font-weight:700;color:#a88a83;text-decoration:none;white-space:nowrap;transition:all .15s}
-.g-tab:hover{color:#e6e1df;background:rgba(255,255,255,.05)}
-.g-tab.active{background:var(--accent);color:var(--on-accent);box-shadow:0 2px 10px rgba(242,182,50,.3)}
+.g-tab{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:3px;font-size:15px;font-weight:700;color:#5f5f5f;text-decoration:none;white-space:nowrap;transition:all .15s}
+.g-tab:hover{background:var(--surface-2)}
+.g-tab.active{color:var(--accent)}
+.g-home{display:inline-flex;align-items:center;min-height:52px;padding:0 14px 0 4px;margin-right:4px;border-right:1px solid var(--line);font-size:17px;font-weight:800;color:#1a1a1a;text-decoration:none;white-space:nowrap}
+.global-nav .g-tab{min-height:52px;font-size:16px;color:#333333}.global-nav .g-tab.active{color:var(--accent)}
+.fam-kick{margin:0 0 8px;font-size:17px;font-weight:800;color:var(--accent)}
+@media(max-width:400px){.global-nav .g-tab{padding:0 10px}.g-home{padding-right:10px}}
+.more-saju{margin:36px 0 8px}.more-saju b{display:block;font-size:18px;margin-bottom:10px}.more-saju div{display:flex;flex-wrap:wrap;gap:8px}
+.more-saju a{display:inline-flex;align-items:center;min-height:52px;padding:0 16px;border:1px solid #767676;border-radius:3px;color:inherit;font-size:17px;font-weight:700;text-decoration:none}
 </style>
 </head>
 <body>
-<nav class="global-nav" aria-label="사주 분석 서비스 목록">
+<nav class="global-nav" aria-label="가족 사주 메뉴">
   <div class="wrap">
-    <a href="index.html" class="g-tab">🔮 내 사주</a>
-    <a href="relation.html" class="g-tab active">👨‍👩‍👧 가족 관계도</a>
-    <a href="couple.html" class="g-tab">💑 커플·부부 궁합</a>
-    <a href="kids.html" class="g-tab">👶 아이 기질 & 궁합</a>
+    <a href="index.html" class="g-home">무료사주</a>
+    <a href="relation.html" class="g-tab active" aria-current="page">가족 관계도</a>
+    <a href="couple.html" class="g-tab">커플 궁합</a>
+    <a href="kids.html" class="g-tab">아이 기질</a>
   </div>
 </nav>
 <header class="hero">
   <div class="wrap">
-    <div class="moonbox hero-moon" id="heroMoon" aria-hidden="true"></div>
-    <div class="hero-tags">
-      <span class="hero-tag hi">🔮 오행 인연 분석</span>
-      <span class="hero-tag">👨‍👩‍👧 가족 관계도</span>
-      <span class="hero-tag">🐾 반려동물 포함</span>
-    </div>
+    <p class="fam-kick">가족 사주 채널</p>
     <h1>우리 가족<br>사주 관계도</h1>
     <p>생일만 넣으면 누가 귀인이고 누가 앙숙인지, 우리집 서열 1위와 각자의 세부 사주까지 한 장으로 나와요.</p>
     <div class="row">
       <a class="btn primary" href="#build">가족 넣기</a>
-      <button class="btn ghost" id="demo" type="button">예시 보기</button>
+      <button class="btn ghost" id="demo" type="button" disabled>예시 보기</button>
     </div>
   </div>
 </header>
 
-<div class="mini"><i aria-hidden="true"></i>우리 가족 사주 관계도</div>
+<div class="mini">우리 가족 사주 관계도</div>
 <main class="wrap">
   <section id="build">
     <h2>누구를 넣을까요?</h2>
@@ -317,7 +302,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
       <button type="button" data-k="h" class="on">사람</button>
       <button type="button" data-k="p">반려동물</button>
     </div>
-    <div id="relArea"></div>
+    <div id="relArea"><p class="lead">만세력을 불러오는 중이에요…</p></div>
     <h2 style="margin-top:26px">우리 가족 <span id="cnt" class="help"></span></h2>
     <ul class="members" id="members" data-clarity-mask="true"></ul>
   </section>
@@ -326,7 +311,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
     <div id="sharedBanner" class="banner reveal hidden" style="margin-bottom:12px">가족이 보낸 관계도예요. 아래에서 본인을 눌러 보세요.</div>
 
     <div class="verdict reveal" style="--i:0">
-      <div class="top"><div class="moonbox" id="verdictMoon" aria-hidden="true"></div><div class="k">사주로 본 우리 가족 한줄 총평</div></div>
+      <div class="top"><div class="k">사주로 본 우리 가족 한줄 총평</div></div>
       <div class="v" id="verdict"></div>
       <div class="s" id="verdictSub"></div>
     </div>
@@ -342,7 +327,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
     </div>
 
     <div class="panel reveal" style="--i:1">
-      <h2>🔮 우리 집 인연 시크릿 Q&A</h2>
+      <h2>우리 집 인연 시크릿 Q&A</h2>
       <div class="qa-head"><span class="phase" id="qaPhase">🌱</span><div><b id="qaCount"></b><span class="lead" style="margin:0">카드를 열 때마다 인연 조각이 맞춰져요. 다 열면 종합 복덩이 카드가 열려요.</span></div></div>
       <div class="qa-list" id="qaList"></div>
       <div id="qaFull"></div>
@@ -394,13 +379,13 @@ details.tree[open] summary i{transform:rotate(180deg)}
       <button class="btn ghost wide hidden" data-act="mine" type="button" id="mineBtn"><i class="ph ph-plus"></i>우리 가족도 해보기</button>
     </div>
 
-    <a class="btn ghost wide" id="pairsLink" href="#" style="margin-top:14px">💞 1:1 궁합 다 보기 <i class="ph ph-arrow-right"></i></a>
+    <a class="btn ghost wide" id="pairsLink" href="#" style="margin-top:14px">1:1 궁합 다 보기 <i class="ph ph-arrow-right"></i></a>
 
     <div class="panel" style="margin-top:18px;text-align:center">
-      <h2>🔮 다른 사주 분석도 해보세요</h2>
+      <h2>다른 사주 분석도 해보세요</h2>
       <p class="lead" style="margin:0 0 12px">각각 따로 더 깊이 분석해 드려요</p>
-      <a class="btn ghost wide" href="couple.html" style="margin-bottom:10px">💑 커플 궁합 보기 <i class="ph ph-arrow-right"></i></a>
-      <a class="btn ghost wide" href="kids.html">👶 우리 아이 기질 보기 <i class="ph ph-arrow-right"></i></a>
+      <a class="btn ghost wide" href="couple.html" style="margin-bottom:10px">커플 궁합 보기 <i class="ph ph-arrow-right"></i></a>
+      <a class="btn ghost wide" href="kids.html">우리 아이 기질 보기 <i class="ph ph-arrow-right"></i></a>
     </div>
   </section>
 
@@ -423,6 +408,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
     <a class="btn primary wide" id="backLink" href="#">결과로 돌아가기</a>
   </section>
 
+  <nav class="more-saju" aria-label="다른 무료 운세"><b>혼자 보는 무료 운세</b><div><a href="year.html">2027 신년운세</a><a href="tojeong.html">토정비결</a><a href="today.html">오늘의 운세</a><a href="saju.html">평생사주</a><a href="manse.html">만세력</a></div></nav>
   <p class="foot">재미로 보는 콘텐츠예요. 사주 계산은 한국천문연구원 음력 자료와 절입 시각 기준 만세력(ssaju)으로 하고, 궁합·역할 해석은 놀이용입니다.<br>입력한 생일은 서버로 보내지 않아요. 방문 통계(구글 애널리틱스, MS Clarity)와 광고(구글 애드센스)에 쿠키를 씁니다 · <a href="/privacy">개인정보처리방침</a> · <a href="/">fundmoney8.com</a></p>
 </main>
 
@@ -466,7 +452,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
   <div class="sheet">
     <h3>사진 저장</h3>
     <p class="lead" style="margin:4px 0 12px">사진을 <b>손가락으로 길게 눌러</b> '이미지 저장'을 누르거나, 아래 버튼을 누르세요.</p>
-    <img id="imgOut" alt="우리 가족 사주 관계도 결과 사진" style="display:block;width:100%;border-radius:12px">
+    <img id="imgOut" alt="우리 가족 사주 관계도 결과 사진" style="display:block;width:100%;border-radius:3px">
     <div class="actions" style="margin-top:14px">
       <button class="btn ghost" type="button" id="imgClose">닫기</button>
       <a class="btn primary" id="imgDown" download="우리가족_사주관계도.png">파일로 받기</a>
@@ -477,9 +463,9 @@ details.tree[open] summary i{transform:rotate(180deg)}
 
 <script type="module">
 // 만세력: ssaju (MIT, github.com/golbin/ssaju). CDN이 막히면 입력 단계에서 안내
-let calculateSaju=null;
-try{({calculateSaju}=await import('https://cdn.jsdelivr.net/npm/ssaju@0.2.0/+esm'))}catch(_){}
-const EL=['나무','불','흙','쇠','물'], ELE=['🌳','🔥','⛰️','⚔️','💧'], ELC=['#2FB67C','#EF5B5B','#E0A526','#8E98B8','#3D8BEA'];
+let calculateSaju=null,power=null,isFuture=null,isEdge=null;
+try{({calculateSaju,power,isFuture,isEdge}=await import('./saju-engine.js'))}catch(_){}
+const EL=['나무','불','흙','쇠','물'], ELE=['🌳','🔥','⛰️','⚔️','💧'], ELC=['#1f8a58','#c8392f','#9a6b00','#5b6582','#1d62b8'];
 const ST='甲乙丙丁戊己庚辛壬癸', STK='갑을병정무기경신임계', BR='子丑寅卯辰巳午未申酉戌亥', BRK='자축인묘진사오미신유술해';
 const BREL=[4,2,0,0,2,1,1,2,3,3,2,4];
 const ANIMAL=['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
@@ -525,25 +511,24 @@ function clean(arr){
     if(!k||!/^\d{4}-\d{2}-\d{2}$/.test(m.d))return [];
     const t=m.t==='l'?'l':'s';
     const c={r:m.r,e:k.e,pet:k.pet,n:String(m.n||'').slice(0,8),t,lp:t==='l'&&m.lp?1:0,d:m.d,h:!k.pet&&Number.isInteger(m.h)&&m.h>=0&&m.h<13?m.h:-1,g:m.g==='m'||m.g==='f'?m.g:''};
-    try{saju(c)}catch(_){return []}
+    try{saju(c);if(isFuture(c))return []}catch(_){return []}
     return [c];
   });
 }
 // 예시·공유 링크로 본 가족은 내 저장본을 덮어쓰지 않음
 const load=()=>{try{return clean(JSON.parse(localStorage.getItem(SKEY)||'[]'))}catch(_){return []}};
-const store=()=>{if(demo||shared)return;try{localStorage.setItem(SKEY,JSON.stringify(family))}catch(_){}};
+const store=()=>{if(demo||shared||!calculateSaju)return;try{localStorage.setItem(SKEY,JSON.stringify(family))}catch(_){}};
 
 // ---------- 사주 계산 ----------
 function saju(m){
   const [y,mo,d]=m.d.split('-').map(Number), [hh,mm]=m.h>=0?HM(m.h):[12,0], human=!m.pet&&m.g;
   const r=calculateSaju({year:y,month:mo,day:d,hour:hh,minute:mm,calendar:m.t==='l'?'lunar':'solar',leap:!!m.lp,...(human?{gender:m.g==='f'?'여':'남'}:{})});
   const pd=r.pillarDetails, keys=['year','month','day',...(m.h>=0?['hour']:[])]; // 시간 모르면 시주는 빼고 셈
-  const P=keys.map(k=>[pd[k].stemIdx,pd[k].branchIdx]), A=r.advanced||{};
+  const P=keys.map(k=>[pd[k].stemIdx,pd[k].branchIdx]), W=power(pd,keys);
   return {P,ds:P[2][0],db:P[2][1],yb:P[0][1],el:P[2][0]>>1,sd:new Date(Date.UTC(r.solar.year,r.solar.month-1,r.solar.day)),
-    str:A.dayStrength?.strength, score:A.dayStrength?.score,
-    ys:[...new Set((A.yongsin||[]).map(c=>ST.indexOf(c)>>1).filter(e=>e>=0))],
+    str:W.level, ys:[W.yong],
     daeun:human?r.daeun?.current:null, se27:r.seyun?.find(v=>v.year===2027),
-    pillarDetails:pd, keys, advanced:A};
+    pillarDetails:pd, keys};
 }
 const STR_K={strong:'기운이 센 편 (신강)',neutral:'균형 잡힌 편 (중화)',weak:'기운이 여린 편 (신약)'};
 const STR_DESC={
@@ -619,7 +604,7 @@ function assignRoles(fam,pairs){
 }
 
 // ---------- 2027 정미년 ----------
-const YEAR=[['재능 폭발','새 일을 시작하기 좋은 해',1.5],['내 편 증가','독립·창업 기운',1],['귀인·문서운','공부·자격증·계약에 좋은 해',2.5],['승진·감투','책임이 커지는 해',2],['재물운 상승','돈이 들어오는 해',3]];
+const YEAR=[['재능 폭발','새 일을 시작하기 좋은 해',1.5],['내 편 증가','독립·창업 기운',1],['귀인·문서운','공부·자격증·계약에 좋은 해',2.5],['승진·감투','책임이 커지는 해',2],['살림운 활발','돈 쓸 일과 벌 일을 함께 챙기는 해',3]];
 const TG_CAT={식신:0,상관:0,비견:1,겁재:1,편인:2,정인:2,편관:3,정관:3,편재:4,정재:4};
 function yearLuck(m){
   const y=YEAR[TG_CAT[m.s.se27?.tenGodStem]??m.s.el]; let sc=y[2], note=y[1];
@@ -675,9 +660,9 @@ function renderMembers(){
   $('cnt').textContent=family.length?`${family.length}/${LIM}명`:'';
   $('members').innerHTML=family.length?family.map((m,i)=>{
     const [y,mo,d]=m.d.split('-');
-    return `<li class="member"><span class="av">${m.e}</span><button type="button" class="info" data-edit="${i}"><b>${esc(dispName(m,family))}</b><small>${y}.${+mo}.${+d} ${m.g?(m.pet?(m.g==='f'?'암컷, ':'수컷, '):(m.g==='f'?'여, ':'남, ')):''}${m.t==='l'?'음력'+(m.lp?'(윤)':''):'양력'}${m.h>=0?', '+HOURS[m.h].split(' ')[0]+(m.h===0?'(새벽)':m.h===12?'(밤)':''):''}</small></button>
-      <button type="button" class="iconbtn" data-edit="${i}" aria-label="수정"><i class="ph ph-pencil-simple"></i></button>
-      <button type="button" class="iconbtn" data-del="${i}" aria-label="삭제"><i class="ph ph-trash"></i></button></li>`;
+    return `<li class="member"><span class="av">${m.e}</span><button type="button" class="info" data-edit="${i}"><b>${esc(dispName(m,family))}</b><small>${y}.${+mo}.${+d} ${m.g?(m.pet?(m.g==='f'?'암컷, ':'수컷, '):(m.g==='f'?'여, ':'남, ')):''}${m.t==='l'?'음력'+(m.lp?'(윤)':''):'양력'}${m.h>=0?', '+HOURS[m.h].split(' ')[0]+(m.h===0?'(새벽)':m.h===12?'(밤)':''):''}${isEdge(m)?'<br>절기가 바뀌는 날이라 태어난 시각에 따라 사주가 달라질 수 있어요':''}</small></button>
+      <button type="button" class="iconbtn" data-edit="${i}">수정</button>
+      <button type="button" class="iconbtn" data-del="${i}">삭제</button></li>`;
   }).join(''):`<li class="empty">아직 아무도 없어요. 위에서 가족을 눌러 2명 이상 넣어 주세요.</li>`;
   renderRel();dock();store();
 }
@@ -722,8 +707,8 @@ $('sheetForm').onsubmit=e=>{
   if(!draft.pet&&!gsel){err.textContent='성별을 골라 주세요';return}
   if(!(y>=1900&&y<=new Date().getFullYear()&&mo>=1&&mo<=12&&d>=1&&d<=31)){err.textContent='생일을 숫자로 정확히 넣어 주세요. 예: 1965 / 3 / 12';return}
   const m={...draft,n:$('nm').value.trim().slice(0,8),t:cal,lp:cal==='l'&&$('leap').checked?1:0,d:`${y}-${String(mo).padStart(2,'0')}-${String(d).padStart(2,'0')}`,h:draft.pet?-1:+$('hr').value,g:gsel};
-  let sj;try{sj=saju(m)}catch(_){err.textContent='없는 날짜예요. 날짜와 음력·윤달 여부를 확인해 주세요';return}
-  if(sj.sd>new Date()){err.textContent='미래 날짜는 넣을 수 없어요';return}
+  try{saju(m)}catch(_){err.textContent='없는 날짜예요. 날짜와 음력·윤달 여부를 확인해 주세요';return}
+  if(isFuture(m)){err.textContent='미래 날짜는 넣을 수 없어요';return}
   if(editing>=0)family[editing]=m;else family.push(m);
   $('sheet').close();renderMembers();
 };
@@ -812,15 +797,15 @@ function showPersonalSaju(idx){
   // 사주 원국표
   const pillarNames=s.keys.map(k=>({year:'년주 (조상·사회)',month:'월주 (부모·직업)',day:'일주 (나·배우자)',hour:'시주 (자녀·노년)'}[k]));
   const pillarLabels=s.keys.map(k=>({year:'년',month:'월',day:'일',hour:'시'}[k]));
-  let pillarHTML=`<table class="pillar-table"><thead><tr>${pillarLabels.map((l,i)=>`<th>${l}<br><span style="font-size:12px;opacity:.7">${pillarNames[i]}</span></th>`).join('')}</tr></thead><tbody>`;
-  pillarHTML+=`<tr>${s.P.map(([st,_],i)=>`<td class="${i===2?'stem-day':'stem'}"><span class="elem-dot" style="background:${ELC[st>>1]}"></span>${ST[st]}<br><span style="font-size:14px;color:${i===2?'#ef6540':'#a88a83'}">${STK[st]} (${EL[st>>1]})</span></td>`).join('')}</tr>`;
-  pillarHTML+=`<tr>${s.P.map(([_,b],i)=>`<td class="${i===2?'branch-day':'branch'}"><span class="elem-dot" style="background:${ELC[BREL[b]]}"></span>${BR[b]}<br><span style="font-size:14px;color:${i===2?'#C9CDE3':'#a88a83'}">${BRK[b]} (${EL[BREL[b]]})</span>${i===0?`<br><span style="font-size:13px;color:#a88a83">${ANIMAL[b]}띠</span>`:''}</td>`).join('')}</tr>`;
+  let pillarHTML=`<table class="pillar-table"><thead><tr>${pillarLabels.map((l,i)=>`<th>${l}<br><span style="font-size:15px;opacity:.7">${pillarNames[i]}</span></th>`).join('')}</tr></thead><tbody>`;
+  pillarHTML+=`<tr>${s.P.map(([st,_],i)=>`<td class="${i===2?'stem-day':'stem'}"><span class="elem-dot" style="background:${ELC[st>>1]}"></span>${ST[st]}<br><span style="font-size:15px;color:${i===2?'#c62a1c':'#5f5f5f'}">${STK[st]} (${EL[st>>1]})</span></td>`).join('')}</tr>`;
+  pillarHTML+=`<tr>${s.P.map(([_,b],i)=>`<td class="${i===2?'branch-day':'branch'}"><span class="elem-dot" style="background:${ELC[BREL[b]]}"></span>${BR[b]}<br><span style="font-size:15px;color:${i===2?'#555555':'#5f5f5f'}">${BRK[b]} (${EL[BREL[b]]})</span>${i===0?`<br><span style="font-size:15px;color:#5f5f5f">${ANIMAL[b]}띠</span>`:''}</td>`).join('')}</tr>`;
   pillarHTML+=`</tbody></table>`;
   // 오행 분포 차트
   let ohHTML=`<div class="oh-chart">${cnt.map((c,i)=>{
     const h=Math.round(c/maxCnt*50)+4;
     const cls=i===pDom?'oh-item dominant':i===pLow?'oh-item lacking':'oh-item';
-    return `<div class="${cls}"><span class="oh-emoji">${ELE[i]}</span><span class="oh-name">${EL[i]}</span><div class="oh-bar-wrap"><div class="oh-bar" style="height:${h}px;background:${ELC[i]}"></div></div><span class="oh-count">${c}개</span>${i===pDom?'<span style="font-size:13px;color:var(--accent-ink);font-weight:800">가장 강함</span>':i===pLow?'<span style="font-size:13px;color:var(--bad);font-weight:800">가장 약함</span>':''}</div>`}).join('')}</div>`;
+    return `<div class="${cls}"><span class="oh-emoji">${ELE[i]}</span><span class="oh-name">${EL[i]}</span><div class="oh-bar-wrap"><div class="oh-bar" style="height:${h}px;background:${ELC[i]}"></div></div><span class="oh-count">${c}개</span>${i===pDom?'<span style="font-size:15px;color:var(--accent-ink);font-weight:800">가장 강함</span>':i===pLow?'<span style="font-size:15px;color:var(--bad);font-weight:800">가장 약함</span>':''}</div>`}).join('')}</div>`;
   // 관계도에서의 위치
   const myPairs=last.pairs.filter(p=>p.a===m||p.b===m).map(p=>({o:p.a===m?p.b:p.a,p})).sort((a,b)=>b.p.sc-a.p.sc);
   const bestP=myPairs[0], worstP=myPairs[myPairs.length-1];
@@ -829,7 +814,7 @@ function showPersonalSaju(idx){
   // 헤더
   html+=`<div class="saju-header"><div class="name-row"><span class="av">${m.emo}</span><div><h2>${esc(m.name)}의 사주 풀이</h2><small>${ANIMAL[s.yb]}띠 · ${ELE[s.el]} ${PERSONA[s.ds][0]} · ${ST[s.ds]+BR[s.db]}일주</small></div></div>`;
   html+=pillarHTML;
-  html+=`<p style="font-size:15px;color:#a88a83;margin:8px 0 0">위 표가 ${esc(m.name)}의 사주 원국이에요. '일주'(가운데 굵은 칸)가 나 자신을 나타내요.</p>`;
+  html+=`<p style="font-size:15px;color:#5f5f5f;margin:8px 0 0">위 표가 ${esc(m.name)}의 사주 원국이에요. '일주'(가운데 굵은 칸)가 나 자신을 나타내요.</p>`;
   html+=`</div>`;
   // 일간 성격
   html+=`<div class="panel"><div class="interp-card" style="background:transparent;padding:0;margin:0">
@@ -885,14 +870,14 @@ function showPersonalSaju(idx){
         '비슷한 생각을 가진 사람들이 모여들어요. 팀을 이루면 더 큰 힘을 발휘해요.',
         '공부, 자격증, 계약 등 문서와 관련된 일이 잘 풀려요. 스승이나 귀인을 만날 수 있어요.',
         '책임감이 커지는 해예요. 승진이나 새 직함이 생길 수 있지만, 부담도 따라와요.',
-        '재물운이 올라가는 해예요. 투자보다는 본업에서의 수익이 안정적이에요.'][['재능 폭발','내 편 증가','귀인·문서운','승진·감투','재물운 상승'].indexOf(yearInfo.t)]||''}</p>
+        '돈이 오가는 일이 많아지기 쉬운 해예요. 새 일보다 하던 일을 먼저 챙겨 보세요.'][['재능 폭발','내 편 증가','귀인·문서운','승진·감투','살림운 활발'].indexOf(yearInfo.t)]||''}</p>
       </div></div></div>`;
   }
   // 가족 내 관계 요약
   if(myPairs.length){
     html+=`<div class="panel"><h2>👨‍👩‍👧 가족 속 ${esc(m.name)}의 관계</h2>`;
-    if(bestP)html+=`<div class="interp-card" style="background:var(--good-bg)"><h3>${bestP.p.lb[1]} 최고 궁합: ${bestP.o.emo} ${esc(bestP.o.name)}</h3><p>${bestP.p.lb[0]} — ${bestP.p.txt[0]||''}</p></div>`;
-    if(worstP&&worstP!==bestP)html+=`<div class="interp-card" style="background:var(--bad-bg)"><h3>${worstP.p.lb[1]} 주의 관계: ${worstP.o.emo} ${esc(worstP.o.name)}</h3><p>${worstP.p.lb[0]} — ${worstP.p.txt[0]||''}</p></div>`;
+    if(bestP)html+=`<div class="interp-card" style="background:var(--good-bg)"><h3>${bestP.p.lb[1]} 최고 궁합: ${bestP.o.emo} ${esc(bestP.o.name)}</h3><p>${bestP.p.lb[0]}, ${bestP.p.txt[0]||''}</p></div>`;
+    if(worstP&&worstP!==bestP)html+=`<div class="interp-card" style="background:var(--bad-bg)"><h3>${worstP.p.lb[1]} 주의 관계: ${worstP.o.emo} ${esc(worstP.o.name)}</h3><p>${worstP.p.lb[0]}, ${worstP.p.txt[0]||''}</p></div>`;
     html+=`<div style="margin-top:10px" class="rel-list">${myPairs.map(x=>`<span>${x.o.emo} ${esc(x.o.name)} ${x.p.lb[1]}</span>`).join('')}</div>`;
     html+=`</div>`;
   }
@@ -933,7 +918,7 @@ function renderMe(){
 $('meChips').onclick=e=>{const b=e.target.closest('[data-me]');if(!b)return;me=+b.dataset.me;renderMe();track('family_me')};
 // ---------- 한 사람 중심 관계 그림 ----------
 const EG={top:62,rc:44,r:32,row0:206,rowH:150,colW:120};
-const EGC={good:['#5EDBA0','#143A2C'],bad:['#FF8484','#45202A'],mid:['#a88a83','#252C4F']};
+const EGC={good:['#12804F','#DDF3E8'],bad:['#C23B3B','#F9E1E1'],mid:['#5f5f5f','#ececea']};
 function egoLayout(fam,pairs,ci,cols=3){
   const c=fam[ci], E=fam.filter((_,i)=>i!==ci).map(o=>({o,i:fam.indexOf(o),p:pairs.find(p=>(p.a===c&&p.b===o)||(p.a===o&&p.b===c))})).sort((a,b)=>b.p.sc-a.p.sc);
   cols=Math.min(cols,E.length);
@@ -956,33 +941,17 @@ function drawEgo(){
       <text class="nm" x="${e.x}" y="${e.y+EG.r+24}" text-anchor="middle">${esc(short(e.o.name))}</text>
       <rect class="pl-${k}" x="${e.x-w/2}" y="${py}" width="${w}" height="30" rx="15"/>
       <text class="pt pt-${k}" x="${e.x}" y="${py+21}" text-anchor="middle">${e.p.lb[1]} ${e.p.lb[0]}</text></g>`});
-  s+=`<circle class="node" cx="${cx}" cy="${EG.top}" r="${EG.rc}" stroke="#ef6540" stroke-width="6"/>
+  s+=`<circle class="node" cx="${cx}" cy="${EG.top}" r="${EG.rc}" stroke="#c62a1c" stroke-width="6"/>
     <text x="${cx}" y="${EG.top+16}" font-size="46" text-anchor="middle">${c.emo}</text>
     <text class="nm" x="${cx+EG.rc+12}" y="${EG.top+8}">${esc(short(c.name))} 기준</text>`;
   $('ego').innerHTML=s;
 }
 $('ego').addEventListener('click',e=>{const g=e.target.closest('g[data-i]');if(!g)return;me=+g.dataset.i;renderMe();track('family_me_tap')});
 // ---------- 오행 인연 엠블럼 ----------
-const EMBLEM='<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'+
- '<defs><radialGradient id="egCore" cx="40%" cy="40%" r="60%"><stop offset="0%" stop-color="#FFEBB3"/><stop offset="60%" stop-color="#ef6540"/><stop offset="100%" stop-color="#C28716"/></radialGradient></defs>'+
- '<g class="orbit-rotate" style="transform-origin:100px 100px">'+
- '<circle cx="100" cy="100" r="68" fill="none" stroke="rgba(242,193,78,0.22)" stroke-width="1.5" stroke-dasharray="4 5"/>'+
- '<polygon points="100,32 165,79 140,155 60,155 35,79" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>'+
- '<g transform="translate(100,32)"><circle r="13" fill="#5EDBA0"/><circle r="13" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><text y="4" font-size="11" font-weight="800" text-anchor="middle" fill="#0E2E1D">木</text></g>'+
- '<g transform="translate(165,79)"><circle r="13" fill="#FF8484"/><circle r="13" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><text y="4" font-size="11" font-weight="800" text-anchor="middle" fill="#3D1212">火</text></g>'+
- '<g transform="translate(140,155)"><circle r="13" fill="#ef6540"/><circle r="13" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><text y="4" font-size="11" font-weight="800" text-anchor="middle" fill="#2E1D00">土</text></g>'+
- '<g transform="translate(60,155)"><circle r="13" fill="#E2E6F5"/><circle r="13" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><text y="4" font-size="11" font-weight="800" text-anchor="middle" fill="#1C2138">金</text></g>'+
- '<g transform="translate(35,79)"><circle r="13" fill="#5EB7DB"/><circle r="13" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><text y="4" font-size="11" font-weight="800" text-anchor="middle" fill="#0D2533">水</text></g></g>'+
- '<g class="orbit-pulse" style="transform-origin:100px 100px">'+
- '<circle cx="100" cy="100" r="26" fill="url(#egCore)"/>'+
- '<circle cx="100" cy="100" r="21" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>'+
- '<text x="100" y="106" font-size="17" font-weight="900" text-anchor="middle" fill="#1A1200" letter-spacing="-0.5">緣</text></g></svg>';
-const EMBLEM_IMG=new Image();EMBLEM_IMG.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(EMBLEM);
-['heroMoon','verdictMoon'].forEach(id=>$(id).innerHTML=EMBLEM);
 
 // ---------- 인연 시크릿 질문 카드 ----------
 const elCount=(m,e)=>m.s.P.reduce((s,[st,b])=>s+((st>>1)===e)+(BREL[b]===e),0);
-const PH=['🌱','🌿','🌸','✨','🔮'];
+const PH=['🌱','🌿','🌸','🌳','🍎'];
 function buildQA(R,I){
   const {fam,M}=R, H=fam.filter(m=>!m.pet), idx=m=>fam.indexOf(m), used=new Map();
   const pick=(cands,score)=>{
@@ -1020,14 +989,14 @@ function buildQA(R,I){
 let opened=new Set(), spinning=false;
 function renderQA(){
   const Q=last.qa, n=opened.size;
-  $('qaPhase').textContent=PH[Math.round(n/Q.length*4)]||'🔮';
+  $('qaPhase').textContent=PH[Math.round(n/Q.length*4)]||'🍎';
   $('qaCount').textContent=`인연 조각 ${n}/${Q.length}`;
   $('qaList').innerHTML=Q.map((q,i)=>opened.has(i)
     ?`<div class="qa done"><span class="qe">${q.m.emo}</span><span><span class="q">${q.e} ${esc(q.q)}</span><span class="ans">${esc(q.m.name)}</span><small>${esc(q.why)}</small></span></div>`
     :`<button type="button" class="qa" data-q="${i}"><span class="qe">${q.e}</span><span>${esc(q.q)}</span><span class="go">열기</span></button>`).join('');
   if(n===Q.length){
     const {best:b,years}=last;
-    $('qaFull').innerHTML=`<div class="full reveal"><div class="moonbox mm" style="margin:0 auto 14px;width:120px">${EMBLEM}</div><b>🔮 우리 집 인연 조각이 모두 맞춰졌어요!</b>
+    $('qaFull').innerHTML=`<div class="full reveal"><b>우리 집 인연 조각이 모두 맞춰졌어요!</b>
       <p>가족 인연 종합 분석: ${esc(b.a.name)}·${esc(j(b.b.name,'은','는'))} 올해도 서로의 든든한 복덩이. 서로를 감싸줄수록 집안 운이 활짝 피어납니다.</p>
       <button class="btn primary wide" type="button" data-act="save"><i class="ph ph-download-simple"></i>이 결과 사진으로 저장</button></div>`;
     track('family_q_all');
@@ -1037,7 +1006,7 @@ $('qaList').onclick=e=>{
   const b=e.target.closest('button[data-q]');if(!b||spinning)return;
   const i=+b.dataset.q, q=last.qa[i], fam=last.fam;
   spinning=true;b.classList.add('spin');
-  b.innerHTML=`<div class="moonbox mm" style="width:48px">${EMBLEM}</div><span><span class="q">${q.e} ${esc(q.q)}</span><span class="ans" id="roll">인연 분석 중…</span></span>`;
+  b.innerHTML=`<span><span class="q">${q.e} ${esc(q.q)}</span><span class="ans" id="roll">인연 분석 중…</span></span>`;
   const fast=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let k=0;const t=setInterval(()=>{const m=fam[k++%fam.length];$('roll').textContent=m.emo+' '+m.name},110);
   setTimeout(()=>{clearInterval(t);opened.add(i);spinning=false;renderQA();track('family_q',{q:q.short.endsWith(' 최애')?'pet_fav':q.short})},fast?250:1600);
@@ -1110,36 +1079,32 @@ function wrap(ctx,t,x,y,maxW,lh){
 function makeImage(){
   const {fam,pairs,best:b,worst:w}=last, W=1080,H=1350, c=document.createElement('canvas');
   c.width=W;c.height=H;const x=c.getContext('2d'), F='Pretendard,system-ui,sans-serif';
-  x.fillStyle='#141312';x.fillRect(0,0,W,H);
-  const g=x.createRadialGradient(W-150,120,10,W-150,120,100);g.addColorStop(0,'rgba(37,45,88,.9)');g.addColorStop(1,'rgba(14,18,38,.98)');
-  x.fillStyle=g;x.beginPath();x.arc(W-150,120,95,0,7);x.fill();
-  x.strokeStyle='rgba(242,193,78,.35)';x.lineWidth=2;x.stroke();
-  if(EMBLEM_IMG.complete)x.drawImage(EMBLEM_IMG,W-150-80,120-80,160,160);
-  x.fillStyle='#C9CDE3';x.font=`600 30px ${F}`;x.fillText('우리 가족 사주 관계도',70,100);
-  x.fillStyle='#ef6540';fit(x,famType(last),800,58,W-300,F);x.fillText(famType(last),70,178);
-  x.fillStyle='#e6e1df';x.font=`800 52px ${F}`;
+  x.fillStyle='#ffffff';x.fillRect(0,0,W,H);
+  x.fillStyle='#555555';x.font=`600 30px ${F}`;x.fillText('우리 가족 사주 관계도',70,100);
+  x.fillStyle='#c62a1c';fit(x,famType(last),800,58,W-300,F);x.fillText(famType(last),70,178);
+  x.fillStyle='#1a1a1a';x.font=`800 52px ${F}`;
   let y=wrap(x,verdict(last).v,70,256,W-300,64);
-  const L=[[`${b.lb[1]} 최고 궁합  ${b.a.name} × ${b.b.name} (${b.lb[0]})`,'#5EDBA0']];
-  if(w.lb[2]==='bad')L.push([`${w.lb[1]} 우리집 앙숙  ${w.a.name} × ${w.b.name} (${w.lb[0]})`,'#FF8484']);
-  [...opened].slice(0,2).forEach(i=>{const q=last.qa[i];L.push([`${q.e} ${q.short}  ${q.m.name}`,'#ef6540'])});
+  const L=[[`${b.lb[1]} 최고 궁합  ${b.a.name} × ${b.b.name} (${b.lb[0]})`,'#12804F']];
+  if(w.lb[2]==='bad')L.push([`${w.lb[1]} 우리집 앙숙  ${w.a.name} × ${w.b.name} (${w.lb[0]})`,'#C23B3B']);
+  [...opened].slice(0,2).forEach(i=>{const q=last.qa[i];L.push([`${q.e} ${q.short}  ${q.m.name}`,'#c62a1c'])});
   const {c:ctr,E,W:EW,H:EH,cx}=egoLayout(fam,pairs,me,4);
-  x.fillStyle='#ef6540';x.font=`700 32px ${F}`;x.fillText(`🔮 ${ctr.name} 기준으로 본 우리 가족`,70,y+10);
+  x.fillStyle='#c62a1c';x.font=`700 32px ${F}`;x.fillText(`${ctr.name} 기준으로 본 우리 가족`,70,y+10);
   const top=y+30, sc=Math.min(940/EW,(H-120-L.length*56-top)/EH), ox=(W-EW*sc)/2;
   x.save();x.translate(ox,top);x.scale(sc,sc);x.lineCap='round';
   const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h);x.fill()};
-  const halo=(t,a,bb)=>{x.strokeStyle='#141312';x.lineWidth=5;x.strokeText(t,a,bb);x.fillText(t,a,bb)};
+  const halo=(t,a,bb)=>{x.strokeStyle='#ffffff';x.lineWidth=5;x.strokeText(t,a,bb);x.fillText(t,a,bb)};
   E.filter(e=>!e.row).forEach(e=>{const k=e.p.lb[2];x.strokeStyle=EGC[k][0];x.lineWidth=egoW(e.p);x.setLineDash(k==='mid'?[8,9]:[]);
     x.beginPath();x.moveTo(cx+e.ux*EG.rc,EG.top+e.uy*EG.rc);x.lineTo(e.x-e.ux*EG.r,e.y-e.uy*EG.r);x.stroke()});
   x.setLineDash([]);x.textAlign='center';
   E.forEach(e=>{const k=e.p.lb[2], w=pillW(e.p), py=e.y+EG.r+34;
-    x.fillStyle='#211f1e';x.strokeStyle=ELC[e.o.s.el];x.lineWidth=3;x.beginPath();x.arc(e.x,e.y,EG.r,0,7);x.fill();x.stroke();
+    x.fillStyle='#ffffff';x.strokeStyle=ELC[e.o.s.el];x.lineWidth=3;x.beginPath();x.arc(e.x,e.y,EG.r,0,7);x.fill();x.stroke();
     x.font=`32px ${F}`;x.fillText(e.o.emo,e.x,e.y+12);
-    x.fillStyle='#e6e1df';x.font=`800 21px ${F}`;halo(short(e.o.name),e.x,e.y+EG.r+24);
+    x.fillStyle='#1a1a1a';x.font=`800 21px ${F}`;halo(short(e.o.name),e.x,e.y+EG.r+24);
     x.fillStyle=EGC[k][1];rr(e.x-w/2,py,w,30,15);
     x.fillStyle=EGC[k][0];x.font=`800 17px ${F}`;x.fillText(`${e.p.lb[1]} ${e.p.lb[0]}`,e.x,py+21)});
-  x.fillStyle='#211f1e';x.strokeStyle='#ef6540';x.lineWidth=6;x.beginPath();x.arc(cx,EG.top,EG.rc,0,7);x.fill();x.stroke();
+  x.fillStyle='#ffffff';x.strokeStyle='#c62a1c';x.lineWidth=6;x.beginPath();x.arc(cx,EG.top,EG.rc,0,7);x.fill();x.stroke();
   x.font=`46px ${F}`;x.fillText(ctr.emo,cx,EG.top+16);
-  x.textAlign='left';x.fillStyle='#e6e1df';x.font=`800 21px ${F}`;halo(`${short(ctr.name)} 기준`,cx+EG.rc+12,EG.top+8);
+  x.textAlign='left';x.fillStyle='#1a1a1a';x.font=`800 21px ${F}`;halo(`${short(ctr.name)} 기준`,cx+EG.rc+12,EG.top+8);
   x.restore();
   y=top+EH*sc+40;
   const line=(t,yy,color)=>{let f=34;do{x.font=`700 ${f}px ${F}`}while(x.measureText(t).width>W-140&&--f>20);x.fillStyle=color;x.fillText(t,70,yy)};
@@ -1151,9 +1116,9 @@ function makeImage(){
 function fit(x,t,wt,size,maxW,F){let f=size;do{x.font=`${wt} ${f}px ${F}`}while(x.measureText(t).width>maxW&&--f>size*.6)}
 // 그림 맨 아래 공유 루프 띠: 한 줄 권유 + 짧은 주소
 function footer(x,W,H,cta,url,F){
-  x.fillStyle='#1B2142';x.fillRect(0,H-100,W,100);x.fillStyle='#ef6540';x.fillRect(0,H-100,W,4);
-  x.textAlign='left';x.fillStyle='#e6e1df';x.font=`700 34px ${F}`;x.fillText(cta,60,H-38);
-  x.textAlign='right';x.fillStyle='#ef6540';x.font=`800 40px ${F}`;x.fillText(url,W-60,H-36);x.textAlign='left';
+  x.fillStyle='#f4f4f2';x.fillRect(0,H-100,W,100);x.fillStyle='#c62a1c';x.fillRect(0,H-100,W,4);
+  x.textAlign='left';x.fillStyle='#1a1a1a';x.font=`700 34px ${F}`;x.fillText(cta,60,H-38);
+  x.textAlign='right';x.fillStyle='#c62a1c';x.font=`800 40px ${F}`;x.fillText(url,W-60,H-36);x.textAlign='left';
 }
 // 가족 유형 이름: 가장 센 오행 + 관계 분위기로 정함(같은 입력 = 같은 이름)
 const TYPE_EL=['쑥쑥 나무','활활 불꽃','든든 흙','단단 쇠','촉촉 물'];
@@ -1174,7 +1139,7 @@ async function saveImage(){
   $('imgOut').src=url;$('imgDown').href=url;$('imgDown').download=fn;$('imgDlg').showModal();
 }
 $('imgClose').onclick=()=>$('imgDlg').close();
-$('imgShare').onclick=async()=>{try{await navigator.share({files:[imgFile]})}catch(_){}};
+$('imgShare').onclick=async()=>{try{await navigator.share({files:[imgFile]})}catch(e){if(e.name!=='AbortError')alert('바로 보내지 못했어요. 그림을 길게 눌러 저장한 뒤 카톡에서 보내 주세요.')}};
 function showPairs(){
   history.replaceState(null,'',$('pairsLink').getAttribute('href'));
   $('result').classList.add('hidden');$('pairsView').classList.remove('hidden');scrollTo(0,0);pushAds();track('family_pairs');
@@ -1187,8 +1152,9 @@ function summary(){
   if(q)return `우리 집 사주 인연 카드 열어봤더니 ${q.short}은 ${q.m.name}래ㅋㅋ "${V}" 이것도 소름… 여러분 집은?`;
   return `우리집 사주 관계도 뽑아봤는데 "${V}" 나옴ㅋㅋ ${b.a.name}×${b.b.name} ${b.lb[0]}`+(w.lb[2]==='bad'?`, ${w.a.name}×${w.b.name} ${w.lb[0]}`:'')+' 여러분 집은?';
 }
-function toThreads(){track('family_threads');window.open('https://www.threads.net/intent/post?text='+encodeURIComponent(summary()+'\nhttps://family.fundmoney8.com/'),'_blank')}
+function toThreads(){track('family_threads');window.open('https://www.threads.net/intent/post?text='+encodeURIComponent(summary()+'\nhttps://family.fundmoney8.com/relation.html'),'_blank')}
 async function shareLink(){
+  if(!confirm('보내는 링크에 가족 이름과 생일이 들어 있어요. 가족에게만 보내세요. 계속할까요?'))return;
   const url=location.origin+location.pathname+'#d='+enc(family);
   track('family_share');
   const text=`우리 가족 사주 관계도 나왔어요. "${verdict(last).v.replace('\n',' ')}" 본인 이름을 누르면 내 귀인·앙숙도 나와요!`;
@@ -1198,6 +1164,7 @@ async function shareLink(){
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
 
+$('demo').disabled=!calculateSaju;
 $('demo').onclick=()=>{
   family=[
     {r:'엄마',n:'',t:'l',lp:0,d:'1966-09-03',h:-1,pet:0,g:'f',e:'👩'},
@@ -1210,10 +1177,11 @@ $('demo').onclick=()=>{
 
 family=load();
 renderMembers();
+if(!calculateSaju)$('members').innerHTML='<li class="empty">달력 계산기를 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.</li>';
 const qs=new URLSearchParams(location.search);
-const ss=k=>{try{const v=sessionStorage.getItem(k);if(k==='fam8_in')sessionStorage.removeItem(k);return v}catch(_){return null}};
-const incoming=ss('fam8_in'), hm=incoming||(qs.get('v')?ss('fam8_view'):null);
-if(hm){let f=[];try{f=clean(dec(hm))}catch(_){}
+const ss=k=>{try{return sessionStorage.getItem(k)}catch(_){return null}};
+const incoming=window.fam8In, hm=incoming||(qs.get('v')?ss('fam8_view'):null);
+if(hm&&calculateSaju){let f=[];try{f=clean(dec(hm))}catch(_){}
   if(f.length>=2){family=f;if(qs.get('v')&&qs.get('s')!=='1')demo=true;else shared=true;renderMembers();render();if(qs.get('v')==='pairs')showPairs()}
   else history.replaceState(null,'',location.pathname);}
 </script>

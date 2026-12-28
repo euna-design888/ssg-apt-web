@@ -1,208 +1,46 @@
 <!doctype html>
 <html lang="ko">
 <head>
+<!-- _build/build.mjs 가 만든 파일. 직접 고치지 말 것 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>무료 사주 명식 보기 | 생년월일만 넣으면 내 사주 한눈에</title>
-<meta name="description" content="생년월일만 넣으면 사주 명식(네 기둥), 일간 성향, 오행 분포, 띠를 바로 풀어 드려요. 가족·커플·아이 사주도 무료로 볼 수 있고, 입력값은 서버로 보내지 않아요.">
-<meta name="theme-color" content="#141312">
-<meta property="og:title" content="무료 사주 명식 보기">
-<meta property="og:description" content="생년월일만 넣으면 내 사주 명식과 성향을 바로 볼 수 있어요.">
+<title>무료 사주·2027 신년운세·토정비결 | 무료사주</title>
+<meta name="description" content="2027 정미년 신년운세, 토정비결, 오늘의 운세, 띠별 운세, 평생사주, 만세력을 회원가입 없이 끝까지 무료로 볼 수 있어요. 생일은 서버로 보내지 않아요.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="무료 사주·2027 신년운세·토정비결">
+<meta property="og:description" content="2027 정미년 신년운세, 토정비결, 오늘의 운세, 띠별 운세, 평생사주, 만세력을 회원가입 없이 끝까지 무료로 볼 수 있어요. 생일은 서버로 보내지 않아요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://family.fundmoney8.com/">
-<meta property="og:image" content="https://family.fundmoney8.com/og.png?v=2">
+<meta property="og:image" content="https://family.fundmoney8.com/og-main.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://family.fundmoney8.com/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://www.fundmoney8.com/#org","name":"넥스트 포레스트","url":"https://www.fundmoney8.com/","description":"생활에 필요한 무료 계산·조회 도구를 만드는 1인 회사"},
-{"@type":"WebSite","@id":"https://family.fundmoney8.com/#site","name":"무료 사주 명식 보기","url":"https://family.fundmoney8.com/","inLanguage":"ko-KR","publisher":{"@id":"https://www.fundmoney8.com/#org"}},
-{"@type":"WebApplication","name":"무료 사주 명식 보기","url":"https://family.fundmoney8.com/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":"ko-KR","description":"생년월일만 넣으면 사주 명식(네 기둥), 일간 성향, 오행 분포, 띠를 바로 풀어 주는 무료 도구. 입력값은 서버로 보내지 않습니다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@id":"https://www.fundmoney8.com/#org"}},
-{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"fundmoney8","item":"https://www.fundmoney8.com/"},{"@type":"ListItem","position":2,"name":"무료 사주 명식 보기","item":"https://family.fundmoney8.com/"}]}
-]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c62a1c'/%3E%3Ctext x='16' y='23' font-size='19' font-weight='800' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E운%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.fundmoney8.com/#org","name":"넥스트 포레스트","url":"https://www.fundmoney8.com/","description":"생활에 필요한 무료 계산·조회 도구를 만드는 1인 회사"},{"@type":"WebSite","@id":"https://family.fundmoney8.com/#site","name":"무료사주","url":"https://family.fundmoney8.com/","inLanguage":"ko-KR","publisher":{"@id":"https://www.fundmoney8.com/#org"}},{"@type":"WebApplication","name":"무료 사주·2027 신년운세·토정비결","url":"https://family.fundmoney8.com/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":"ko-KR","description":"2027 정미년 신년운세, 토정비결, 오늘의 운세, 띠별 운세, 평생사주, 만세력을 회원가입 없이 끝까지 무료로 볼 수 있어요. 생일은 서버로 보내지 않아요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@id":"https://www.fundmoney8.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"fundmoney8","item":"https://www.fundmoney8.com/"},{"@type":"ListItem","position":2,"name":"무료사주","item":"https://family.fundmoney8.com/"}]}]}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6925161017862158" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="saju.css">
+<script>/* 예전에 공유된 가족 관계도·커플·아이 주소는 그 페이지로 넘김 */(()=>{const q=new URLSearchParams(location.search),p=location.hash.startsWith('#d=')?'relation':q.get('m')==='c'?'couple':q.get('m')==='k'?'kids':'';if(p)location.replace(p+'.html'+location.search.replace(/([?&])m=[ck]&?/,'$1')+location.hash)})()</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-78JGV6PB8S"></script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yrtpe4hb0z");</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-78JGV6PB8S');</script>
-<style>
-:root{--bg:#141312;--surface:#1d1b1a;--card:#211f1e;--card-2:#2b2a28;--line:#59413b;--text:#e6e1df;--mute:#e0bfb7;--sub:#a88a83;--primary:#ffb4a1;--accent:#ef6540;--gold:#fabc4d;--on-accent:#3c0800}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,system-ui,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;padding-block:0 calc(40px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px;min-width:0}
-h1,h2{font-family:"Noto Serif KR",serif;letter-spacing:-.01em;margin:0}
-h1{font-size:28px;line-height:1.3;text-wrap:balance}
-.lead{color:var(--mute);margin:0;font-size:16px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:var(--surface);color:var(--mute);text-decoration:none;font-size:15px;font-weight:700;border:1px solid var(--line)}
-.tab.active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--card-2);color:var(--gold);width:fit-content}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
-label.f,.f{display:block;font-size:15px;font-weight:700;color:var(--mute);margin-bottom:6px}
-input[type=text],input[type=number],input[inputmode=numeric],select{width:100%;min-height:52px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:17px}
-input:focus,select:focus,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.seg label{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--mute);font-weight:700;cursor:pointer}
-.seg input{position:absolute;opacity:0;pointer-events:none}
-.seg label:has(input:checked){background:var(--card-2);color:var(--primary);border-color:var(--accent)}
-.row{display:flex;flex-direction:column;gap:14px}
-.ymd{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}
-.ymd select,.ymd input{min-width:0}
-.check{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--mute);min-height:44px}
-.check input{width:20px;height:20px;accent-color:var(--accent)}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font:inherit;font-size:18px;font-weight:800;cursor:pointer;text-decoration:none;text-align:center}
-.btn.ghost{background:var(--card-2);color:var(--primary);min-height:48px;font-size:16px}
-.err{color:var(--primary);font-weight:700;min-height:22px;margin:0}
-.cal{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px}
-.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
-.cal-head b{font-size:17px}
-.cal-head button{min-width:44px;min-height:44px;border:0;border-radius:10px;background:var(--card-2);color:var(--text);font:inherit;font-size:18px;cursor:pointer}
-.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
-.grid7 span{font-size:13px;color:var(--sub);padding:4px 0}
-.grid7 button{min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--text);font:inherit;font-size:16px;cursor:pointer}
-.grid7 button:hover{background:var(--card-2)}
-.grid7 button.sel{background:var(--accent);color:var(--on-accent);font-weight:800}
-.grid7 button.out{color:var(--sub);opacity:.5}
-.hint{font-size:14px;color:var(--sub);margin:0}
-.foot{font-size:13px;color:var(--sub);text-align:center;line-height:1.7;padding-top:6px}
-.foot a{color:var(--mute)}
-</style>
 </head>
-<body>
-<div class="wrap">
-  <nav class="tabs" aria-label="사주 서비스 목록">
-    <a class="tab active" href="index.html" aria-current="page">🔮 내 사주</a>
-    <a class="tab" href="relation.html">👨‍👩‍👧 가족 관계도</a>
-    <a class="tab" href="couple.html">💑 커플 궁합</a>
-    <a class="tab" href="kids.html">👶 아이 기질</a>
-  </nav>
-
-  <header>
-    <span class="tag">2027 정미년 · 무료</span>
-    <h1 style="margin-top:10px">생년월일만 넣으면<br>내 사주 명식이 나와요</h1>
-    <p class="lead" style="margin-top:8px">네 기둥(년·월·일·시), 일간 성향, 오행 분포, 띠를 결과 페이지에서 볼 수 있어요.</p>
-  </header>
-
-  <section class="card" aria-label="사주 입력">
-    <form id="form" class="row" novalidate>
-      <div>
-        <label class="f" for="name">이름 (선택)</label>
-        <input type="text" id="name" maxlength="8" placeholder="예: 홍길동" autocomplete="off">
-      </div>
-      <div>
-        <span class="f" id="calLabel">달력</span>
-        <div class="seg" role="radiogroup" aria-labelledby="calLabel">
-          <label><input type="radio" name="cal" value="solar" checked> 양력</label>
-          <label><input type="radio" name="cal" value="lunar"> 음력</label>
-        </div>
-        <label class="check"><input type="checkbox" id="leap"> 음력 윤달이에요</label>
-      </div>
-      <div>
-        <span class="f" id="ymdLabel">생년월일</span>
-        <div class="ymd" role="group" aria-labelledby="ymdLabel">
-          <div>
-            <label class="f" for="yy" style="font-weight:600;font-size:13px">년 (4자리)</label>
-            <input type="text" id="yy" inputmode="numeric" maxlength="4" placeholder="1996" autocomplete="off">
-          </div>
-          <div>
-            <label class="f" for="mm" style="font-weight:600;font-size:13px">월</label>
-            <select id="mm"></select>
-          </div>
-          <div>
-            <label class="f" for="dd" style="font-weight:600;font-size:13px">일</label>
-            <select id="dd"></select>
-          </div>
-        </div>
-        <button class="btn ghost" type="button" id="calBtn" aria-expanded="false" aria-controls="cal" style="margin-top:10px">📅 달력에서 고르기</button>
-        <div class="cal" id="cal" hidden style="margin-top:10px">
-          <div class="cal-head">
-            <button type="button" id="calPrev" aria-label="이전 달">‹</button>
-            <b id="calTitle"></b>
-            <button type="button" id="calNext" aria-label="다음 달">›</button>
-          </div>
-          <div class="grid7" id="calGrid"></div>
-          <p class="hint" style="margin-top:8px">달력은 양력 기준이에요. 음력이면 위 칸에 음력 날짜를 직접 넣어 주세요.</p>
-        </div>
-      </div>
-      <div>
-        <label class="f" for="hour">태어난 시간</label>
-        <select id="hour">
-          <option value="-1">시간 모름</option>
-          <option value="0">자시 (00:00~01:29)</option>
-          <option value="1">축시 (01:30~03:29)</option>
-          <option value="2">인시 (03:30~05:29)</option>
-          <option value="3">묘시 (05:30~07:29)</option>
-          <option value="4">진시 (07:30~09:29)</option>
-          <option value="5">사시 (09:30~11:29)</option>
-          <option value="6">오시 (11:30~13:29)</option>
-          <option value="7">미시 (13:30~15:29)</option>
-          <option value="8">신시 (15:30~17:29)</option>
-          <option value="9">유시 (17:30~19:29)</option>
-          <option value="10">술시 (19:30~21:29)</option>
-          <option value="11">해시 (21:30~23:29)</option>
-          <option value="12">자시 (23:30~24:00)</option>
-        </select>
-      </div>
-      <p class="err" id="err" role="alert"></p>
-      <button class="btn" type="submit">내 사주 보기</button>
-    </form>
-  </section>
-
-  <p class="foot">재미로 보는 콘텐츠예요. 사주 계산은 만세력 라이브러리 ssaju로 해요. 이 라이브러리는 한국천문연구원 음력 데이터와 절입 시각 기준으로 계산한다고 밝히고 있어요.<br>입력한 생일은 서버로 보내지 않고 이 기기 브라우저에서만 쓰여요. · <a href="/privacy">개인정보처리방침</a></p>
-</div>
-
-<script>
-const $=id=>document.getElementById(id);
-const pad=n=>String(n).padStart(2,'0');
-
-// 월·일 선택지 채우기
-$('mm').innerHTML='<option value="">월</option>'+Array.from({length:12},(_,i)=>`<option value="${i+1}">${i+1}월</option>`).join('');
-$('dd').innerHTML='<option value="">일</option>'+Array.from({length:31},(_,i)=>`<option value="${i+1}">${i+1}일</option>`).join('');
-
-// 달력: 년·월 칸이 채워져 있으면 그 달, 아니면 오늘 달부터
-let calY,calM;
-function openCal(){
-  const y=Number($('yy').value), m=Number($('mm').value);
-  const now=new Date();
-  calY=/^\d{4}$/.test($('yy').value)?y:now.getFullYear();
-  calM=m?m:now.getMonth()+1;
-  $('cal').hidden=false;
-  $('calBtn').setAttribute('aria-expanded','true');
-  drawCal();
-}
-function drawCal(){
-  const first=new Date(calY,calM-1,1), days=new Date(calY,calM,0).getDate();
-  $('calTitle').textContent=`${calY}년 ${calM}월`;
-  const sel=$('yy').value===String(calY)&&Number($('mm').value)===calM?Number($('dd').value):0;
-  let html=['일','월','화','수','목','금','토'].map(w=>`<span>${w}</span>`).join('');
-  for(let i=0;i<first.getDay();i++) html+='<span></span>';
-  for(let d=1;d<=days;d++) html+=`<button type="button" data-d="${d}" class="${d===sel?'sel':''}">${d}</button>`;
-  $('calGrid').innerHTML=html;
-}
-$('calBtn').addEventListener('click',()=>{$('cal').hidden?openCal():(($('cal').hidden=true),$('calBtn').setAttribute('aria-expanded','false'))});
-$('calPrev').addEventListener('click',()=>{calM--;if(calM<1){calM=12;calY--}drawCal()});
-$('calNext').addEventListener('click',()=>{calM++;if(calM>12){calM=1;calY++}drawCal()});
-$('calGrid').addEventListener('click',e=>{
-  const b=e.target.closest('button[data-d]'); if(!b) return;
-  $('yy').value=String(calY); $('mm').value=String(calM); $('dd').value=b.dataset.d;
-  $('cal').hidden=true; $('calBtn').setAttribute('aria-expanded','false');
-});
-
-// 입력값은 이 탭의 sessionStorage에만 두고 결과 페이지(saju.html)로 넘김. 주소창에는 넣지 않음
-$('form').addEventListener('submit',e=>{
-  e.preventDefault();
-  const err=$('err'); err.textContent='';
-  const yy=$('yy').value.trim(), mm=Number($('mm').value), dd=Number($('dd').value);
-  if(!/^\d{4}$/.test(yy)){err.textContent='년도는 4자리로 넣어 주세요 (예: 1996)';return}
-  const y=Number(yy);
-  if(y<1900||y>2100){err.textContent='1900년~2100년 사이로 넣어 주세요';return}
-  if(!mm||!dd){err.textContent='월과 일을 골라 주세요';return}
-  if(new Date(y,mm-1,dd).getDate()!==dd){err.textContent='없는 날짜예요. 월·일을 확인해 주세요';return}
-  const v={name:$('name').value.trim().slice(0,8),cal:document.querySelector('input[name=cal]:checked').value,leap:$('leap').checked,date:`${y}-${pad(mm)}-${pad(dd)}`,hour:Number($('hour').value)};
-  try{sessionStorage.setItem('saju_input',JSON.stringify(v))}catch(_){}
-  location.href='saju.html';
-});
-</script>
+<body data-page="index">
+<header class="top"><div class="w"><a class="logo" href="index.html">무료사주</a><button class="mbtn" type="button" popovertarget="menu">메뉴</button><nav class="menu" id="menu" popover aria-label="운세 메뉴"><a href="year.html">신년운세</a><a href="tojeong.html">토정비결</a><a href="today.html">오늘의 운세</a><a href="zodiac.html">띠별 운세</a><a href="saju.html">평생사주</a><a href="manse.html">만세력</a><a href="calendar.html">손 없는 날</a><a href="dream.html">꿈해몽</a><a href="relation.html">가족 사주</a></nav></div></header>
+<main>
+<section class="hero"><div class="w"><h1><b>2027</b><span>새해 운세,<br>끝까지 무료</span></h1><form class="form" id="sform" novalidate>
+<div><label class="lb" for="f-date">생년월일 8자리</label><input type="text" id="f-date" inputmode="numeric" autocomplete="off" placeholder="예: 19680315" aria-describedby="ferr"></div>
+<fieldset><legend class="vh">달력</legend><div class="seg"><label><input type="radio" name="cal" value="solar" checked>양력</label><label><input type="radio" name="cal" value="lunar">음력</label><label><input type="radio" name="cal" value="leap">음력 윤달</label></div></fieldset>
+<fieldset><legend class="vh">성별</legend><div class="seg"><label><input type="radio" name="g" value="f">여자</label><label><input type="radio" name="g" value="m">남자</label></div></fieldset>
+<div><label class="lb" for="f-hour">태어난 시간</label><select id="f-hour"><option value="-1">모름 · 시간 없이 보기</option><option value="0">자시 00:00~01:29 (새벽)</option><option value="1">축시 01:30~03:29</option><option value="2">인시 03:30~05:29</option><option value="3">묘시 05:30~07:29</option><option value="4">진시 07:30~09:29</option><option value="5">사시 09:30~11:29</option><option value="6">오시 11:30~13:29</option><option value="7">미시 13:30~15:29</option><option value="8">신시 15:30~17:29</option><option value="9">유시 17:30~19:29</option><option value="10">술시 19:30~21:29</option><option value="11">해시 21:30~23:29</option><option value="12">자시 23:30~23:59 (밤)</option></select></div>
+<p class="err" id="ferr" role="alert"></p>
+<button class="btn" type="submit">신년운세 보기</button>
+<p class="priv">무료 · 회원가입 없음 · 생일은 서버로 보내지 않아요</p>
+<label class="keep"><input type="checkbox" id="f-keep">이 기기에 생일 기억하기</label></form><dl class="facts"><div><dt>정미년</dt><dd>양띠 해</dd></div><div><dt>입춘</dt><dd>2월 4일</dd></div><div><dt>설날</dt><dd>2월 7일</dd></div></dl></div></section>
+<section class="sec"><div class="w duo"><div><h2>생일로 보는 운세</h2><div class="svc"><a href="year.html"><b>2027 신년운세</b><span>총평, 재물, 일, 애정과 열두 달 흐름까지</span></a><a href="tojeong.html"><b>2027 토정비결</b><span>전통 방식으로 괘를 뽑고 음력 달별로 풀어요</span></a><a href="today.html"><b>오늘의 운세</b><span>내 일주로 보는 어제, 오늘, 내일</span></a><a href="saju.html"><b>평생사주</b><span>성향, 재물, 직업, 애정과 초년부터 말년까지</span></a><a href="manse.html"><b>만세력</b><span>십성, 12운성, 신살, 대운을 한 표에</span></a></div></div><div><h2>생일 없이 보는 운세</h2><div class="svc"><a href="zodiac.html"><b>띠별 운세</b><span>태어난 해별 오늘 한마디와 2027년 운세</span></a><a href="calendar.html"><b>손 없는 날 달력</b><span>이사, 결혼, 개업 날짜를 띠에 맞춰 골라요</span></a><a href="dream.html"><b>꿈해몽</b><span>어젯밤 꿈을 낱말로 찾아보세요</span></a></div></div></div></section>
+<section class="sec"><div class="w"><div class="day"><b class="num" id="dnum" aria-hidden="true"></b><div><h2>오늘의 띠별 운세</h2><p class="desc" id="zdate"></p></div></div><ul class="z12"><li><a href="zodiac.html#z0"><b>쥐띠</b><small data-z="0">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z1"><b>소띠</b><small data-z="1">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z2"><b>호랑이띠</b><small data-z="2">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z3"><b>토끼띠</b><small data-z="3">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z4"><b>용띠</b><small data-z="4">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z5"><b>뱀띠</b><small data-z="5">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z6"><b>말띠</b><small data-z="6">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z7"><b>양띠</b><small data-z="7">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z8"><b>원숭이띠</b><small data-z="8">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z9"><b>닭띠</b><small data-z="9">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z10"><b>개띠</b><small data-z="10">오늘 운세 보기</small></a></li><li><a href="zodiac.html#z11"><b>돼지띠</b><small data-z="11">오늘 운세 보기</small></a></li></ul></div></section>
+<section class="fam"><div class="w"><h2>여럿이 같이 보는 사주</h2><p class="desc">설에 모였을 때 한번 해 보세요.</p><div class="svc"><a href="relation.html"><b>우리 가족 사주 관계도</b><span>누가 귀인이고 누가 상극일까? 반려동물까지 한 장에 그려요.</span></a><a href="couple.html"><b>커플 궁합</b><span>두 사람 생일로 보는 궁합</span></a><a href="kids.html"><b>아이 기질</b><span>타고난 성격과 아이에게 맞는 말</span></a></div></div></section>
+<section class="sec faq"><div class="nar"><h2>자주 묻는 질문</h2><details><summary>정말 끝까지 무료인가요?</summary><p>네. 결제 화면이 없어요. 사이트는 결과 화면에 붙는 광고로 운영해요.</p></details><details><summary>생일을 넣어도 안전한가요?</summary><p>계산은 지금 쓰는 휴대폰이나 컴퓨터 안에서 끝나요. 생일은 서버로 보내지 않고, 「이 기기에 생일 기억하기」를 켰을 때만 이 기기에 남아요.</p></details><details><summary>태어난 시간을 몰라도 되나요?</summary><p>볼 수 있어요. 시간을 뺀 여섯 글자로 풀고, 시간이 필요한 칸은 「모름」으로 보여 드려요.</p></details><details><summary>음력 생일은 어떻게 계산하나요?</summary><p>한국천문연구원 음력 자료로 양력 날짜를 먼저 찾은 뒤 계산해요. 윤달도 고를 수 있어요.</p></details><details><summary>다른 곳과 결과가 다른 이유는요?</summary><p>밤 11시 30분 이후 출생, 절기가 바뀌는 날 출생은 사이트마다 기준이 달라요. 여기서는 23시 30분부터 다음 날로 보고, 절기는 시각까지 맞춰요.</p></details></div></section>
+</main>
+<footer class="foot"><div class="w"><nav aria-label="전체 메뉴"><a href="year.html">신년운세</a><a href="tojeong.html">토정비결</a><a href="today.html">오늘의 운세</a><a href="zodiac.html">띠별 운세</a><a href="saju.html">평생사주</a><a href="manse.html">만세력</a><a href="calendar.html">손 없는 날</a><a href="dream.html">꿈해몽</a><a href="relation.html">가족 사주</a><a href="/privacy">개인정보처리방침</a></nav><p>재미로 보는 콘텐츠예요. 돈, 건강, 계약처럼 중요한 결정은 전문가와 상의하세요.</p><p>음력·절기: 한국천문연구원 자료 · 만세력 계산: ssaju(MIT) · 토정비결 작괘 수: mcp-tojeong(MIT)<br>운영: 넥스트 포레스트</p></div></footer>
+<script type="module" src="saju-app.js"></script>
 </body>
 </html>
