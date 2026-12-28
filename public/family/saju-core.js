@@ -60,6 +60,19 @@ export function brRel(a,b){
 }
 export const REL_N={same:'같은 글자',chung:'충',yuk:'육합',sam:'삼합',hyung:'형',won:'원진',hae:'해',pa:'파',none:'평온'};
 
+// 신살: 천을귀인은 일간, 도화·역마·화개는 일지 삼합 기준 (ssaju 0.2.0의 역마살은 충 글자를 돌려줘서 직접 계산, 2026-12-28)
+const GUI=[[1,7],[0,8],[9,11],[9,11],[1,7],[0,8],[1,7],[2,6],[3,5],[3,5]];
+export const salsOf=(ds,db,b)=>[GUI[ds].includes(b)&&'천을귀인',[9,6,3,0][db%4]===b&&'도화살',[2,11,8,5][db%4]===b&&'역마살',[4,1,10,7][db%4]===b&&'화개살'].filter(Boolean);
+
+// 서머타임(1948~51·55~60·87~88)과 옛 표준시(1954~61, 30분 느림): 그때 시계와 지금 시계가 다르면 안내 글. 기간표는 브라우저 시간대 자료
+export function clockNote(hour,s){
+  if(hour<0)return'';
+  const[h,m]=new Date(Date.UTC(s.year,s.month-1,s.day,3)).toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'}).split(':').map(Number),n=h*60+m-720;
+  if(!n||n%30)return'';
+  const q=Math.abs(n)===60?'1시간':'30분';
+  return`이때는 ${h>=12?'서머타임이라 ':''}시계가 지금보다 ${q} ${n>0?'빨랐':'느렸'}어요. 태어난 시각에${n>0?'서':''} ${q}을 ${n>0?'뺀':'더한'} 시간으로 골라 주세요. 이미 맞춰 고르셨다면 그대로 두시면 돼요.`;
+}
+
 // ---- 토정비결 작괘 ----
 const SUN=[9,8,7,6,5,9,8,7,6,5],SUNB=[9,8,7,6,5,4,9,8,7,6,5,4],JU=[11,10,9,8,7,11,10,9,8,7],JUB=[9,11,8,8,11,7,7,11,10,10,11,9];
 export function tojeong(lun,year){ // lun={year,month,day} 음력 생일(윤달생은 평달로 봄), year=운세 보는 해

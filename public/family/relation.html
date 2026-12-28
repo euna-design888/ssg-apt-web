@@ -463,8 +463,8 @@ details.tree[open] summary i{transform:rotate(180deg)}
 
 <script type="module">
 // 만세력: ssaju (MIT, github.com/golbin/ssaju). CDN이 막히면 입력 단계에서 안내
-let calculateSaju=null,power=null,isFuture=null,isEdge=null;
-try{({calculateSaju,power,isFuture,isEdge}=await import('./saju-engine.js'))}catch(_){}
+let calculateSaju=null,power=null,isFuture=null,noteOf=null;
+try{({calculateSaju,power,isFuture,noteOf}=await import('./saju-engine.js'))}catch(_){}
 const EL=['나무','불','흙','쇠','물'], ELE=['🌳','🔥','⛰️','⚔️','💧'], ELC=['#1f8a58','#c8392f','#9a6b00','#5b6582','#1d62b8'];
 const ST='甲乙丙丁戊己庚辛壬癸', STK='갑을병정무기경신임계', BR='子丑寅卯辰巳午未申酉戌亥', BRK='자축인묘진사오미신유술해';
 const BREL=[4,2,0,0,2,1,1,2,3,3,2,4];
@@ -660,7 +660,7 @@ function renderMembers(){
   $('cnt').textContent=family.length?`${family.length}/${LIM}명`:'';
   $('members').innerHTML=family.length?family.map((m,i)=>{
     const [y,mo,d]=m.d.split('-');
-    return `<li class="member"><span class="av">${m.e}</span><button type="button" class="info" data-edit="${i}"><b>${esc(dispName(m,family))}</b><small>${y}.${+mo}.${+d} ${m.g?(m.pet?(m.g==='f'?'암컷, ':'수컷, '):(m.g==='f'?'여, ':'남, ')):''}${m.t==='l'?'음력'+(m.lp?'(윤)':''):'양력'}${m.h>=0?', '+HOURS[m.h].split(' ')[0]+(m.h===0?'(새벽)':m.h===12?'(밤)':''):''}${isEdge(m)?'<br>절기가 바뀌는 날이라 태어난 시각에 따라 사주가 달라질 수 있어요':''}</small></button>
+    return `<li class="member"><span class="av">${m.e}</span><button type="button" class="info" data-edit="${i}"><b>${esc(dispName(m,family))}</b><small>${y}.${+mo}.${+d} ${m.g?(m.pet?(m.g==='f'?'암컷, ':'수컷, '):(m.g==='f'?'여, ':'남, ')):''}${m.t==='l'?'음력'+(m.lp?'(윤)':''):'양력'}${m.h>=0?', '+HOURS[m.h].split(' ')[0]+(m.h===0?'(새벽)':m.h===12?'(밤)':''):''}${noteOf(m)}</small></button>
       <button type="button" class="iconbtn" data-edit="${i}">수정</button>
       <button type="button" class="iconbtn" data-del="${i}">삭제</button></li>`;
   }).join(''):`<li class="empty">아직 아무도 없어요. 위에서 가족을 눌러 2명 이상 넣어 주세요.</li>`;

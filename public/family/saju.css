@@ -34,6 +34,7 @@ ul,ol{margin:0;padding:0;list-style:none}small{font-size:15px;color:var(--mute)}
 /* 입력 */
 .form{display:grid;gap:12px}
 .form fieldset{border:0;margin:0;padding:0;min-width:0}
+p.lb{font-weight:700;margin-top:16px}
 .form .lb,.form legend{display:block;font-weight:700;font-size:16px;margin-bottom:6px;padding:0}
 .form input[type=text],select,.search{width:100%;min-height:54px;padding:10px 14px;border:1px solid var(--edge);border-radius:3px;background:var(--paper);color:var(--ink);font:inherit}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
@@ -62,8 +63,8 @@ ul,ol{margin:0;padding:0;list-style:none}small{font-size:15px;color:var(--mute)}
 .fam{background:var(--tint);margin-top:60px;padding:40px 0}.fam h2{font-size:26px}.fam .desc{color:var(--mute);margin-bottom:14px}.fam .svc a{border-color:var(--edge)}.fam .svc a:first-child{border-color:var(--ink)}
 @media(min-width:720px){.fam .svc a{grid-template-columns:260px minmax(0,1fr)}}@media(max-width:719px){.fam .svc a{grid-template-columns:minmax(0,1fr)}}
 /* 결과 */
-#out{padding:28px 18px 0}#r1,#r2{display:grid;gap:40px}#r2{margin-top:40px}
-#r1>*,#r2>*,.g2>*,.g3>*{min-width:0}
+#out{padding:28px 18px 0}#r1,#r2,#r3{display:grid;gap:40px}#r2,#r3{margin-top:40px}
+#r1>*,#r2>*,#r3>*,.g2>*,.g3>*{min-width:0}
 .rh{padding:6px 0 10px}.rh h1{font-size:clamp(28px,6.6vw,38px)}.kick{color:var(--red);font-weight:800;margin:0 0 4px}.who{color:var(--mute);font-size:16px;margin:8px 0 0}
 .card{border-top:2px solid var(--ink);padding:16px 0 0}.card h2{margin-bottom:10px}
 .g2,.g3{display:grid;gap:32px 40px}@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}}
@@ -91,8 +92,9 @@ ul,ol{margin:0;padding:0;list-style:none}small{font-size:15px;color:var(--mute)}
 .tw{overflow-x:auto;margin:0 -10px}.mt{width:100%;border-collapse:collapse;text-align:center;table-layout:fixed;font-size:16px;line-height:1.45}.mt th{font-weight:600;color:var(--mute);font-size:15px;padding:8px 2px}.mt td{padding:8px 2px;border-top:1px solid var(--line)}.mt tbody th{border-top:1px solid var(--line)}.mt .me{background:var(--tint)}.mut{color:var(--mute);font-size:15px}
 .rel li{padding:7px 0;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}.rel b{color:var(--red)}
 .luck{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}.luck li{flex:0 0 78px;text-align:center;border:1px solid var(--line);border-radius:3px;padding:8px 2px}.luck small{display:block;line-height:1.5}.luck .g{font-size:28px;line-height:1.25}.luck .on{background:var(--tint);border-color:var(--blue)}
-.act{display:grid;gap:10px;margin-top:22px}@media(min-width:640px){.act{grid-template-columns:1fr 1fr}}
+.act{display:grid;gap:10px;margin-top:40px}.act a{grid-column:1/-1}@media(min-width:640px){.act{grid-template-columns:1fr 1fr}}
 /* 광고 */
+/* 결과가 나오기 전에는 읽을거리 사이 광고도 숨김 */#out[hidden]~.sec .ad{display:none}.adli .ad{margin:16px 0}
 .ad{margin:34px 0;min-height:120px;text-align:center}.adlab{display:block;font-size:15px;color:var(--mute);margin-bottom:6px}.ad:has(ins[data-ad-status=unfilled]){display:none}
 /* 달력·꿈·띠 */
 .calh{display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:center;margin:16px 0 8px}.calh b{font-weight:800;font-size:23px}.calh button:disabled{opacity:.35;cursor:default}
