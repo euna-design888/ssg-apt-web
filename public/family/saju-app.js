@@ -176,7 +176,19 @@ dream(){
   const f=()=>{const k=q.value.replace(/\s|꿈/g,'');let n=0;li.forEach(x=>{const on=(!c||x.dataset.c===c)&&(!k||x.textContent.replace(/\s/g,'').includes(k));x.hidden=!on;n+=on});document.querySelectorAll('.adli').forEach(x=>x.hidden=!!(c||k));$('dn').textContent=n?`${n}개의 꿈`:'찾는 꿈이 없어요. 짧은 낱말로 다시 찾아보세요. 예: 물, 뱀, 돈'};
   q.oninput=f;document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{q.value=b.dataset.w;document.querySelector('button[data-c=""]').click()});document.querySelectorAll('[data-c]').forEach(b=>b.tagName==='BUTTON'&&(b.onclick=()=>{c=b.dataset.c;document.querySelectorAll('button[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b));f()}));f();C.pushAds()}
 };
-if(show[page])C.bindForm(show[page]);else other[page]?.();
+// 결과 끝: 내 값으로 다음 화면을 궁금하게
+const hook=b=>{const el=$('hook'),ds=b.dg%10;
+  const h={
+    year:()=>{const q=C.tojeong(b.lunar,2027);return[`같은 2027년, 토정비결로는 ${q.sang}·${q.jung}·${q.ha} 괘가 나왔어요`,'숫자 세 개가 말하는 한 해는 무엇일까요?','내 괘 풀이 보기']},
+    tojeong:()=>{const n=clamp(3+relAdd(C.brRel(b.dg%12,C.dayGz(C.todayJd())%12)));return['올 한 해는 봤어요. 그럼 오늘은?',`오늘 내 흐름은 5칸 중 ${n}칸이에요. 조심할 시간도 따로 있어요.`,'오늘 운세 보기']},
+    today:()=>['오늘을 움직인 건 타고난 글자예요','나는 어떤 자연을 닮은 사람일까요?','내 타고난 성향 보기'],
+    saju:()=>[`내 일주는 ${STK[ds]}${BRK[b.dg%12]}일주예요`,'내 사주표에는 어떤 신살과 12운성이 있을까요?','내 사주표 열어 보기'],
+    manse:()=>['이 글자들이 2027 정미년을 만나면?','힘을 실을 달과 천천히 갈 달이 나뉘어요.','내 2027년 달 확인하기']}[page];
+  if(!h)return;const[t,d,c]=h();
+  el.innerHTML=`<section class="hook"><h2>${t}</h2><p>${d}</p><a class="btn" href="${el.dataset.to}">${c}</a></section>`;
+};
+if(show[page])C.bindForm(async(v,b)=>{await show[page](v,b);hook(b)});else other[page]?.();
+document.querySelectorAll('[data-aff]').forEach(a=>a.addEventListener('click',()=>C.track('aff_click',{page:location.pathname})));
 document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',async()=>{
   const h=document.querySelector('#r1 h1')?.textContent,d={title:document.title,text:h?`${document.querySelector('#r1 .kick').textContent}: ${h}`:document.title,url:location.origin+location.pathname};
   C.track('share',{page:location.pathname});

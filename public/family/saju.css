@@ -25,7 +25,7 @@ ul,ol{margin:0;padding:0;list-style:none}small{font-size:15px;color:var(--mute)}
 /* 메인 첫 화면: 벽걸이 달력 표지 */
 .hero{padding:18px 0 0}.hero .w{display:grid;gap:14px}
 .hero h1{display:flex;align-items:center;gap:14px;font-size:clamp(21px,5.8vw,26px);line-height:1.3}
-.hero h1 b{font-size:clamp(58px,17vw,72px);line-height:.95;font-weight:800;letter-spacing:-.06em;color:var(--red);font-variant-numeric:tabular-nums}
+.hero h1 span{white-space:nowrap}.hero h1 b{font-size:clamp(46px,14vw,72px);line-height:.95;font-weight:800;letter-spacing:-.06em;color:var(--red);font-variant-numeric:tabular-nums}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0}
 .facts div{padding:10px 0 12px 12px;border-left:1px solid var(--line)}.facts div:first-child{border:0;padding-left:0}
 .facts dt{font-size:15px;color:var(--mute)}.facts dd{margin:0;font-weight:800;font-size:18px;line-height:1.35}
@@ -61,7 +61,7 @@ p.lb{font-weight:700;margin-top:16px}
 .z12 li{border:solid var(--line);border-width:0 1px 1px 0}.z12 a{display:block;height:100%;min-height:112px;padding:10px 12px 14px;color:var(--ink);text-decoration:none}.z12 a:hover{background:var(--tint)}
 .z12 b{display:block;font-size:19px;font-weight:800}.z12 small{display:block;line-height:1.5;font-size:16px}
 .fam{background:var(--tint);margin-top:60px;padding:40px 0}.fam h2{font-size:26px}.fam .desc{color:var(--mute);margin-bottom:14px}.fam .svc a{border-color:var(--edge)}.fam .svc a:first-child{border-color:var(--ink)}
-@media(min-width:720px){.fam .svc a{grid-template-columns:260px minmax(0,1fr)}}@media(max-width:719px){.fam .svc a{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:720px){.fam .svc a{grid-template-columns:260px minmax(0,1fr)}}@media(max-width:719px){.svc a,.fam .svc a{grid-template-columns:minmax(0,1fr)}}
 /* 결과 */
 #out{padding:28px 18px 0}#r1,#r2,#r3{display:grid;gap:40px}#r2,#r3{margin-top:40px}
 #r1>*,#r2>*,#r3>*,.g2>*,.g3>*{min-width:0}
@@ -97,6 +97,8 @@ p.lb{font-weight:700;margin-top:16px}
 /* 결과가 나오기 전에는 읽을거리 사이 광고도 숨김 */#out[hidden]~.sec .ad{display:none}.adli .ad{margin:16px 0}
 .aff{margin:34px 0 0;padding:20px 18px;border:1px solid #d9d9d6;border-radius:3px;background:#f4f4f2;color:#1a1a1a}.aff b{display:block;font-size:20px;line-height:1.4}.aff p{margin:6px 0 16px;font-size:17px;line-height:1.6}.aff .affnote{margin:0 0 10px;font-size:15px;color:#555}.aff a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 18px;border:1px solid #767676;border-radius:3px;background:#fff;color:#1a1a1a;font-size:18px;font-weight:700;text-decoration:none}
 .ad{margin:34px 0;min-height:120px;text-align:center}.adlab{display:block;font-size:15px;color:var(--mute);margin-bottom:6px}.ad:has(ins[data-ad-status=unfilled]){display:none}
+.aff a[data-aff]{display:block;padding:0;overflow:hidden;font-weight:400}.aff a span{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid #d9d9d6;font-size:16px;color:#555}.aff a em{font-style:normal;font-weight:800;color:#1a1a1a}.aff a strong{display:flex;align-items:center;justify-content:center;min-height:58px;background:#1d4f9e;color:#fff;font-size:19px}.aff a strong::after{content:"›";margin-left:8px}
+#hook:empty{display:none}.hook{margin-top:40px;padding:22px 18px;border-top:2px solid var(--ink);background:var(--hol)}.hook h2{margin-bottom:6px}
 /* 달력·꿈·띠 */
 .calh{display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:center;margin:16px 0 8px}.calh b{font-weight:800;font-size:23px}.calh button:disabled{opacity:.35;cursor:default}
 .cal{width:100%;table-layout:fixed;border-collapse:collapse;background:var(--paper)}.cal th{font-size:15px;padding:6px 0;color:var(--mute)}.cal td{border:1px solid var(--line);height:88px;vertical-align:top;text-align:center;padding:4px 0;line-height:1.3}.cal b{display:block;font-size:18px}.cal small{display:block;font-size:15px;letter-spacing:-.05em}.cal em{display:block;letter-spacing:-.07em;white-space:nowrap;font:700 15px/1.4 Pretendard,sans-serif;color:var(--blue)}.cal .sun b{color:var(--red)}.cal .sat b{color:var(--blue)}.cal .ok{background:var(--hol)}.cal .now{outline:2px solid var(--blue);outline-offset:-2px}
@@ -113,7 +115,7 @@ body[data-tab=day] .z27,body[data-tab=y27] .zd{display:none}
 @media(min-width:720px){.read.two{grid-template-columns:1fr 1fr;gap:26px 34px}}
 .faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{min-height:58px;padding:14px 0;font-weight:700;cursor:pointer}.faq details p{padding-bottom:16px}
 .foot{margin-top:60px;border-top:2px solid var(--ink);padding:30px 0 44px;font-size:16px;color:var(--mute)}.foot nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-bottom:12px}.foot nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-@media(max-width:380px){body{font-size:17px}.svc a{grid-template-columns:112px minmax(0,1fr)}.seg label{font-size:16px}.g{font-size:30px}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.tabs3 button{padding:0 6px}}
+@media(max-width:380px){body{font-size:17px}.seg label{font-size:16px}.g{font-size:30px}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.tabs3 button{padding:0 6px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 main:has(#out:not([hidden])) .phead{display:none}
 
