@@ -11,7 +11,7 @@ const DOW='일월화수목금토';
 const flowN=['','쉬어 가기','천천히','보통','좋은 편','아주 좋은 편'];
 const clamp=n=>Math.max(1,Math.min(5,n));
 const relAdd=r=>r==='yuk'||r==='sam'?1:r==='chung'||r==='hyung'?-1:0;
-const dots=n=>`<span class="dots" role="img" aria-label="흐름 5칸 중 ${n}칸, ${flowN[n]}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
+const dots=(n,k)=>`<span class="dots" role="img" aria-label="${k||'흐름'} 5칸 중 ${n}칸${k?'':', '+flowN[n]}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 const pillars4=(P,keys)=>`<div class="p4">${['hour','day','month','year'].map(k=>{
   const n={hour:'시',day:'일',month:'월',year:'연'}[k];
   if(!keys.includes(k))return`<div><small>${n}</small><b class="g q">?</b><b class="g q">?</b><small>모름</small></div>`;
@@ -134,6 +134,17 @@ zodiac(){
   document.querySelectorAll('[data-tab-btn]').forEach(b=>b.onclick=()=>set(b.dataset.tabBtn));set('day');
   if(location.hash){try{document.querySelector(location.hash)?.scrollIntoView()}catch(_){}}
   C.pushAds()},
+gunghap(){
+  const a=$('g1'),b=$('g2');a.innerHTML=opt('내 띠 고르기');b.innerHTML=opt('상대 띠 고르기');
+  const draw=()=>{const x=+a.value,y=+b.value;if(x<0||y<0){$('out').hidden=true;return}
+    const g=T.ZG[C.brRel(x,y)],A=C.ANIMAL[x],B=C.ANIMAL[y];
+    $('r1').innerHTML=`<header class="rh"><p class="kick">${A}띠와 ${B}띠 궁합</p><h1>${g.t}</h1></header>`+
+      card('궁합 한눈에',`<p class="fl">${dots(g.n,'궁합')} <b>5칸 중 ${g.n}칸</b> ${g.k}</p>`+p(g.s)+p(x===y?`${A}띠는 ${T.ZG_ME[x]}.`:`${A}띠는 ${T.ZG_ME[x]}. ${B}띠는 ${T.ZG_ME[y]}.`))+
+      `<div class="g3">${card('연애',p(g.l))}${card('가족',p(g.h))}${card('일과 모임',p(g.w))}</div>`+card('더 잘 지내려면',p(g.a));
+    $('r2').innerHTML=card(`${A}띠와 다른 띠 궁합`,`<ul class="zg12">${C.ANIMAL.map((n,i)=>({n,i,g:T.ZG[C.brRel(x,i)]})).sort((p,q)=>q.g.n-p.g.n).map(q=>`<li><button type="button" data-g2="${q.i}" aria-pressed="${q.i===y}"><b>${q.n}띠</b>${dots(q.g.n,'궁합')}<span>${q.g.k}</span></button></li>`).join('')}</ul><p class="note">띠를 누르면 그 궁합으로 바뀌어요.</p>`);
+    $('out').hidden=false;C.pushAds()};
+  a.onchange=b.onchange=draw;
+  $('r2').onclick=e=>{const q=e.target.closest('[data-g2]');if(q){b.value=q.dataset.g2;draw();$('r1').scrollIntoView()}};draw()},
 calendar(){
   const t=C.fromJd(C.todayJd());let y=Math.min(2028,Math.max(2026,t.year)),m=t.month,use='move';
   $('z1').innerHTML=opt('내 띠');$('z2').innerHTML=opt('상대 띠');

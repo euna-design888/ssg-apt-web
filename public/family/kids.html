@@ -16,7 +16,6 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6925161017862158" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-78JGV6PB8S"></script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yrtpe4hb0z");</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-78JGV6PB8S');</script>
 <style>
 :root{--bg:#ffffff;--surface:#ffffff;--surface-2:#f4f4f2;--line:#cfcfca;--text:#1a1a1a;--mute:#555555;--accent:#c62a1c;--on-accent:#ffffff;--accent-ink:#9f1f13;--good:#12804F;--good-bg:#DDF3E8;--bad:#C23B3B;--bad-bg:#F9E1E1;--mid:#5C6485;--mid-bg:#f4f4f2;--shadow:0 10px 30px rgb(21 26 48/.08)}
@@ -121,7 +120,7 @@ input:focus,select:focus{outline:3px solid var(--accent);outline-offset:1px}inpu
     <p class="lead">나(엄마·아빠)와 배우자, 아이를 넣어요. 아이 이름은 받지 않아요.</p>
     <div class="relgrid" id="relArea"><p class="lead">만세력을 불러오는 중이에요…</p></div>
     <h2 style="margin-top:26px">우리 가족 <span id="cnt" class="help"></span></h2>
-    <ul class="members" id="members" data-clarity-mask="true"></ul>
+    <ul class="members" id="members"></ul>
   </section>
 
   <section id="result" class="hidden">
@@ -210,7 +209,7 @@ const HOURS=['자시 00:00~01:29 (새벽)','축시 01:30~03:29','인시 03:30~05
 const HM=h=>h===12?[23,45]:h===0?[0,45]:[h*2,30];
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const j=(w,a,b)=>{const c=w.charCodeAt(w.length-1)-0xAC00;return w+(c>=0&&c<=11171&&c%28?a:b)};
-const track=(e,p)=>{try{gtag('event',e,p||{})}catch(_){}try{window.clarity&&clarity('event',e)}catch(_){}};
+const track=(e,p)=>{try{gtag('event',e,p||{})}catch(_){}};
 const FEMALE=['엄마','할머니','언니/누나','여동생','딸','며느리'], MALE=['아빠','할아버지','오빠/형','남동생','아들','사위'];
 const isKid=m=>m.r==='아들'||m.r==='딸';
 const kidsOf=f=>f.filter(isKid).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);

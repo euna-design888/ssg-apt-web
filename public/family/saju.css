@@ -45,7 +45,7 @@ p.lb{font-weight:700;margin-top:16px}
 .err{color:var(--red);font-weight:700;margin:0;font-size:17px}.err:empty{display:none}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;padding:0 20px;border:0;border-radius:3px;background:var(--red);color:#fff;font:700 19px/1.3 Pretendard,system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--redd)}.btn:active{transform:translateY(1px)}
-.btn.sec{background:var(--tint);color:var(--ink)}.btn.sec:hover{background:var(--line)}
+.btn.sec{padding:0 20px;background:var(--tint);color:var(--ink)}.btn.sec:hover{background:var(--line)}
 .priv{font-size:15px;color:var(--mute);margin:0}
 #ask{padding:18px 18px 0}
 /* 메인 구역 */
@@ -118,3 +118,6 @@ main:has(#out:not([hidden])) .phead{display:none}
 
 [id^=z]{scroll-margin-top:76px}
 @media(max-width:360px){.cal{width:calc(100% + 28px);margin:0 -14px}}
+/* 띠별 궁합 */
+main:has(#g1) .phead{display:block}#r1{scroll-margin-top:76px}.zg .lb{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
+.zg12{display:grid;gap:6px}@media(min-width:640px){.zg12{grid-template-columns:1fr 1fr}}.zg12 button{display:grid;grid-template-columns:84px auto 1fr;gap:12px;align-items:center;width:100%;min-height:52px;padding:0 14px;border:1px solid var(--edge);border-radius:3px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}.zg12 button:hover{background:var(--tint)}.zg12 [aria-pressed=true]{outline:2px solid var(--blue);outline-offset:-2px}.zg12 span:last-child{text-align:right;font-size:16px;color:var(--mute)}

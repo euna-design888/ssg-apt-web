@@ -18,13 +18,11 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6925161017862158" crossorigin="anonymous"></script>
-<script>/* 공유 링크의 생일 데이터가 GA·Clarity 기록에 남지 않게, 추적 스크립트보다 먼저 주소에서 떼어 냄 */
+<script>/* 공유 링크의 생일 데이터가 방문 통계(GA)에 남지 않게, 추적 스크립트보다 먼저 주소에서 떼어 냄 */
 if(location.hash.startsWith('#d=')){window.fam8In=location.hash.slice(3);history.replaceState(null,'',location.pathname+location.search)}
 /* 옛 모드 주소(/fc → ?m=c, /fk → ?m=k)는 10/1에 분리된 페이지로 보냄. UTM은 그대로 */
 (()=>{const q=new URLSearchParams(location.search),m=q.get('m'),p=m==='c'?'couple':m==='k'?'kids':0;if(p){q.delete('m');location.replace(p+'.html'+(q+''?'?'+q:''))}})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-78JGV6PB8S"></script>
-<!-- Microsoft Clarity (히트맵·세션 녹화, 입력칸은 기본 마스킹) 프로젝트 fundmoney8_수익사이트 -->
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yrtpe4hb0z");</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-78JGV6PB8S');</script>
 <style>
 /* 모서리 규칙: 카드 16px / 입력 12px / 버튼·칩 pill */
@@ -304,7 +302,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
     </div>
     <div id="relArea"><p class="lead">만세력을 불러오는 중이에요…</p></div>
     <h2 style="margin-top:26px">우리 가족 <span id="cnt" class="help"></span></h2>
-    <ul class="members" id="members" data-clarity-mask="true"></ul>
+    <ul class="members" id="members"></ul>
   </section>
 
   <section id="result" class="hidden">
@@ -409,7 +407,7 @@ details.tree[open] summary i{transform:rotate(180deg)}
   </section>
 
   <nav class="more-saju" aria-label="다른 무료 운세"><b>혼자 보는 무료 운세</b><div><a href="year.html">2027 신년운세</a><a href="tojeong.html">토정비결</a><a href="today.html">오늘의 운세</a><a href="saju.html">평생사주</a><a href="manse.html">만세력</a></div></nav>
-  <p class="foot">재미로 보는 콘텐츠예요. 사주 계산은 한국천문연구원 음력 자료와 절입 시각 기준 만세력(ssaju)으로 하고, 궁합·역할 해석은 놀이용입니다.<br>입력한 생일은 서버로 보내지 않아요. 방문 통계(구글 애널리틱스, MS Clarity)와 광고(구글 애드센스)에 쿠키를 씁니다 · <a href="/privacy">개인정보처리방침</a> · <a href="/">fundmoney8.com</a></p>
+  <p class="foot">재미로 보는 콘텐츠예요. 사주 계산은 한국천문연구원 음력 자료와 절입 시각 기준 만세력(ssaju)으로 하고, 궁합·역할 해석은 놀이용입니다.<br>입력한 생일은 서버로 보내지 않아요. 방문 통계(구글 애널리틱스)와 광고(구글 애드센스)에 쿠키를 씁니다 · <a href="/privacy">개인정보처리방침</a> · <a href="/">fundmoney8.com</a></p>
 </main>
 
 <nav class="dock" aria-label="주요 동작"><div class="in" id="dock"></div></nav>
@@ -498,8 +496,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 // 받침 있으면 a, 없으면 b (이/가, 을/를, 은/는)
 const j=(w,a,b)=>{const c=w.charCodeAt(w.length-1)-0xAC00;return w+(c>=0&&c<=11171&&c%28?a:b)};
-// GA4 이벤트 + Clarity 이벤트(녹화에서 이 행동을 한 사람만 골라 보기용)
-const track=(e,p)=>{try{gtag('event',e,p||{})}catch(_){}try{window.clarity&&clarity('event',e)}catch(_){}};
+// GA4 이벤트(생일·이름은 넣지 않는다)
+const track=(e,p)=>{try{gtag('event',e,p||{})}catch(_){}};
 
 let imgFile=null, gsel='', demo=false, family=[], kind='h', cal='s', editing=-1, draft=null, view='build', last=null, focus=-1, me=-1, shared=false;
 // 공유 링크·저장본은 조작될 수 있으니 호칭 목록에 있는 항목만 받고 이모지·반려 여부는 목록에서 다시 채움
