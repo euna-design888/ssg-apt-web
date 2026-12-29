@@ -1,131 +1,7 @@
 {
- "basis": "2026-12-27",
+ "basis": "2026-12-29",
  "source": "한국부동산원 청약홈 (공공데이터포털)",
  "items": [
-  {
-   "id": "2026000554",
-   "pblancNo": "2026000554",
-   "name": "리첼 에듀포레 경산역",
-   "sido": "경북",
-   "address": "경상북도 경산시 사정동 301-22번지 일원",
-   "saleType": "민영",
-   "supply": 201,
-   "developer": "강변사정동지역주택조합",
-   "builder": "에쓰와이이앤씨",
-   "homepage": "https://richelledufore.co.kr",
-   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000554&pblancNo=2026000554",
-   "tel": "0538132010",
-   "noticeDate": "2026-11-03",
-   "moveIn": "2029-09",
-   "flags": {
-    "speculation": false,
-    "adjust": false,
-    "priceCap": false,
-    "publicHousing": false,
-    "largeSite": false,
-    "redevelopment": false,
-    "publicSpecial": false
-   },
-   "schedule": {
-    "special": [
-     "2026-11-13",
-     "2026-11-13"
-    ],
-    "rank1": [
-     "2026-11-16",
-     "2026-11-16"
-    ],
-    "rank2": [
-     "2026-11-17",
-     "2026-11-17"
-    ],
-    "receipt": [
-     "2026-11-13",
-     "2026-11-17"
-    ],
-    "announce": "2026-11-23",
-    "contract": [
-     "2026-12-04",
-     "2026-12-06"
-    ]
-   },
-   "types": [
-    {
-     "no": "01",
-     "type": "062.2537 ",
-     "supplyArea": 83.1444,
-     "households": 16,
-     "special": 26,
-     "price": 48070,
-     "specialBreakdown": {
-      "multiChild": 4,
-      "newlywed": 6,
-      "firstLife": 3,
-      "elderly": 1,
-      "institution": 8,
-      "newborn": 4,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "02",
-     "type": "084.9417A",
-     "supplyArea": 111.545,
-     "households": 36,
-     "special": 41,
-     "price": 63363,
-     "specialBreakdown": {
-      "multiChild": 8,
-      "newlywed": 12,
-      "firstLife": 6,
-      "elderly": 2,
-      "institution": 5,
-      "newborn": 8,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "03",
-     "type": "084.8838B",
-     "supplyArea": 112.2603,
-     "households": 20,
-     "special": 27,
-     "price": 63811,
-     "specialBreakdown": {
-      "multiChild": 5,
-      "newlywed": 7,
-      "firstLife": 3,
-      "elderly": 2,
-      "institution": 5,
-      "newborn": 5,
-      "youth": 0,
-      "relocation": 0
-     }
-    },
-    {
-     "no": "04",
-     "type": "084.9417C",
-     "supplyArea": 111.4114,
-     "households": 19,
-     "special": 16,
-     "price": 61063,
-     "specialBreakdown": {
-      "multiChild": 3,
-      "newlywed": 5,
-      "firstLife": 2,
-      "elderly": 1,
-      "institution": 2,
-      "newborn": 3,
-      "youth": 0,
-      "relocation": 0
-     }
-    }
-   ],
-   "priceMin": 48070,
-   "priceMax": 63811
-  },
   {
    "id": "2026820015",
    "pblancNo": "2026820015",
@@ -8871,6 +8747,220 @@
    ],
    "priceMin": 183400,
    "priceMax": 239400
+  },
+  {
+   "id": "2026000636",
+   "pblancNo": "2026000636",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "sido": "경기",
+   "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "saleType": "민영",
+   "supply": 52,
+   "developer": "엘지로 지역 주택조합",
+   "builder": "(주)서희건설",
+   "homepage": "https://starhills-jinwi.com",
+   "pblancUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "tel": "18006366",
+   "noticeDate": "2026-12-28",
+   "moveIn": "2027-02",
+   "flags": {
+    "speculation": false,
+    "adjust": false,
+    "priceCap": false,
+    "publicHousing": false,
+    "largeSite": false,
+    "redevelopment": false,
+    "publicSpecial": false
+   },
+   "schedule": {
+    "special": [
+     "2027-01-07",
+     "2027-01-07"
+    ],
+    "rank1": [
+     "2027-01-08",
+     "2027-01-08"
+    ],
+    "rank2": [
+     "2027-01-11",
+     "2027-01-11"
+    ],
+    "receipt": [
+     "2027-01-07",
+     "2027-01-11"
+    ],
+    "announce": "2027-01-18",
+    "contract": [
+     "2027-02-04",
+     "2027-02-06"
+    ]
+   },
+   "types": [
+    {
+     "no": "01",
+     "type": "059.7537A",
+     "supplyArea": 79.3049,
+     "households": 4,
+     "special": 5,
+     "price": 49400,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "02",
+     "type": "059.7718B",
+     "supplyArea": 79.1417,
+     "households": 4,
+     "special": 6,
+     "price": 49300,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 2,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "03",
+     "type": "071.7849A",
+     "supplyArea": 94.142,
+     "households": 1,
+     "special": 0,
+     "price": 53100,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "04",
+     "type": "071.7007B",
+     "supplyArea": 93.8458,
+     "households": 6,
+     "special": 8,
+     "price": 58500,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 2,
+      "firstLife": 1,
+      "elderly": 1,
+      "institution": 2,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "05",
+     "type": "071.8200C",
+     "supplyArea": 94.1507,
+     "households": 2,
+     "special": 0,
+     "price": 58600,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "06",
+     "type": "071.4998D",
+     "supplyArea": 94.6473,
+     "households": 3,
+     "special": 0,
+     "price": 57800,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "07",
+     "type": "084.8277A",
+     "supplyArea": 110.3695,
+     "households": 3,
+     "special": 1,
+     "price": 64100,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 1,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "08",
+     "type": "084.7233B",
+     "supplyArea": 110.2712,
+     "households": 3,
+     "special": 5,
+     "price": 66000,
+     "specialBreakdown": {
+      "multiChild": 1,
+      "newlywed": 1,
+      "firstLife": 1,
+      "elderly": 0,
+      "institution": 1,
+      "newborn": 1,
+      "youth": 0,
+      "relocation": 0
+     }
+    },
+    {
+     "no": "09",
+     "type": "084.7927C",
+     "supplyArea": 111.2038,
+     "households": 1,
+     "special": 0,
+     "price": 62700,
+     "specialBreakdown": {
+      "multiChild": 0,
+      "newlywed": 0,
+      "firstLife": 0,
+      "elderly": 0,
+      "institution": 0,
+      "newborn": 0,
+      "youth": 0,
+      "relocation": 0
+     }
+    }
+   ],
+   "priceMin": 49300,
+   "priceMax": 66000
   },
   {
    "id": "2026000534",
