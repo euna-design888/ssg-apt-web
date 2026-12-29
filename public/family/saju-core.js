@@ -111,6 +111,7 @@ export const birthText=(v,b)=>`${v.date.replace(/-/g,'.')} ${v.cal==='lunar'?`�
 // ---- 화면 도우미 ----
 export const $=id=>document.getElementById(id);
 export const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+export const zimg=(i,c='')=>`<img class="zi ${c}" src="z${i}.webp" alt="" width="320" height="320" decoding="async">`;
 export const track=(e,p)=>{try{gtag('event',e,p||{})}catch(_){}};
 // 화면에 보이는 광고 칸만 채움 (숨은 칸에 넣으면 애드센스 오류)
 export function pushAds(){document.querySelectorAll('ins.adsbygoogle:not([data-pushed])').forEach(a=>{if(!a.offsetWidth)return;a.dataset.pushed=1;try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(_){}})}
