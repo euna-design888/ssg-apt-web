@@ -95,6 +95,7 @@ p.lb{font-weight:700;margin-top:16px}
 .act{display:grid;gap:10px;margin-top:40px}.act a{grid-column:1/-1}@media(min-width:640px){.act{grid-template-columns:1fr 1fr}}
 /* 광고 */
 /* 결과가 나오기 전에는 읽을거리 사이 광고도 숨김 */#out[hidden]~.sec .ad{display:none}.adli .ad{margin:16px 0}
+.aff{margin:34px 0 0;padding:20px 18px;border:1px solid #d9d9d6;border-radius:3px;background:#f4f4f2;color:#1a1a1a}.aff b{display:block;font-size:20px;line-height:1.4}.aff p{margin:6px 0 16px;font-size:17px;line-height:1.6}.aff .affnote{margin:0 0 10px;font-size:15px;color:#555}.aff a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 18px;border:1px solid #767676;border-radius:3px;background:#fff;color:#1a1a1a;font-size:18px;font-weight:700;text-decoration:none}
 .ad{margin:34px 0;min-height:120px;text-align:center}.adlab{display:block;font-size:15px;color:var(--mute);margin-bottom:6px}.ad:has(ins[data-ad-status=unfilled]){display:none}
 /* 달력·꿈·띠 */
 .calh{display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:center;margin:16px 0 8px}.calh b{font-weight:800;font-size:23px}.calh button:disabled{opacity:.35;cursor:default}
