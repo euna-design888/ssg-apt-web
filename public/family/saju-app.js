@@ -1,6 +1,7 @@
 // 화면별 결과 그리기. <body data-page="…"> 값으로 고른다. 틀은 _build/build.mjs 가 만든다
 import*as C from'./saju-core.js';
 import*as T from'./saju-text.js';
+import{char}from'./chars.js';
 const{$,esc,ST,STK,BR,BRK,ELN,ELH,BREL,TG,mod}=C;
 const page=document.body.dataset.page;
 const card=(h,b,k='')=>`<section class="card ${k}"><h2>${h}</h2>${b}</section>`;
@@ -32,6 +33,12 @@ const months=(rows,graph)=>(graph?`<div class="bars" aria-hidden="true">${rows.m
   +`<ol class="mon">${rows.map(x=>`<li><div class="mh"><b>${x.label}</b><small>${x.sub}</small>${dots(x.n)}</div><p>${x.text}</p></li>`).join('')}</ol>`;
 const mrel=(()=>{let i=0;return r=>r==='none'?T.M_REL.none[i++%T.M_REL.none.length]:T.M_REL[r]});
 
+// 궁합 순위판(rank.fundmoney8.com)으로 가는 칸. 이름과 점수는 예시, 생일은 넘기지 않음. chars.js = WEB_사주순위판 것 복사본
+const rankCard=ds=>{const me=ds>>1,pic=e=>`<img src="${char(e)}" alt="">`;
+  return`<section class="rk"><div class="rkh">${pic(me)}<h2>${T.L_DM[ds].n} 같은 나, 누구랑 제일 잘 맞을까요?</h2></div><p>친구나 가족에게 링크를 보내면, 나와 잘 맞는 순서대로 순위가 나와요.</p>`+
+    `<div class="rkb"><small>예시 화면</small><ol>${[['지은',1,82],['엄마',2,67],['민수',3,41]].map(([n,k,s],i)=>`<li><b>${i+1}</b>${pic((me+k)%5)}<span>${n}</span><strong>${s}점</strong></li>`).join('')}</ol></div>`+
+    `<a class="btn" href="https://rank.fundmoney8.com/" data-rank>내 궁합 순위판 만들기</a><p class="note">무료 · 가입 없음 · 생일은 순위판에서 한 번 더 넣어요</p></section>`};
+
 const show={
 async year(v,b){
   const{P,keys,pw}=await full(v,b),ds=P.day.stemIdx,db=P.day.branchIdx,y=T.Y27[ds],g=grp(C.tenGod(ds,3));
@@ -42,6 +49,7 @@ async year(v,b){
   $('r1').innerHTML=headline(v,b,y.t,'2027 정미년 신년운세')+
     card('2027년 총평',pillars4(P,keys)+p(y.s)+p(pw.level==='neutral'?T.Y_BAL:T.Y_STR[g][pw.level==='strong'?0:1])+p(T.Y_YONG[pw.yong===1||pw.yong===2?0:1]))+
     `<div class="g2">${card('재물운',p(y.m))}${card('일·직장운',p(y.w))}${card('애정·가족운',p(y.l))}${card('생활 리듬',p(y.h))}</div>`+
+    rankCard(ds)+
     card('집과 배우자 자리',p(T.Y_REL[C.brRel(db,7)]));
   $('r2').innerHTML=card('열두 달 흐름',months(rows,1)+'<p class="note">달은 절기에 바뀌어요. 막대는 도움이 되는 기운과 글자 관계만으로 센 재미용 표시예요.</p>');
   const pick=f=>rows.filter(f).map(x=>x.label).join(', ')||'따로 없음';
@@ -189,6 +197,7 @@ const hook=b=>{const el=$('hook'),ds=b.dg%10;
 };
 if(show[page])C.bindForm(async(v,b)=>{await show[page](v,b);hook(b)});else other[page]?.();
 document.querySelectorAll('[data-aff]').forEach(a=>a.addEventListener('click',()=>C.track('aff_click',{page:location.pathname})));
+document.addEventListener('click',e=>{if(e.target.closest?.('[data-rank]'))C.track('rank_click',{page:location.pathname})});
 document.querySelectorAll('[data-share]').forEach(b=>b.addEventListener('click',async()=>{
   const h=document.querySelector('#r1 h1')?.textContent,d={title:document.title,text:h?`${document.querySelector('#r1 .kick').textContent}: ${h}`:document.title,url:location.origin+location.pathname};
   C.track('share',{page:location.pathname});
