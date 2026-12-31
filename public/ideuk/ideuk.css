@@ -118,7 +118,7 @@ h2.s{font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--sub);margin
   .quick small{color:#f2c230;font-weight:800;font-size:14px}.quick b{font-size:18px}
   .side .ad{margin:0}
   .ad-m{display:none}
-  .hi{grid-column:1/-1}.hi h1{font-size:34px}
+  .hi,.mid{grid-column:1/-1}.mid .ad{margin:16px 0 0}.hi h1{font-size:34px}
   .sit{grid-template-columns:repeat(6,1fr)}.sit li:last-child:nth-child(odd){grid-column:auto}
   .sit a{min-height:124px}
 }
