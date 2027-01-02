@@ -33,6 +33,7 @@ const nextConfig: NextConfig = {
         { source: "/camping", destination: "/camping/index.html" },
         { source: "/eyoung", destination: "/eyoung/index.html" },
         { source: "/naepda", destination: "/naepda/index.html" },
+        { source: "/deok10", destination: "/deok10/index.html" },
         { source: "/suneung", destination: "/suneung/index.html" },
         { source: "/trip", destination: "/trip/index.html" },
         { source: "/privacy", destination: "/privacy/index.html" },

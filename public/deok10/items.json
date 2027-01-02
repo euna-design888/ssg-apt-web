@@ -1,0 +1,14 @@
+{
+ "_설명": "번호 = 영상 편 번호. kind: same=영상 속 제품 / alt=비슷한 제품(영상 속 제품 아님) / wait=파는 곳 확인 중. link 는 대표님 승인 뒤 만든 쿠팡 파트너스 링크만(빈칸이면 화면에 '링크 준비 중'). day = 영상 공개일.",
+ "items": [
+  {"no": 1, "day": "2027-01-02", "kind": "wait", "hook": "마우스에 센서를 2개 넣은 이유", "name": "펄사 P1 슈퍼캘리버", "credit": "직접 그린 설명 그림", "link": ""},
+  {"no": 2, "day": "2027-01-03", "kind": "same", "hook": "클릭 부품을 빼버린 마우스", "name": "로지텍 G PRO X3 슈퍼스트라이크", "credit": "영상: AVYN (CC BY)", "link": ""},
+  {"no": 3, "day": "2027-01-04", "kind": "same", "hook": "손바닥 사이즈 노트북", "name": "GPD MicroPC 2 (7인치)", "credit": "영상: GPD Game Console (CC BY)", "link": ""},
+  {"no": 4, "day": "2027-01-05", "kind": "alt", "hook": "열쇠고리 사이즈 게임기", "name": "Funkey S", "alt": "레트로 미니 게임기 키링", "credit": "영상: Robot Review Tech (CC BY)", "link": ""},
+  {"no": 6, "day": "2027-01-07", "kind": "alt", "hook": "화면 3개 되는 노트북", "name": "KWUMSY P2S", "alt": "KEFEYA 14인치 트리플 스크린 모니터", "credit": "영상: Trending Reviews (CC BY)", "link": ""},
+  {"no": 7, "day": "2027-01-08", "kind": "wait", "hook": "배터리 빼버린 게임기", "name": "GPD Win 5", "credit": "영상: GPD Game Console (CC BY)", "link": ""},
+  {"no": 8, "day": "2027-01-09", "kind": "same", "hook": "TV 달린 키보드", "name": "에포메이커 RT82", "credit": "영상: pyurologie (CC BY)", "link": ""},
+  {"no": 9, "day": "2027-01-10", "kind": "wait", "hook": "키보드가 통째로 뽑히는 노트북", "name": "프레임워크 노트북 16", "credit": "영상: Jscar Hawk (CC BY)", "link": ""},
+  {"no": 10, "day": "2027-01-11", "kind": "same", "hook": "선풍기 달린 SSD", "name": "샤지 디스크 프로", "credit": "영상: Robot Review Tech (CC BY)", "link": ""}
+ ]
+}
